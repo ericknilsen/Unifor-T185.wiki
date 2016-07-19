@@ -1,0 +1,1 @@
+A camada de negócio encapsula todas as regras de negócio da aplicação no modelo de componentes EJB. Essa camada é formada por Session Beans, que manipulam Entity Beans recebidos da camada de serviço e enviados à camada de dados. 
