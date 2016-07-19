@@ -2,5 +2,5 @@ A camada de visão do projeto aplicado será desenvolvida com HTML5, Bootstrap e
 
 Passos: 
 
-1) Execute o [manual para a criação de um projeto com Angular2](https://github.com/ericknilsen/Aulas/wiki/Manual-Angular2);
+1) Execute o [manual para a criação de uma aplicação com Angular2](https://github.com/ericknilsen/Aulas/wiki/Manual-Angular2);
 
