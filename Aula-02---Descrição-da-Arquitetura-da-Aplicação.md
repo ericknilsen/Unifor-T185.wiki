@@ -1,0 +1,1 @@
+A aplicação a ser desenvolvida no projeto aplicado utilizará a arquitetura descrita [neste documento](https://github.com/ericknilsen/SAD/wiki/Documento-de-Arquitetura-de-Software).   
