@@ -120,12 +120,46 @@ Em seguida, implemente a exibição da div de forma condicional utilizando *ngIf
 
 ```html
 (...)
-<div class="alert alert-success" role="alert" ***ngIf="sucesso"**>
+<div class="alert alert-success" role="alert" *ngIf="sucesso">
 	Formulário enviado com sucesso!
 	<br />
 	{{debug()}}
 </div>
 (...)
+```
+
+2) Acrescente os atributos 
+
+```typescript
+export class FormAlunoComponent{
+	(...)
+        cursos: Curso[];
+	aluno: Aluno;
+        (...)
+}
+```
+
+Importe os arquivos dos models:
+
+```typescript
+import {Curso} from './models/curso';
+import {Aluno} from './models/aluno';
+```
+
+Crie um construtor para inicializar os atributos:
+
+```typescript
+export class FormAlunoComponent{
+    (...)
+    constructor() {
+	  this.aluno = new Aluno();
+	  this.cursos = [
+		new Curso('angular2', 'Angular 2'),
+		new Curso('javaee', 'Java EE')
+	  ];	
+    }
+    (...)
+}
 ```
 
 ## Validação
