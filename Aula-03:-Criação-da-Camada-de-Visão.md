@@ -3,8 +3,6 @@ A camada de visão do projeto aplicado será desenvolvida com HTML5, Bootstrap e
 
 ## Estrutura básica
 
-Passos: 
-
 1) Execute o [manual para a criação de uma aplicação com Angular 2](https://github.com/ericknilsen/Aulas/wiki/Manual-Angular2);
 
 2) Crie uma view para o cadastro de um aluno em _app/view/form-aluno.html_:
@@ -106,7 +104,12 @@ import {FormAlunoComponent} from './form-aluno-component';
 export class AppComponent{}
 ```
  
-6) Crie um validador para o campo email em _app/validators/email-validator.ts_:
+## Adição de comportamento
+
+
+## Validação
+
+1) Crie um validador para o campo email em _app/validators/email-validator.ts_:
 
 ```typescript
 export class EmailValidator {
