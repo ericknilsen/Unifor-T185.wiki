@@ -106,6 +106,27 @@ export class AppComponent{}
  
 ## Adição de comportamento
 
+1) Acrescente o atributo 'sucesso' em _app/form-aluno-component.ts_
+
+```typescript
+export class FormAlunoComponent {
+        (...) 
+	sucesso: boolean = false;
+        (...)
+}
+```
+
+Em seguida, implemente a exibição da div de forma condicional utilizando *ngIf:
+
+```html
+(...)
+<div class="alert alert-success" role="alert" ***ngIf="sucesso"**>
+	Formulário enviado com sucesso!
+	<br />
+	{{debug()}}
+</div>
+(...)
+```
 
 ## Validação
 
