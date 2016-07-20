@@ -130,3 +130,24 @@ export class FormAlunoComponent{
 
 }
 ```
+
+4) Crie os models de aluno e curso em _app/model/aluno.ts_ e _app/model/curso.ts_, respectivamente:
+
+```typescript
+export class Aluno {
+	constructor(
+		public nome?: string,
+		public email?: string,
+		public idade?: number,
+		public curso?:string){}
+}
+```
+
+```typescript
+export class Curso {
+	constructor(
+		public codigo: string,
+		public nome: string){}
+}
+```
+ 
