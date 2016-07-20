@@ -1,5 +1,8 @@
 A camada de visão do projeto aplicado será desenvolvida com HTML5, Bootstrap e Angular2, que irá compor o front-end da arquitetura SPA da aplicação. A comunicação com o back-end será realizada via chamadas HTTP utilizando objetos JSON.
 
+
+## Estrutura básica
+
 Passos: 
 
 1) Execute o [manual para a criação de uma aplicação com Angular 2](https://github.com/ericknilsen/Aulas/wiki/Manual-Angular2);
@@ -89,8 +92,21 @@ export class FormAlunoComponent{
 }
 ```
 
+5) Atualize o _app/app-component.ts_:
+
+```typescript
+import {Component} from 'angular2/core';
+import {FormAlunoComponent} from './form-aluno-component';
+
+@Component({
+  selector: 'meu-app',
+  template: '<form-aluno></form-aluno>',
+  directives: [FormAlunoComponent]
+})
+export class AppComponent{}
+```
  
-5) Crie um validador para o campo email em _app/validators/email-validator.ts_:
+6) Crie um validador para o campo email em _app/validators/email-validator.ts_:
 
 ```typescript
 export class EmailValidator {
