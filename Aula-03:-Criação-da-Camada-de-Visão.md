@@ -132,10 +132,10 @@ Em seguida, implemente a exibição da div de forma condicional utilizando *ngIf
 
 ```typescript
 export class FormAlunoComponent{
-	(...)
+	
         cursos: Curso[];
 	aluno: Aluno;
-        (...)
+       
 }
 ```
 
