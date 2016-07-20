@@ -178,10 +178,9 @@ export class FormAlunoComponent{
           {{curso.nome}}
      </option>
 </select>
+(...)
 ```
 
-
- 
 
 ## Validação
 
