@@ -110,9 +110,9 @@ export class AppComponent{}
 
 ```typescript
 export class FormAlunoComponent {
-        (...) 
-	sucesso: boolean = false;
-        (...)
+(...) 
+     sucesso: boolean = false;
+(...)
 }
 ```
 
@@ -132,8 +132,10 @@ Em seguida, implemente a exibição da div de forma condicional utilizando *ngIf
 
 ```typescript
 export class FormAlunoComponent{
+(...)
      cursos: Curso[];
      aluno: Aluno;       
+(...)
 }
 ```
 
@@ -148,15 +150,15 @@ Crie um construtor para inicializar os atributos:
 
 ```typescript
 export class FormAlunoComponent{
-    (...)
-    constructor() {
-	  this.aluno = new Aluno();
-	  this.cursos = [
-		new Curso('angular2', 'Angular 2'),
-		new Curso('javaee', 'Java EE')
-	  ];	
-    }
-    (...)
+(...)
+     constructor() {
+          this.aluno = new Aluno();
+          this.cursos = [
+               new Curso('angular2', 'Angular 2'),
+               new Curso('javaee', 'Java EE')
+          ];	
+     }
+(...)
 }
 ```
 
