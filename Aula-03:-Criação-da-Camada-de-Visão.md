@@ -181,6 +181,38 @@ export class FormAlunoComponent{
 (...)
 ```
 
+4) Implemente o envio do formulário
+
+Crie o método _enviar()_:
+
+```typescript
+export class FormAlunoComponent{
+(...)
+	enviar(): void {
+		this.sucesso = true;
+	} 
+(...)
+}
+```
+
+Referencie o método _enviar()_ no formulário:
+
+```html
+(...)
+<form *ngIf="!sucesso" (ngSubmit)="enviar()">
+(...)
+```
+
+Altere o método _debug()_ para imprimir um aluno:
+
+```typescript
+export class FormAlunoComponent{
+(...)
+	debug(): string {
+		return JSON.stringify(this.aluno);
+	}
+(...)
+```
 
 ## Validação
 
