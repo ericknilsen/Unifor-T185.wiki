@@ -68,7 +68,27 @@ Passos:
 </div>
 ```
 
-3) Crie um componente para implementar o comportamento da view em _app/form-aluno-component.ts_:
+3) Crie os models de aluno e curso em _app/model/aluno.ts_ e _app/model/curso.ts_, respectivamente:
+
+```typescript
+export class Aluno {
+	constructor(
+		public nome?: string,
+		public email?: string,
+		public idade?: number,
+		public curso?:string){}
+}
+```
+
+```typescript
+export class Curso {
+	constructor(
+		public codigo: string,
+		public nome: string){}
+}
+```
+
+4) Crie um componente para implementar o comportamento da view em _app/form-aluno-component.ts_:
 
 ```typescript
 
@@ -131,25 +151,6 @@ export class FormAlunoComponent{
 }
 ```
 
-4) Crie os models de aluno e curso em _app/model/aluno.ts_ e _app/model/curso.ts_, respectivamente:
-
-```typescript
-export class Aluno {
-	constructor(
-		public nome?: string,
-		public email?: string,
-		public idade?: number,
-		public curso?:string){}
-}
-```
-
-```typescript
-export class Curso {
-	constructor(
-		public codigo: string,
-		public nome: string){}
-}
-```
  
 5) Crie um validador para o campo email em _app/validators/email-validator.ts_:
 
