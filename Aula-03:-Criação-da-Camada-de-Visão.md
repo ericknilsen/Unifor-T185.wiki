@@ -162,6 +162,27 @@ export class FormAlunoComponent{
 }
 ```
 
+3) Mapeie os atributos do component no formulário:
+
+```html
+(...)
+<input type="text" class="form-control" name="nome" id="nome" [(ngModel)]="aluno.nome">
+(...)
+<input type="text" class="form-control" name="email" id="email" [(ngModel)]="aluno.email">
+(...)
+<input type="text" class="form-control" name="idade" id="idade" [(ngModel)]="aluno.idade">
+(...)
+<select name="curso" id="curso" class="form-control" [(ngModel)]="aluno.curso" ngControl="curso">
+     <option value="">Selecione</option>
+     <option *ngFor="#curso of cursos" [value]="curso.codigo">
+          {{curso.nome}}
+     </option>
+</select>
+```
+
+
+ 
+
 ## Validação
 
 1) Crie um validador para o campo email em _app/validators/email-validator.ts_:
