@@ -26,7 +26,7 @@ A camada de visão do projeto aplicado será desenvolvida com HTML5, Bootstrap e
 		<div class="form-group">
 			<label class="control-label" for="email">Email</label>
 			<input type="text" class="form-control" name="email" 
-				id="email" [(ngModel)]="aluno.email" ngControl="email">
+				id="email">
 		</div>
 		<div class="form-group">
 			<label class="control-label" for="idade">Idade</label>
