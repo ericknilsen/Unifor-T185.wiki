@@ -246,6 +246,7 @@ export class FormAlunoComponent{
      alunoForm: ControlGroup;
 (...)
 }
+```
 
 Crie o método buildForm para inicializar o atributo alunoForm:
 ```typescript
