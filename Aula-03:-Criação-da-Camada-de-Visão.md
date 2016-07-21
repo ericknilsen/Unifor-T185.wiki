@@ -232,6 +232,48 @@ export class EmailValidator {
 }
 ```
 
+2) Crie um FormBuilder para agrupar os validadores do formulário
+
+Importe as dependências:
+```typescript
+import {ControlGroup, FormBuilder, Validators, AbstractControl} from 'angular2/common';
+```
+
+Crie o atributo alunoForm:
+```typescript
+export class FormAlunoComponent{
+(...)
+     alunoForm: ControlGroup;
+(...)
+}
+
+Crie o método buildForm para inicializar o atributo alunoForm:
+```typescript
+export class FormAlunoComponent{
+(...)
+	buildForm(fb: FormBuilder): void {
+		this.alunoForm = fb.group({
+			nome:['',Validators.required],
+			email: ['',Validators.compose([Validators.required, EmailValidator.validate])],
+			curso: ['', Validators.required]
+		});
+	}
+(...)
+}
+```
+
+Injete o FormBuilder no construtor:
+```typescript
+export class FormAlunoComponent{
+(...)
+          constructor(fb: FormBuilder) {
+(...)
+               this.buildForm(fb);
+          }
+(...)
+}
+```
+
 ## Menus e rotas
 
 ## Controle de acesso
