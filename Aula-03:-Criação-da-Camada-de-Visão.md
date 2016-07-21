@@ -304,6 +304,6 @@ export class FormAlunoComponent{
 
 ### Exercícios
 
-1) Inclua os validadores para campo requerido e verificação numérica para o campo idade.
+1) Inclua os validadores de campo requerido e verificação numérica para o campo idade.
 
-2) Crie um novo campo do menu para cadastro de curso e retire a inclusão hard codded do component. 
+2) Crie um novo campo do menu que irá referenciar uma tela para cadastro de curso. Retire a inclusão de curso atualmente em hard code do costrutor do componente. 
