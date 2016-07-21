@@ -296,7 +296,27 @@ export class FormAlunoComponent{
 }
 ```
 
+3) Inclua os elementos de validação no formulário.
 
+Mensagens de erro:
+```html
+<div *ngIf="hasErrors()" class="alert alert-danger">
+ 	<ul>
+    	<li *ngIf="!alunoForm.find('nome').valid && !alunoForm.find('nome').pristine">
+     		Digite um nome
+     	</li>
+      	<li *ngIf="alunoForm.find('email').hasError('required') && !alunoForm.find('email').pristine">
+     		Digite um email
+      	</li>
+      	<li *ngIf="alunoForm.find('email').hasError('email') && !alunoForm.find('email').pristine">
+     		Email inválido
+        </li>
+      	<li *ngIf="!alunoForm.find('curso').valid && !alunoForm.find('curso').pristine">
+     		Selecione um curso
+      	</li>
+    </ul>
+</div>
+```
 
 ## Menus e rotas
 
