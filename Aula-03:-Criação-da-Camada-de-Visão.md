@@ -237,6 +237,7 @@ export class EmailValidator {
 Importe as dependências:
 ```typescript
 import {ControlGroup, FormBuilder, Validators, AbstractControl} from 'angular2/common';
+import {EmailValidator} from './validators/email-validator';
 ```
 
 Crie o atributo alunoForm:
