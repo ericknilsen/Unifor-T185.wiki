@@ -302,7 +302,7 @@ export class FormAlunoComponent{
 
 ## Controle de acesso
 
-# Exercícios
+### Exercícios
 
 1) Inclua os validadores para campo requerido e verificação numérica para o campo idade.
 2) Crie um novo campo do menu para cadastro de curso e retire a inclusão hard codded do component. 
