@@ -318,7 +318,7 @@ Mensagens de erro:
 </div>
 ```
 
-Elementos do formulário:
+Atributos do formulário:
 ```html
 <form *ngIf="!sucesso" (ngSubmit)="enviar()" [ngFormModel]="alunoForm">
 (...)
