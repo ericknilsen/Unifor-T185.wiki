@@ -318,6 +318,20 @@ Mensagens de erro:
 </div>
 ```
 
+Elementos do formulário:
+```html
+<form *ngIf="!sucesso" (ngSubmit)="enviar()" [ngFormModel]="alunoForm">
+(...)
+     <input type="text" class="form-control" name="nome" id="nome" [(ngModel)]="aluno.nome" ngControl="nome">
+(...)
+     <input type="text" class="form-control" name="email" id="email" [(ngModel)]="aluno.email" ngControl="email">
+(...)
+     <select name="curso" id="curso" class="form-control" [(ngModel)]="aluno.curso" ngControl="curso">
+(...)
+     <button type="submit" class="btn btn-primary" [disabled]="!alunoForm.valid">Enviar</button>
+</form>
+```
+
 ## Menus e rotas
 
 ## Controle de acesso
