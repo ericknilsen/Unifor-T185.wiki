@@ -275,6 +275,29 @@ export class FormAlunoComponent{
 }
 ```
 
+Crie um método para verificar os erros do formulário:
+```typescript
+export class FormAlunoComponent{
+(...)
+	hasErrors():boolean {
+		var hasErrors:boolean = false;
+
+		for(var controlName in this.alunoForm.controls) {
+			var control: AbstractControl = this.alunoForm.controls[controlName];
+			if(!control.valid && !control.pristine) {
+				hasErrors = true;
+				break;
+			}
+		}
+
+		return hasErrors;
+	}
+(...)
+}
+```
+
+
+
 ## Menus e rotas
 
 ## Controle de acesso
