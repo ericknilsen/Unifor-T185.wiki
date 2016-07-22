@@ -61,21 +61,17 @@ public class AlunoResource {
 		a2.setNome("Ciclano");
 		a2.setEmail("Ciclano@mail.com");
 		a2.setCurso("Java EE");
-		listaAlunosVO.add(a2);
-		
+		listaAlunosVO.add(a2);		
 	}
 	
 	@POST
 	@Consumes("application/json")
 	@Produces("text/plain")
 	public String adicionaAluno(AlunoVO alunoVO) {
-		
 		this.listaAlunosVO.add(alunoVO);
-				
-		return "Alunos cadastrados";
+	        return "Alunos cadastrados";
 	}
-	
-	
+		
 	@GET
 	@Produces("application/json")
 	public Collection<AlunoVO> listaAlunos() {		
@@ -94,8 +90,7 @@ public class AlunoResource {
 		
 		return "Aluno removido";
 	}
-	
-	
+		
 	@PUT
 	@Consumes("application/json")
 	@Produces("text/plain")
@@ -118,9 +113,9 @@ public class AlunoResource {
 		
 		return alunoEncontradoVO;
 	}
-
 }
-
-
-
 ```
+
+4) Teste o acesso ao serviço
+
+http://localhost:8080/ExemploRest/rest/alunos 
