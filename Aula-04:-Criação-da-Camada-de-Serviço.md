@@ -2,7 +2,25 @@ A camada de serviço provê uma interface de acesso à API dos serviços REST pr
 
 1) Execute o [manual para criação de um serviço REST](https://github.com/ericknilsen/aulas/wiki/Manual-REST)
 
-2) Crie um resource para manter alunos
+2) Crie uma classe para representar um aluno
+
+package br.unifor.restful.model;
+
+import javax.xml.bind.annotation.XmlRootElement;
+
+@XmlRootElement
+public class AlunoVO {
+
+	private Long id;
+	private String nome;
+	private String email;
+	private String curso;
+
+        //gets e sets 	
+}
+
+
+3) Crie um resource para manter alunos
 
 ```java
 package br.unifor.restful.resources;
