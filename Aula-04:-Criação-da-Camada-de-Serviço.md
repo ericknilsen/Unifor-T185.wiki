@@ -4,6 +4,7 @@ A camada de serviço provê uma interface de acesso à API dos serviços REST pr
 
 2) Crie uma classe para representar um aluno
 
+```java
 package br.unifor.restful.model;
 
 import javax.xml.bind.annotation.XmlRootElement;
@@ -18,7 +19,7 @@ public class AlunoVO {
 
         //gets e sets 	
 }
-
+```
 
 3) Crie um resource para manter alunos
 
