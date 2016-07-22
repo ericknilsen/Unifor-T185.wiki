@@ -118,4 +118,4 @@ public class AlunoResource {
 
 4) Teste o acesso ao serviço
 
-http://localhost:8080/ExemploRest/rest/alunos 
+[http://localhost:8080/ExemploRest/rest/alunos](http://localhost:8080/ExemploRest/rest/alunos) 
