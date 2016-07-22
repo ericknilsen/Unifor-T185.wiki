@@ -335,6 +335,128 @@ Atributos do formulário:
 
 ## Service
 
+1) Crie o arquivo _app/service/aluno-service.ts_
+
+```typescript
+import {Injectable} from 'angular2/core';
+import {Aluno} from '../models/aluno';
+
+@Injectable()
+export class AlunoService {
+
+    private alunos: Aluno[]  = [
+		new Aluno('Fulano', 'fulano@email.com'),
+		new Aluno('Beltrano', 'beltrano@email.com')
+	];
+
+    listarTodos() {
+        return this.alunos;
+    }
+
+    cadastrar(aluno: Aluno) {
+        this.alunos.push(aluno);
+    }
+
+    atualizar(id: number, aluno: Aluno) {
+        this.alunos[id] = aluno;
+    }
+
+    excluir(id: number) {
+        this.alunos.splice(id, 1);
+    }
+}
+```
+
+2) Altere o arquivo _app/form-aluno-component.ts_ para utilizar os métodos de negócio do service
+
+Importe o serviço:
+
+```typescript
+import {AlunoService} from './service/aluno-service';
+```
+
+Altere a anotação do componente para referenciar o serviço:
+
+```typescript
+@Component({
+    selector: 'form-aluno',
+    templateUrl: 'app/view/form-aluno.html',
+    providers: [AlunoService]
+})
+```
+
+Implemente a interface OnInit:
+
+```typescript
+export class FormAlunoComponent implements OnInit {
+(...)
+}
+```
+
+Crie os atributos:
+
+```typescript
+export class FormAlunoComponent implements OnInit {
+(...)   
+     idEditar: number;
+     alunos: Aluno[];
+(...)
+}
+```
+
+Implemente o método ngOnInit() e modifique o construtor:
+
+```typescript
+export class FormAlunoComponent implements OnInit {
+(...)   
+    constructor(private fb: FormBuilder, private alunoService: AlunoService) {
+
+    }
+
+    ngOnInit() {
+        this.aluno = new Aluno();
+        this.cursos = [
+            new Curso('angular2', 'Angular 2'),
+            new Curso('javaee', 'Java EE')
+        ];
+        this.buildForm(this.fb);
+
+        this.idEditar = -1;
+        this.alunos = this.alunoService.listarTodos();
+    }
+(...)
+}
+```
+
+Acrescente os métodos:
+
+```typescript
+export class FormAlunoComponent implements OnInit {
+(...)   
+    cadastrar() {
+        this.alunoService.cadastrar(this.aluno);
+        this.aluno = new Aluno();        
+    }
+
+    editar(id: number) {
+        this.idEditar = id;
+        this.aluno = new Aluno(this.alunos[id].nome, this.alunos[id].email, this.alunos[id].idade, this.alunos[id].curso);
+    }
+
+    atualizar() {
+        this.alunoService.atualizar(this.idEditar, this.aluno);
+        this.aluno = new Aluno();
+        this.idEditar = -1;
+    }
+
+    excluir(id: number) {
+        this.alunoService.excluir(id);
+        this.idEditar = -1;
+    }
+(...)
+}
+```
+
 ## Menus e rotas
 
 ## Controle de acesso
