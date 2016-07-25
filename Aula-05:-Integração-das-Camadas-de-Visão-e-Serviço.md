@@ -2,11 +2,11 @@ Em breve...
 
 ## Configurando o CORS
 
-Baixe as versões mais atuais das bibliotecas [java-property-utils.jar](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.thetransactioncompany%22%20AND%20a%3A%22java-property-utils%22) e [cors-filter.jar](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.thetransactioncompany%22%20AND%20a%3A%22cors-filter%22)
+1) Baixe as versões mais atuais das bibliotecas [java-property-utils.jar](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.thetransactioncompany%22%20AND%20a%3A%22java-property-utils%22) e [cors-filter.jar](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.thetransactioncompany%22%20AND%20a%3A%22cors-filter%22)
 
-Inclua as duas bibliotecas no diretório _WEB-INF/lib_ 
+2) Inclua as duas bibliotecas no diretório _WEB-INF/lib_ 
 
-Acrescente o mapeamento abaixo no arquivo _web.xml_:
+3) Acrescente o mapeamento abaixo no arquivo _web.xml_:
 
 ```xml
     <filter>
@@ -29,7 +29,7 @@ Acrescente o mapeamento abaixo no arquivo _web.xml_:
 
 ## Consumindo um serviço
 
-Altere o arquivo _app/service/aluno-service.ts_ para consumir um serviço REST via requisições HTTP:
+1) Altere o arquivo _app/service/aluno-service.ts_ para consumir um serviço REST via requisições HTTP:
 
 ```typescript
 import {Injectable} from 'angular2/core';
@@ -68,5 +68,68 @@ export class AlunoService {
         let body = JSON.stringify(aluno);
         return this.http.put(this.urlServico, body, options).map(res => res.text());
     }
+}
+```
+
+2) Modifique o arquivo
+
+Acrescente os atributos:
+
+```typescript
+export class FormAlunoComponent implements OnInit {
+(...)
+    error: string;
+    mensagem: string = "";
+(...)
+}
+```
+
+Altere os métodos:
+
+
+```typescript
+export class FormAlunoComponent implements OnInit {
+(...)
+   listar() {
+        this.alunoService.listar().subscribe(
+            data => this.alunos = data,
+            error => this.error = "Erro ao listar alunos"
+        );
+    }
+
+    excluir(id: number) {
+        this.alunoService.excluir(id).subscribe(
+            data => this.mensagem = data,
+            error => this.error = "Erro ao excluir aluno",
+            () => this.listar()
+        );
+
+    }
+
+    cadastrar() {
+        this.alunoService.cadastrar(this.aluno).subscribe(
+            data => this.mensagem = data,
+            error => this.error = "Erro ao cadastrar aluno",
+            () => this.listar()
+        );
+
+        this.aluno = new Aluno();
+    }
+
+    editar(id: number) {
+        this.idEditar = id;
+        this.aluno = new Aluno(this.alunos[id].id, this.alunos[id].nome, this.alunos[id].email, this.alunos[id].idade, this.alunos[id].curso);
+    }
+
+    atualizar() {
+        this.alunoService.atualizar(this.aluno).subscribe(
+            data => this.mensagem = data,
+            error => this.error = "Erro ao atualizar aluno",
+            () => this.listar()
+        );
+        this.aluno = new Aluno();
+        this.idEditar = -1;
+    }
+(...)
 }
 ```
