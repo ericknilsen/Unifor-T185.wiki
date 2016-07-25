@@ -1,32 +1,3 @@
-Em breve...
-
-## Configurando o CORS
-
-1) Baixe as versões mais atuais das bibliotecas [java-property-utils.jar](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.thetransactioncompany%22%20AND%20a%3A%22java-property-utils%22) e [cors-filter.jar](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.thetransactioncompany%22%20AND%20a%3A%22cors-filter%22)
-
-2) Inclua as duas bibliotecas no diretório _WEB-INF/lib_ 
-
-3) Acrescente o mapeamento abaixo no arquivo _web.xml_:
-
-```xml
-    <filter>
-       <filter-name>CORS</filter-name>
-       <filter-class>
-          com.thetransactioncompany.cors.CORSFilter
-       </filter-class>
-       
-        <init-param>
-          <param-name>cors.supportedMethods</param-name>
-          <param-value>GET, POST, HEAD, PUT, DELETE, OPTIONS</param-value>
-        </init-param>
-    </filter>
-
-    <filter-mapping>
-       <filter-name>CORS</filter-name>
-       <url-pattern>/rest/*</url-pattern>
-    </filter-mapping>
-```
-
 ## Consumindo um serviço
 
 1) Importe as dependências para permitir requisições via HTTP
@@ -186,5 +157,33 @@ Modifique o trecho:
 	</td>			
 </tr>
 ```
-Ao clicar nos botões de editar e excluir serão selecionados os id's dos alunos, e não mais os índices que representam cada posição na lista.
+Ao clicar nos botões de editar e excluir serão passados os id's dos alunos ao componente, ao invés dos índices que representam as respectivas posições na lista.
 
+## Configurando o CORS
+
+Ao executar a aplicação, você verá um erro no console do navegador: '_Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource_'. Isso ocorre porque o front-end está fora do servidor de aplicação (no nosso caso, o JBOSS), e por padrão tais requisições são bloqueadas. Para contornar esse problema, temos duas opções. A primeira consiste em mover o front-end para o WebContent da nossa aplicação web dinâmica no JBOSS. A segunda é criar um filtro no back-end para desbloquear requisições HTTP vindas de fora do servidor de aplicação. Iremos adotar a segunda opção seguindo os passos seguintes: 
+
+1) Baixe as versões mais atuais das bibliotecas [java-property-utils.jar](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.thetransactioncompany%22%20AND%20a%3A%22java-property-utils%22) e [cors-filter.jar](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.thetransactioncompany%22%20AND%20a%3A%22cors-filter%22)
+
+2) Inclua as duas bibliotecas no diretório _WEB-INF/lib_ 
+
+3) Acrescente o mapeamento abaixo no arquivo _web.xml_:
+
+```xml
+    <filter>
+       <filter-name>CORS</filter-name>
+       <filter-class>
+          com.thetransactioncompany.cors.CORSFilter
+       </filter-class>
+       
+        <init-param>
+          <param-name>cors.supportedMethods</param-name>
+          <param-value>GET, POST, HEAD, PUT, DELETE, OPTIONS</param-value>
+        </init-param>
+    </filter>
+
+    <filter-mapping>
+       <filter-name>CORS</filter-name>
+       <url-pattern>/rest/*</url-pattern>
+    </filter-mapping>
+```
