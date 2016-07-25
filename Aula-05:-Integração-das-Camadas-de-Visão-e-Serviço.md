@@ -29,7 +29,23 @@ Em breve...
 
 ## Consumindo um serviço
 
-1) Altere o arquivo _app/service/aluno-service.ts_ para consumir um serviço REST via requisições HTTP:
+1) Importe as dependências para permitir requisições via HTTP
+
+Importe o HTTP_PROVIDERS em _app/boot.ts_:
+```typescript
+import {bootstrap}    from 'angular2/platform/browser';
+import {AppComponent} from './app-component';
+import {HTTP_PROVIDERS} from 'angular2/http';
+
+bootstrap(AppComponent, [HTTP_PROVIDERS]);
+```
+
+Inclua a linha abaixo em _index.html_:
+```html
+ <script src="node_modules/angular2/bundles/http.dev.js"></script>
+```
+
+2) Altere o arquivo _app/service/aluno-service.ts_ para consumir um serviço REST via requisições HTTP:
 
 ```typescript
 import {Injectable} from 'angular2/core';
@@ -71,7 +87,7 @@ export class AlunoService {
 }
 ```
 
-2) Modifique o arquivo
+3) Modifique o arquivo
 
 Acrescente os atributos:
 
@@ -84,8 +100,20 @@ export class FormAlunoComponent implements OnInit {
 }
 ```
 
-Altere os métodos:
+Acrescente o id na classe _Aluno.ts_:
 
+```typescript
+export class Aluno {
+	constructor(
+		public id?: number,
+		public nome?: string,
+		public email?: string,
+		public idade?: number,
+		public curso?:string){}
+}
+```
+
+Altere os métodos:
 
 ```typescript
 export class FormAlunoComponent implements OnInit {
@@ -133,3 +161,5 @@ export class FormAlunoComponent implements OnInit {
 (...)
 }
 ```
+
+
