@@ -14,6 +14,7 @@ public class AlunoVO {
 
 	private Long id;
 	private String nome;
+        private Integer idade;
 	private String email;
 	private String curso;
 
