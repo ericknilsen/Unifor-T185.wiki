@@ -157,7 +157,7 @@ Modifique o trecho:
 	</td>			
 </tr>
 ```
-Ao clicar nos botões de editar e excluir serão passados os id's dos alunos ao componente, ao invés dos índices que representam as respectivas posições na lista.
+Ao clicar nos botões de editar e excluir, serão passados os id's dos alunos ao componente ao invés dos índices que representam as respectivas posições na lista.
 
 ## Configurando o CORS
 
