@@ -87,7 +87,7 @@ export class AlunoService {
 }
 ```
 
-3) Modifique o arquivo
+3) Modifique o arquivo _app/form-aluno-component.ts_
 
 Acrescente os atributos:
 
@@ -162,4 +162,29 @@ export class FormAlunoComponent implements OnInit {
 }
 ```
 
+4) Modifique o arquivo _app/view/form-aluno.html
+
+Inclua a _div_:
+
+```html
+<div [hidden]="mensagem == ''" class="alert alert-warning">{{mensagem}}</div>
+```
+
+Modifique o trecho:
+
+```html
+<tr *ngFor="#aluno of alunos">
+	<td>{{aluno.nome}}</td>
+	<td>{{aluno.email}}</td>
+	<td>
+		<button class="btn btn-info" (click)="editar(aluno.id)">
+                    Editar
+                </button>
+		<button class="btn btn-danger" (click)="excluir(aluno.id)">
+                    Excluir
+                </button>
+	</td>			
+</tr>
+```
+Ao clicar nos botões de editar e excluir serão selecionados os id's dos alunos, e não mais os índices que representam cada posição na lista.
 
