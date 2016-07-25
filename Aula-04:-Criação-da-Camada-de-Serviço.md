@@ -50,28 +50,21 @@ public class AlunoResource {
 	
 	static {
 		AlunoVO a1 = new AlunoVO();
-		a1.setId(1L);
-		a1.setNome("Fulano");
-		a1.setEmail("fulano@mail.com");
+		a1.setId((long) listaAlunosVO.size());
+		a1.setNome("Maria");
+		a1.setEmail("maria@mail.com");
 		a1.setCurso("Angular 2");
 		listaAlunosVO.add(a1);
 		
 		AlunoVO a2 = new AlunoVO();
-		a2.setId(2L);
-		a2.setNome("Ciclano");
-		a2.setEmail("Ciclano@mail.com");
+		a2.setId((long) listaAlunosVO.size());
+		a2.setNome("Pedro");
+		a2.setEmail("pedro@mail.com");
 		a2.setCurso("Java EE");
-		listaAlunosVO.add(a2);		
+		listaAlunosVO.add(a2);
+		
 	}
 	
-	@POST
-	@Consumes("application/json")
-	@Produces("text/plain")
-	public String adicionaAluno(AlunoVO alunoVO) {
-		this.listaAlunosVO.add(alunoVO);
-	        return "Alunos cadastrados";
-	}
-		
 	@GET
 	@Produces("application/json")
 	public Collection<AlunoVO> listaAlunos() {		
@@ -79,17 +72,19 @@ public class AlunoResource {
 		return this.listaAlunosVO;			
 		
 	}	
-		
-	@Path("{id}")
-	@DELETE	
+	
+	
+	@POST
+	@Consumes("application/json")
 	@Produces("text/plain")
-	public String removeAluno(@PathParam("id") Long id) {
+	public String adicionaAluno(AlunoVO alunoVO) {
+		
+		alunoVO.setId((long) this.listaAlunosVO.size());
+		
+		this.listaAlunosVO.add(alunoVO);
 				
-		listaAlunosVO.remove(this.buscaAlunoPorId(id));
-		
-		
-		return "Aluno removido";
-	}
+		return "Aluno cadastrado";
+	}	
 		
 	@PUT
 	@Consumes("application/json")
@@ -98,21 +93,35 @@ public class AlunoResource {
 		AlunoVO alunoEncontradoVO = this.buscaAlunoPorId(alunoVO.getId());
 		alunoEncontradoVO.setNome(alunoVO.getNome());
 		alunoEncontradoVO.setEmail(alunoVO.getEmail());
+		alunoEncontradoVO.setIdade(alunoVO.getIdade());
 		alunoEncontradoVO.setCurso(alunoVO.getCurso());
 				
 		return "Aluno alterado";
 	}
 	
+	@Path("{id}")
+	@DELETE	
+	@Produces("text/plain")
+	public String removeAluno(@PathParam("id") Long id) {
+		
+		if(listaAlunosVO.remove(buscaAlunoPorId(id)))		
+			return "Aluno removido";
+		else 
+			return "Erro ao remover aluno";
+	}	
+	
+	
 	private AlunoVO buscaAlunoPorId(Long id) {
 		
 		AlunoVO alunoEncontradoVO = null;
 		for (AlunoVO alunoVO : this.listaAlunosVO) {
-			if(alunoVO.getId() == id) 
+			if(alunoVO.getId().equals(id)) 
 				alunoEncontradoVO = alunoVO;
 		}
 		
 		return alunoEncontradoVO;
 	}
+
 }
 ```
 
