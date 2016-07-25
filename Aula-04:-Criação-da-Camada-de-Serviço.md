@@ -12,11 +12,11 @@ import javax.xml.bind.annotation.XmlRootElement;
 @XmlRootElement
 public class AlunoVO {
 
-	private Long id;
-	private String nome;
+        private Long id;
+        private String nome;
         private Integer idade;
-	private String email;
-	private String curso;
+        private String email;
+        private String curso;
 
         //gets e sets 	
 }
