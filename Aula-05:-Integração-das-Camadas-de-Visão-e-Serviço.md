@@ -148,10 +148,10 @@ Modifique o trecho:
 	<td>{{aluno.nome}}</td>
 	<td>{{aluno.email}}</td>
 	<td>
-		<button class="btn btn-info" (click)="editar(aluno.id)">
+                <button class="btn btn-info" (click)="editar(aluno.id)">
                     Editar
                 </button>
-		<button class="btn btn-danger" (click)="excluir(aluno.id)">
+                <button class="btn btn-danger" (click)="excluir(aluno.id)">
                     Excluir
                 </button>
 	</td>			
