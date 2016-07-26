@@ -96,8 +96,8 @@ export class FormAlunoComponent implements OnInit {
         );
     }
 
-    excluir(id: number) {
-        this.alunoService.excluir(id).subscribe(
+    excluir(aluno: Aluno) {
+        this.alunoService.excluir(aluno.id).subscribe(
             data => this.mensagem = data,
             error => this.error = "Erro ao excluir aluno",
             () => this.listar()
@@ -115,9 +115,9 @@ export class FormAlunoComponent implements OnInit {
         this.aluno = new Aluno();
     }
 
-    editar(id: number) {
+    editar(aluno: Aluno) {
         this.idEditar = id;
-        this.aluno = new Aluno(this.alunos[id].id, this.alunos[id].nome, this.alunos[id].email, this.alunos[id].idade, this.alunos[id].curso);
+        this.aluno = aluno;
     }
 
     atualizar() {
@@ -148,16 +148,16 @@ Modifique o trecho:
 	<td>{{aluno.nome}}</td>
 	<td>{{aluno.email}}</td>
 	<td>
-                <button class="btn btn-info" (click)="editar(aluno.id)">
+                <button class="btn btn-info" (click)="editar(aluno)">
                     Editar
                 </button>
-                <button class="btn btn-danger" (click)="excluir(aluno.id)">
+                <button class="btn btn-danger" (click)="excluir(aluno)">
                     Excluir
                 </button>
 	</td>			
 </tr>
 ```
-Ao clicar nos botões de editar e excluir, serão passados os id's dos alunos ao componente ao invés dos índices que representam as respectivas posições na lista.
+Ao clicar nos botões de editar e excluir, serão passados os alunos ao componente ao invés dos índices que representam as respectivas posições na lista.
 
 ## Configurando o CORS
 
