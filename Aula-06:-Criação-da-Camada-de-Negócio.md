@@ -16,11 +16,9 @@ A camada de negócio encapsula todas as regras de negócio da aplicação no mod
 
 3) Transfira a interface remota br.unifor.bean.MeuBeanRemote do cliente EJB para o módulo EJB
 
-4) Transfira a entidade br.unifor.entity.Empregado do cliente EJB para o módulo EJB
+4) Remova o cliente EJB, pois este não será mais necessário
 
-5) Remova o cliente EJB, pois este não será mais necessário
-
-6) Adicione o módulo EJB ao Build Path do projeto Rest
+5) Adicione o módulo EJB ao Build Path do projeto Rest
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/app/app06.png)
 
