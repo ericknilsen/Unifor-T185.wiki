@@ -528,10 +528,6 @@ Remova os métodos _hasErrors()_, _enviar()_ e _debug()_
 </div>
 ```
 
-## Menus e rotas
-
-## Controle de acesso
-
 ### Exercícios
 
 1) Inclua os validadores de campo requerido e verificação numérica para o campo idade.
