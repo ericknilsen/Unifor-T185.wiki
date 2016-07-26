@@ -1,6 +1,6 @@
 A camada de negócio encapsula todas as regras de negócio da aplicação no modelo de componentes EJB. Essa camada é formada por Session Beans, que manipulam Entity Beans recebidos da camada de serviço e enviados à camada de dados. 
 
-
+## Configurações Iniciais
 
 1) Execute o [manual para criação de um EJB](https://github.com/ericknilsen/aulas/wiki/Manual-EJB)
 
@@ -27,3 +27,5 @@ A camada de negócio encapsula todas as regras de negócio da aplicação no mod
 8) Adicione o módulo EJB ao Build Path do projeto Rest
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/app/app06.png)
+
+## Integrando o Módulo EJB à API REST
