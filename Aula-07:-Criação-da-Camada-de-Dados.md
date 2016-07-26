@@ -2,5 +2,5 @@ A camada de dados contém os Session Beans responsáveis por gerenciar a persist
 
 ## Configurações Iniciais
 
-1) Execute o [manual para a realização de persistência com JPA](https://github.com/ericknilsen/aulas/wiki/Manual-JPA)
+1) Execute as etapas das partes 'Criando um banco de dados' e 'Configurando um datasource' do [manual para a realização de persistência com JPA](https://github.com/ericknilsen/aulas/wiki/Manual-JPA)
 
