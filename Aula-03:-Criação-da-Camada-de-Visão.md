@@ -532,4 +532,4 @@ Remova os métodos _hasErrors()_, _enviar()_ e _debug()_
 
 1) Inclua os validadores de campo requerido e verificação numérica para o campo idade.
 
-2) Crie um novo campo do menu que irá referenciar uma tela para cadastro de curso. Retire a inclusão de curso atualmente em hard code do costrutor do componente. 
+2) Crie uma nova tela para cadastro de curso. Retire a inclusão de curso atualmente em _hard code_ do costrutor do componente. 
