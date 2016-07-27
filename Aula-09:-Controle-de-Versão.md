@@ -1,5 +1,5 @@
 
-1) Crie uma conta no [github](github.com), caso ainda não possua
+1) Crie uma conta no [github](http://github.com), caso ainda não possua
 
 2) Crie um novo repositório na sua página no github. Ex: T185
 
