@@ -1,1 +1,16 @@
-Em breve...
+
+1) Crie uma conta no [github](github.com), caso ainda não possua
+
+2) Crie um novo repositório na sua página no github. Ex: T185
+
+3) Siga os passos na aba _<> Code_ para criação de um repositório local
+
+```script
+git init
+git remote add origin https://github.com/<seu usuario>/T185.git
+git config --global user.email "<seu email>"
+git config --global user.name "seu nome"
+git add *
+git commit -m "first commit"
+git push -u origin master
+```
