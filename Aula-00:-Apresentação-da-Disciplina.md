@@ -29,7 +29,7 @@ Desenvolver o projeto de um sistema Web utilizando os conceitos e tecnologias es
 
 ## Cronograma
 
-![](https://drive.google.com/open?id=0B8K4IyiBSlnNUGx4RG5MZEM0NWs)
+![](https://github.com/ericknilsen/Unifor-T185/blob/master/Cronograma.jpeg)
 
 
 ## Avaliações
