@@ -1,4 +1,4 @@
-### Objetivo
+## Objetivo
 
 Desenvolver o projeto de um sistema Web utilizando os conceitos e tecnologias estudadas nas disciplinas do semestre corrente.
 
