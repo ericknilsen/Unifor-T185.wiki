@@ -4,13 +4,19 @@ Desenvolver o projeto de um sistema Web utilizando os conceitos e tecnologias es
 
 ## Atividades
 
-1) Configuração do ambiente de desenvolvimento;
+1) Configuração do ambiente de desenvolvimento: 
+- Serão instaladas as ferramentas que irão compor o ambiente para implementação e execução do sistema proposto;
+- As ferramentas e instruções de instalação serão apresentadas pelo professor e replicadas em laboratório pelos alunos.
 
-2) Criação da arquitetura do sistema;
+2) Criação da arquitetura do sistema:
+- Será criada a arquitetura através da implementação de uma estrutura básica de comunicação entre os módulos do sistema;
+- A implementação da arquitetura será realizada pelo professor e replicada em laboratório pelos alunos.
 
-3) Entrega da proposta de solução;
+3) Entrega da proposta de solução:
+- Cara equipe irá entregar uma proposta de solução documentada em formato a ser definido.
 
 4) Avaliação e refinamento da proposta de solução;
+- Os professores participantes irão avaliar a solução proposta por cada equipe e sugerir alterações caso necessário.
 
 5) Implementação da solução proposta;
 
