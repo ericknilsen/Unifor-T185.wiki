@@ -29,8 +29,7 @@ Desenvolver o projeto de um sistema Web utilizando os conceitos e tecnologias es
 
 ## Cronograma
 
-![](https://drive.google.com/drive/folders/0B8K4IyiBSlnNTXE0OWQ3Z3FWemM)
+![](https://drive.google.com/open?id=0B8K4IyiBSlnNUGx4RG5MZEM0NWs)
 
 
 ## Avaliações
-
