@@ -7,6 +7,8 @@ A camada de visão do projeto aplicado será desenvolvida com HTML5, Bootstrap e
 
 2) Crie uma view para o cadastro de um aluno em _app/view/form-aluno.html_:
 
+Esta view contém um formulário para cadastro de um aluno e sua associação a determinado curso.
+
 ```html
 <div class="jumbotron">
 	<h2 class="text-center">Cadastro de Aluno</h2>
@@ -51,7 +53,13 @@ A camada de visão do projeto aplicado será desenvolvida com HTML5, Bootstrap e
 </div>
 ```
 
+Nesta view é possível observar a utilização de classes do Bootstrap, como em _class="form-group"_ e _class="control-label"_. O Bootstrap é um framework que permite a criação de interfaces responsivas. A documentação dos seus componentes pode ser encontrada [aqui](http://getbootstrap.com.br/components/). 
+
+Em _{{debug()}}_ existe uma referência a um método contido no component associado a esta view. Nos próximos passos você entenderá como ocorre esta associação.
+
 3) Crie os models de aluno e curso em _app/model/aluno.ts_ e _app/model/curso.ts_, respectivamente:
+
+As classes de Aluno e Curso representam entidades que compõem a view de aluno.
 
 ```typescript
 export class Aluno {
@@ -70,6 +78,10 @@ export class Curso {
 		public nome: string){}
 }
 ```
+
+Os components associados às views são escritos em TypeScript, que é uma linguagem baseada em JavaScript com tipificação mais forte. Ao ser compilado, um código TypeScript gera um arquivo correspondente em JavaScript (.js) e um arquivo de mapeamento (.map).
+
+O símbolo de interrogação nos atributos de aluno denota que os mesmos são opcionais no construtor ao se instanciar o objeto.
 
 4) Crie um componente para implementar o comportamento da view em _app/form-aluno-component.ts_:
 
