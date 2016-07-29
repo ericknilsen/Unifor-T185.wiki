@@ -102,7 +102,7 @@ export class FormAlunoComponent{
 
 }
 ```
-Repare que um componente é apenas uma classe TypeScript que utiliza a anotação @Component, que possui dois atributos:
+Repare que um componente é apenas uma classe TypeScript que utiliza a anotação @Component contendo uma quantidade variável de atributos. Neste exemplo, temos dois:
 - selector: contém o nome da tag que pode ser referenciada dentro de uma página html para carregar a view associada ao component.
 - templateUrl: contém o caminho da view associada ao component.
 
