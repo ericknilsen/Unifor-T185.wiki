@@ -551,3 +551,10 @@ Remova os métodos _hasErrors()_, _enviar()_ e _debug()_
 1) Inclua os validadores de campo requerido e verificação numérica para o campo idade.
 
 2) Crie uma nova tela para cadastro de curso. Retire a inclusão de curso atualmente em _hard code_ do costrutor do componente. 
+
+
+### Referências
+
+- [DevDocs / Angular 2.0 TypeScript](http://devdocs.io/angular~2.0_typescript/)
+- [Kazale IT - Curso Básico de Angular 2](http://kazale.com/curso-basico-angular-2/)
+- [Angular DOCS](https://angular.io/docs/ts/latest/)
