@@ -103,7 +103,10 @@ export class FormAlunoComponent{
 }
 ```
 Repare que um componente é apenas uma classe TypeScript que utiliza a anotação @Component, que possui dois atributos:
-- selector: contém o nome da tag
+- selector: contém o nome da tag que pode ser referenciada dentro de uma página html para carregar a view associada ao component.
+- templateUrl: contém o caminho da view associada ao component.
+
+O método _debub()_ tem a funcão de exibir os dados de aluno, transformando um objeto JSON submetido no formulário em uma String através do método _stringify()_. Este é o mesmo método referenciado na view _app/view/form-aluno.html_ utilizando o operador {{}}.
 
 5) Atualize o _app/app-component.ts_:
 
