@@ -187,3 +187,10 @@ Ao executar a aplicação, você verá um erro no console do navegador: '_Cross-
        <url-pattern>/rest/*</url-pattern>
     </filter-mapping>
 ```
+
+
+### Referências
+
+- [DevDocs / Angular 2.0 TypeScript](http://devdocs.io/angular~2.0_typescript/)
+- [Kazale IT - Curso Básico de Angular 2](http://kazale.com/curso-basico-angular-2/)
+- [Angular DOCS](https://angular.io/docs/ts/latest/)
