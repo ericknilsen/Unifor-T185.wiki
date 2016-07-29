@@ -3,7 +3,7 @@ A camada de visão do projeto aplicado será desenvolvida com HTML5, Bootstrap e
 
 ## Estrutura básica
 
-1) Execute o [manual para a criação de uma aplicação com Angular 2](https://github.com/ericknilsen/Aulas/wiki/Manual-Angular2);
+1) Execute o [manual para a criação de uma aplicação com Angular 2](https://github.com/ericknilsen/Aulas/wiki/Manual-Angular-2);
 
 2) Crie uma view para o cadastro de um aluno em _app/view/form-aluno.html_:
 
@@ -85,6 +85,7 @@ O símbolo de interrogação nos atributos de aluno denota que os mesmos são op
 
 4) Crie um componente para implementar o comportamento da view em _app/form-aluno-component.ts_:
 
+
 ```typescript
 import {Component} from 'angular2/core';
 
@@ -101,6 +102,8 @@ export class FormAlunoComponent{
 
 }
 ```
+Repare que um componente é apenas uma classe TypeScript que utiliza a anotação @Component, que possui dois atributos:
+- selector: contém o nome da tag
 
 5) Atualize o _app/app-component.ts_:
 
