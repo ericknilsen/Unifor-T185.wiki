@@ -34,8 +34,14 @@ Desenvolver o projeto de um sistema Web utilizando os conceitos e tecnologias es
 
 ## Artefatos
 
+Os seguintes artefatos devem ser entregues:
 - Documento de arquitetura de software
 - Documento de requisitos
 - Modelo de dados
 - Casos de teste
 - Manual do usuário
+
+## Avaliações
+
+- A nota final atribuída ao projeto será a média aritmética entre a nota do professor da disciplina e a nota da banca avaliadora da apresentação no Dia T.
+- A nota do professor da disciplina será composta por quatro notas, correspondentes às entregas definidas no cronograma do projeto.
