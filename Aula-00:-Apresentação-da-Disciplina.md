@@ -46,29 +46,24 @@ Os seguintes artefatos devem ser entregues:
 - A nota final atribuída ao projeto será a média aritmética entre a nota do professor da disciplina e a nota da banca avaliadora da apresentação no Dia T.
 - A nota do professor da disciplina será composta por cinco notas, correspondentes às tarefas entregues nas sprints do projeto.
 
-## Marcos do projeto
-- Sprint 1: 02/09
-- Sprint 2: 23/09
-- Sprint 3: 14/10
-- Sprint 4: 04/11
-- Sprint 5: 25/11
+## Planejamento de entregas
 
-### Tarefas da Sprint 1:
+### Entregas da Sprint 1: 02/09
 - Documento de Requisitos
 - Modelo de Dados
 
-### Tarefas da Sprint 2:
+### Entregas da Sprint 2: 23/09
 - Casos de teste
 - Implementação de conjunto de funcionalidades definidas por projeto
 
-### Tarefas da Sprint 3:
+### Tarefas da Sprint 3: 14/10
 - Implementação de conjunto de funcionalidades definidas por projeto
 
-### Tarefas da Sprint 4:
+### Tarefas da Sprint 4: 04/11
 - Documento de arquitetura de software
 - Implementação de conjunto de funcionalidades definidas por projeto
 
-### Tarefas da Sprint 5:
+### Tarefas da Sprint 5: 25/11
 - Manual do usuário
 - Implementação de conjunto de funcionalidades definidas por projeto
 
