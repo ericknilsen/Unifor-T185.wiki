@@ -57,6 +57,22 @@ Os seguintes artefatos devem ser entregues:
 - Documento de Requisitos
 - Modelo de Dados
 
+### Tarefas da Sprint 2:
+- Casos de teste
+- Implementação de conjunto de funcionalidades definidas por projeto
+
+### Tarefas da Sprint 3:
+- Casos de teste
+- Implementação de conjunto de funcionalidades definidas por projeto
+
+### Tarefas da Sprint 4:
+- Documento de arquitetura de software
+- Implementação de conjunto de funcionalidades definidas por projeto
+
+### Tarefas da Sprint 5:
+- Manual do usuário
+- Implementação de conjunto de funcionalidades definidas por projeto
+
 ## Links Externos
 - [Aprenda Scrum em 9 minutos](https://www.youtube.com/watch?v=XfvQWnRgxG0)
 - [Visão de produto no Scrum](https://www.youtube.com/watch?v=vg1S1WYZa6o)
