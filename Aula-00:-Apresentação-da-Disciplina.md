@@ -19,7 +19,7 @@ Desenvolver o projeto de um sistema Web utilizando os conceitos e tecnologias es
 - Os professores participantes irão avaliar a solução proposta por cada equipe e sugerir alterações caso necessário.
 
 5) Implementação da solução proposta:
-- Cada equipe irá implementar a solução proposta seguindo a arquitetura definida no item 2 e o escopo aprovado no item 4.
+- Cada equipe irá implementar a solução proposta, composta por documentação e código-fonte do projeto, seguindo a arquitetura definida no item 2 e o escopo aprovado no item 4.
 
 6) Verificação e validação do projeto:
 - Cada solução implementada será avaliada pelos professores da disciplina quanto ao alinhamento ao escopo e aos testes de software definidos.
