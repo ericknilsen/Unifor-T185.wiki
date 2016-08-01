@@ -57,3 +57,5 @@ Os seguintes artefatos devem ser entregues:
 - Documento de Requisitos
 - Modelo de Dados
 
+## Links Externos
+- [Aprenda Scrum em 9 minutos](https://www.youtube.com/watch?v=XfvQWnRgxG0)
