@@ -62,7 +62,6 @@ Os seguintes artefatos devem ser entregues:
 - Implementação de conjunto de funcionalidades definidas por projeto
 
 ### Tarefas da Sprint 3:
-- Casos de teste
 - Implementação de conjunto de funcionalidades definidas por projeto
 
 ### Tarefas da Sprint 4:
