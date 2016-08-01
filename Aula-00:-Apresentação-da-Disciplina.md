@@ -13,7 +13,7 @@ Desenvolver o projeto de um sistema Web utilizando os conceitos e tecnologias es
 - A implementação da arquitetura será realizada pelo professor e replicada em laboratório pelos alunos.
 
 3) Entrega da proposta de solução:
-- Cara equipe irá entregar uma proposta de solução documentada em formato a ser definido.
+- Cada equipe irá apresentar uma proposta de solução a uma banca de professores.
 
 4) Avaliação e refinamento da proposta de solução:
 - Os professores participantes irão avaliar a solução proposta por cada equipe e sugerir alterações caso necessário.
@@ -44,7 +44,7 @@ Os seguintes artefatos devem ser entregues:
 ## Avaliações
 
 - A nota final atribuída ao projeto será a média aritmética entre a nota do professor da disciplina e a nota da banca avaliadora da apresentação no Dia T.
-- A nota do professor da disciplina será composta por cinco notas, correspondentes às tarefas entregues nas sprints do projeto.
+- A nota do professor da disciplina será composta por cinco notas, correspondentes às entregas das sprints definidas no planejamento de entregas.
 
 ## Planejamento de entregas
 
