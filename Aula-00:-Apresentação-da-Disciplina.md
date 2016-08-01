@@ -59,3 +59,4 @@ Os seguintes artefatos devem ser entregues:
 
 ## Links Externos
 - [Aprenda Scrum em 9 minutos](https://www.youtube.com/watch?v=XfvQWnRgxG0)
+- [Visão de produto no Scrum](https://www.youtube.com/watch?v=vg1S1WYZa6o)
