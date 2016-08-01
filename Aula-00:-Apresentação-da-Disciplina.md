@@ -44,7 +44,7 @@ Os seguintes artefatos devem ser entregues:
 ## Avaliações
 
 - A nota final atribuída ao projeto será a média aritmética entre a nota do professor da disciplina e a nota da banca avaliadora da apresentação no Dia T.
-- A nota do professor da disciplina será composta por quatro notas, correspondentes às entregas definidas no cronograma do projeto.
+- A nota do professor da disciplina será composta por cinco notas, correspondentes às tarefas entregues nas sprints do projeto.
 
 ## Marcos do projeto
 - Sprint 1: 02/09
