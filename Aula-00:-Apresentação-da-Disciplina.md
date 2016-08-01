@@ -25,7 +25,7 @@ Desenvolver o projeto de um sistema Web utilizando os conceitos e tecnologias es
 - Cada solução implementada será avaliada pelos professores da disciplina quanto ao alinhamento ao escopo e aos testes de software definidos.
 
 7) Apresentação do projeto:
-- Cada equipe irá apresentar o projeto à comunidade acadêmica.
+- Cada equipe irá apresentar o projeto à comunidade acadêmica no Dia T.
 
 ## Cronograma
 
