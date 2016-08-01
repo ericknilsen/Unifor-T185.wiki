@@ -30,3 +30,12 @@ Desenvolver o projeto de um sistema Web utilizando os conceitos e tecnologias es
 ## Cronograma
 
 ![](https://github.com/ericknilsen/Unifor-T185/blob/master/Cronograma.jpeg)
+
+
+## Artefatos
+
+- Documento de arquitetura de software
+- Documento de requisitos
+- Modelo de dados
+- Casos de teste
+- Manual do usuário
