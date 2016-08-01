@@ -48,9 +48,10 @@ Os seguintes artefatos devem ser entregues:
 
 ## Marcos do projeto
 - Sprint 1: 02/09
-- Sprint 2: 30/09
-- Sprint 3: 21/10
-- Sprint 4: 18/11
+- Sprint 2: 23/09
+- Sprint 3: 14/10
+- Sprint 4: 04/11
+- Sprint 5: 25/11
 
 ### Tarefas da Sprint 1:
 - Documento de Requisitos
