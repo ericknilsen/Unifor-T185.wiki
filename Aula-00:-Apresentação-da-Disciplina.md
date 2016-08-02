@@ -56,14 +56,14 @@ Os seguintes artefatos devem ser entregues:
 - Casos de teste
 - Implementação de conjunto de funcionalidades definidas por projeto
 
-### Tarefas da Sprint 3: 14/10
+### Entregas da Sprint 3: 14/10
 - Implementação de conjunto de funcionalidades definidas por projeto
 
-### Tarefas da Sprint 4: 04/11
+### Entregas da Sprint 4: 04/11
 - Documento de arquitetura de software
 - Implementação de conjunto de funcionalidades definidas por projeto
 
-### Tarefas da Sprint 5: 25/11
+### Entregas da Sprint 5: 25/11
 - Manual do usuário
 - Implementação de conjunto de funcionalidades definidas por projeto
 
