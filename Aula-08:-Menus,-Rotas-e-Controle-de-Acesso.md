@@ -1,3 +1,12 @@
+## Configuração
+
+1) Baixe a aplicação app-menu
+
+2) No teminal, navegue para a pasta da aplicação e digite:
+
+```shel
+npm install
+```
 
 ## Navegação
 
