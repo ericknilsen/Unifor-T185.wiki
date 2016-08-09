@@ -12,7 +12,7 @@ npm install
 
 1) Definição da url base
 
-Edite o arquivo _index.html_ e acrescende a linha _<base href=".">_ dentro da tag <head>:
+Edite o arquivo _index.html_ e acrescende a linha _<base href=".">_ dentro da tag \<head\>:
 ```html
 <head>
     <base href=".">
