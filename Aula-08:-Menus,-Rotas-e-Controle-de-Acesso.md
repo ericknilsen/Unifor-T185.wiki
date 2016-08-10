@@ -59,5 +59,12 @@ export const routes: RouterConfig = [
 export const APP_ROUTER_PROVIDERS = [ provideRouter(routes) ];
 ```
 
-Por enquanto, temos apenas o arquivo de rotas do módulo de Aluno (_AlunosRoutes_) que acabamos de criar. Quando for definido um arquivo de rotas para o módulo de Curso (_CursosRoutes_), este deve também ser incluído em _app-routes.ts_
+Por enquanto, temos apenas o arquivo de rotas do módulo de Aluno (_AlunosRoutes_) que acabamos de criar. Quando for definido um arquivo de rotas para o módulo de Curso (_CursosRoutes_), este deve também ser incluído em _app-routes.ts_, conforme o código abaixo:
 
+```typescript
+export const routes: RouterConfig = [
+	...AlunosRoutes,
+...CursosRoutes
+]; 
+```
+O operador _..._ é utilizado para concatenar arrays (neste caso, arrays de rotas).
