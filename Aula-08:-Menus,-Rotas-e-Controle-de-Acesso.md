@@ -44,3 +44,20 @@ export const AlunosRoutes: RouterConfig = [
 ```
 
 Neste arquivo são mapeadas as rotas para os componentes do módulo de Aluno. Os atributos _path_ e _component_ de _RouterConfig_ identificam a url de navegação e o componente associado, respectivamente. Dessa maneira, quando uma url na forma _\<caminho da aplicacao\>/aluno-listar_ for acessada, o componente _AlunoListarComponent_ será acionado e exibirá a view correspondente. A última linha do mapeamento indica que será exibida a listagem de alunos por padrão.
+
+Agora é preciso criar um arquivo de rotas global, que irá agrupar todos os arquivos de rotas da aplicação. 
+Crie o arquivo de rotas global _app/app-routes.ts_:
+
+```typescript
+import { provideRouter, RouterConfig } from '@angular/router'; 
+import { AlunosRoutes } from './components/alunos/alunos-routes';
+
+export const routes: RouterConfig = [
+	...AlunosRoutes
+]; 
+
+export const APP_ROUTER_PROVIDERS = [ provideRouter(routes) ];
+```
+
+Por enquanto, temos apenas o arquivo de rotas do módulo de Aluno (_AlunosRoutes_) que acabamos de criar. Quando for definido um arquivo de rotas para o módulo de Curso (_CursosRoutes_), este deve também ser incluído em _app-routes.ts_
+
