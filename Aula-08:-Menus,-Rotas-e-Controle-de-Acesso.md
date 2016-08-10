@@ -67,5 +67,16 @@ export const routes: RouterConfig = [
 ]; 
 ```
 
+Por fim, precisamos inicializar o arquivo de rotas globais criado, importando-o em _app/main.ts_:
 
+```typescript
+import { bootstrap }    from '@angular/platform-browser-dynamic';
+import { AppComponent } from './app.component';
+import { APP_ROUTER_PROVIDERS } from './app-routes';
+
+bootstrap(AppComponent, [
+	APP_ROUTER_PROVIDERS
+])
+.catch(err => console.error(err));
+```
 
