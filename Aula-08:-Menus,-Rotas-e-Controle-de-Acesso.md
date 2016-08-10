@@ -43,4 +43,4 @@ export const AlunosRoutes: RouterConfig = [
 ];
 ```
 
-Neste arquivo são mapeadas as rotas para os componentes do módulo de Aluno. Os atributos _path_ e _component_ de _RouterConfig_ identificam a url de navegação e o componente associado, respectivamente. Dessa maneira, quando uma url na forma _<caminho da aplicacao>/aluno-listar_ for acessada, o componente _AlunoListarComponent_ será acionado e exibirá a view correspondente. A última linha do mapeamento indica que será exibida a listagem de alunos por padrão.
+Neste arquivo são mapeadas as rotas para os componentes do módulo de Aluno. Os atributos _path_ e _component_ de _RouterConfig_ identificam a url de navegação e o componente associado, respectivamente. Dessa maneira, quando uma url na forma _\<caminho da aplicacao\>/aluno-listar_ for acessada, o componente _AlunoListarComponent_ será acionado e exibirá a view correspondente. A última linha do mapeamento indica que será exibida a listagem de alunos por padrão.
