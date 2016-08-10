@@ -5,7 +5,7 @@
 2) No teminal, navegue para a pasta da aplicação e digite:
 
 ```shel
-npm install
+**npm install**
 ```
 
 ## Navegação
