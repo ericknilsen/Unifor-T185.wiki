@@ -22,4 +22,25 @@ Edite o arquivo _index.html_ e acrescende a linha _<base href=".">_ dentro da ta
 
 O parâmetro _href="."_ indica que a aplicação será carregada a partir da mesma url do servidor (no nosso caso, _http://localhost:3000/_). Caso fosse utilizado _href="teste"_, a aplicação seria acessada pelo caminho _http://localhost:3000/teste_. 
 
-2) 
+2) Mapeamento de rotas de navegação
+
+As configurações de navegação do Angular 2 são definidos em objetos do tipo _RouterConfig_
+
+Crie o arquivo _app/components/alunos/alunos-routes.ts_:
+```javascript
+import { RouterConfig } from '@angular/router'; 
+import { AlunoListarComponent } from './aluno-listar-component';
+import { AlunoCadastrarComponent } from './aluno-cadastrar-component';
+import { AlunoEditarComponent } from './aluno-editar-component';
+import { AlunoVisualizarComponent } from './aluno-visualizar-component';
+
+export const AlunosRoutes: RouterConfig = [
+	{ path: 'aluno-listar', component: AlunoListarComponent }, 
+	{ path: 'aluno-cadastrar', component: AlunoCadastrarComponent }, 
+	{ path: 'aluno-editar/:id', component: AlunoEditarComponent },
+	{ path: 'aluno-visualizar/:id', component: AlunoVisualizarComponent },
+	{ path: '', redirectTo: '/aluno-listar', terminal: true }
+];
+```
+
+Neste arquivo são mapeadas as rotas para os componentes do módulo de Aluno. Os atributos _path_ e _component_ de _RouterConfig_ identificam a url de navegação e o componente associado, respectivamente. Dessa maneira, quando uma url na forma _<caminho da aplicacao>/aluno-listar_ for acessada, o componente _AlunoListarComponent_ será acionado e exibirá a view correspondente. A última linha do mapeamento indica que será exibida a listagem de alunos por padrão.
