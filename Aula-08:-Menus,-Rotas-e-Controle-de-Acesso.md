@@ -63,9 +63,7 @@ Por enquanto, temos apenas o arquivo de rotas do módulo de Aluno (_AlunosRoutes
 
 ```typescript
 export const routes: RouterConfig = [
-	...AlunosRoutes,
-
-...CursosRoutes
+	...AlunosRoutes,...CursosRoutes
 ]; 
 ```
 
