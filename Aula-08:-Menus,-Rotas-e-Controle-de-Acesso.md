@@ -80,3 +80,39 @@ bootstrap(AppComponent, [
 .catch(err => console.error(err));
 ```
 
+3) Mapeamento das rotas de navegação
+
+```typescript
+import { Component } from '@angular/core';
+import { ROUTER_DIRECTIVES } from '@angular/router';
+
+@Component({
+  selector: 'meu-app',
+  template: `
+    <nav class="navbar navbar-inverse navbar-fixed-top">
+	  <div class="container">
+		<div class="navbar-header">
+		  <a class="navbar-brand" href="#">Kazale IT</a>
+		</div>
+		<div>
+		  <ul class="nav navbar-nav">
+		  	<li><a [routerLink]="['/aluno-listar']">Alunos</a></li>
+		  </ul>
+		</div>
+	  </div>
+	</nav>
+    <br /><br /><br />
+	<router-outlet></router-outlet>
+	`,
+	directives: [ ROUTER_DIRECTIVES ]
+})
+export class AppComponent {
+}
+```
+
+
+### Referências
+
+- [DevDocs / Angular 2.0 TypeScript](http://devdocs.io/angular~2.0_typescript/)
+- [Kazale IT - Curso Básico de Angular 2](http://kazale.com/curso-basico-angular-2/)
+- [Angular DOCS](https://angular.io/docs/ts/latest/)
