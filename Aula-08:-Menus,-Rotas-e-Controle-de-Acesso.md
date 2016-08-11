@@ -100,7 +100,7 @@ export class AppComponent {
 }
 ```
 
-Crie a página _app/menu.html_ com o seguinte conteúdo:
+Altere a página _app/menu.html_ para o seguinte conteúdo:
 
 ```html
 <div class="bs-example">
@@ -126,6 +126,8 @@ Crie a página _app/menu.html_ com o seguinte conteúdo:
 </div>
 <router-outlet></router-outlet>
 ```
+
+Repare que adicionamos um link no menu principal para a página de listagem de alunos, através da utilização do atributo _routerLink_ seguido do nome do mapeamento (path) encontrado no arquivo de rotas _app/components/alunos/alunos-routes.ts_. Foi incluída também a diretiva _<router-outlet>_ para o processamento da rota.
 
 ### Referências
 
