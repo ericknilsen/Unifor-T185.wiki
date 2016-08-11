@@ -82,34 +82,50 @@ bootstrap(AppComponent, [
 
 3) Mapeamento das rotas de navegação
 
+O processamento de uma rota depende da diretiva _router-outlet_ encontrada no módulo de rotas e navegação _@angular/router_.
+
+Para a utilização da diretiva _router-outlet_, devemos primeiro importar a definição _ROUTER_DIRECTIVES_, e registrá-la na metadata _directives_ da anotação _Component_.
+
+Altere o arquivo _app/app-component.ts_:
 ```typescript
 import { Component } from '@angular/core';
 import { ROUTER_DIRECTIVES } from '@angular/router';
 
 @Component({
   selector: 'meu-app',
-  template: `
-    <nav class="navbar navbar-inverse navbar-fixed-top">
-	  <div class="container">
-		<div class="navbar-header">
-		  <a class="navbar-brand" href="#">Kazale IT</a>
-		</div>
-		<div>
-		  <ul class="nav navbar-nav">
-		  	<li><a [routerLink]="['/aluno-listar']">Alunos</a></li>
-		  </ul>
-		</div>
-	  </div>
-	</nav>
-    <br /><br /><br />
-	<router-outlet></router-outlet>
-	`,
-	directives: [ ROUTER_DIRECTIVES ]
+  templateUrl: 'app/menu.html',
+  directives: [ROUTER_DIRECTIVES]
 })
 export class AppComponent {
 }
 ```
 
+Crie a página _app/menu.html_ com o seguinte conteúdo:
+
+```html
+<div class="bs-example">
+    <nav id="myNavbar" class="navbar navbar-default" role="navigation">     
+        <div class="container">                  
+            <div class="collapse navbar-collapse">
+                <ul class="nav navbar-nav">
+                    <li>
+                        <a [routerLink]="['/aluno-listar']">Alunos</a>                       
+                    </li>
+                    <li class="dropdown">
+                        <a href="" data-toggle="dropdown" class="dropdown-toggle">Menu com dropdown <b class="caret"></b></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="">Item 1</a></li>
+                            <li><a href="">Item 2</a></li>                                                      
+                            <li><a href="">Item 3</a></li>
+                        </ul>
+                    </li>
+                </ul>             
+            </div>
+        </div>
+    </nav>  
+</div>
+<router-outlet></router-outlet>
+```
 
 ### Referências
 
