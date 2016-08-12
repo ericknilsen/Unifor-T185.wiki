@@ -322,6 +322,72 @@ Neste componente é utilizado um objeto do tipo _Route_ para realizar a navegaç
 
 ```
 
+* Edição
+
+Crie o arquivo _app/components/alunos/aluno-editar-component.ts_:
+```typescript
+import { Component } from '@angular/core';
+import { Aluno } from '../.././models/aluno';
+import { AlunoService } from '../.././services/aluno-service';
+import { OnInit } from '@angular/core';
+import { Router, ActivatedRoute, ROUTER_DIRECTIVES } from '@angular/router'; 
+
+@Component({
+	selector: 'aluno-editar',
+	templateUrl: 'app/views/alunos/editar.html',
+	providers: [ AlunoService ],
+	directives: [ ROUTER_DIRECTIVES ]
+})
+export class AlunoEditarComponent implements OnInit {
+
+	private id: number;
+	private aluno: Aluno;
+
+	constructor(
+		private route: ActivatedRoute, 
+		private router: Router, 
+		private alunoService: AlunoService) {
+	}
+
+	ngOnInit() {
+		this.id = +this.route.snapshot.params['id'];
+		this.aluno = this.alunoService.buscarPorId(this.id);
+	}
+
+	atualizar() {
+		this.alunoService.atualizar(this.id, this.aluno);
+		this.router.navigate(['/aluno-listar']);
+	}
+}
+```
+
+Crie o arquivo _app/views/alunos/editar_:
+```html
+<h1>Editar Aluno</h1>
+
+<div class="well">
+    <form role="form">
+        <div class="form-group">
+            <label class="control-label" for="nome">Nome</label>
+            <input type="text" class="form-control" name="nome" 
+                id="nome" [(ngModel)]="aluno.nome">
+        </div>
+        <div class="form-group">
+            <label class="control-label" for="email">Email</label>
+            <input type="email" class="form-control" name="email" 
+                id="email" [(ngModel)]="aluno.email">
+        </div>
+        <div class="form-group text-center">
+            <button class="btn btn-success" (click)="atualizar()">
+                Atualizar
+            </button>
+			<a class="btn btn-default" [routerLink]="['/aluno-listar']">
+                Voltar
+            </a>
+        </div>
+    </form>
+</div>
+```
 
 ### Referências
 
