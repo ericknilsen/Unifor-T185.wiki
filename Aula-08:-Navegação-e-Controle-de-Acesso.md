@@ -403,6 +403,28 @@ Crie o arquivo _app/views/alunos/editar.html_:
 
 ## Controle de acesso
 
+
+```typescript
+import { CanActivate }    from '@angular/router';
+import { Injectable } from '@angular/core';
+import { LoginService } from './services/login-service';
+import { Router } from '@angular/router';
+
+@Injectable()
+export class LoginGuard implements CanActivate {
+  
+	constructor(private loginService: LoginService, private router: Router){
+	}
+
+  	canActivate() {
+  		if (this.loginService.logado()) {
+  			return true;
+  		}
+  		this.router.navigate(['/login']);
+  	}
+}
+```
+
 ### Referências
 
 - [DevDocs / Angular 2.0 TypeScript](http://devdocs.io/angular~2.0_typescript/)
