@@ -133,6 +133,7 @@ Repare que adicionamos um link no menu principal para a página de listagem de a
 
 * Listagem
 
+Crie o arquivo _app/components/alunos/aluno-listar-component.ts_:
 ```typescript
 import { Component } from '@angular/core';
 import { Aluno } from '../.././models/aluno';
@@ -164,6 +165,7 @@ export class AlunoListarComponent implements OnInit {
 }
 ```
 
+Crie o arquivo _app/views/alunos/listar.html_:
 ```html
 <h1>Listagem de Alunos</h1>
 
@@ -202,8 +204,8 @@ export class AlunoListarComponent implements OnInit {
 
 * Visualização
 
+Crie o arquivo _app/components/alunos/aluno-visualizar-components.ts_:
 ```typescript
-
 import { Component } from '@angular/core';
 import { Aluno } from '../.././models/aluno';
 import { AlunoService } from '../.././services/aluno-service';
@@ -237,6 +239,7 @@ A variável route do tipo _ActivatedRoute_ é utilizada para obtenção do parâ
 
 O operador ‘+’ é utilizado para converter o valor do ‘id’ para número.
 
+Crie o arquivo _app/views/alunos/visualizar.html_:
 ```html
 <h1>Visualizar Aluno</h1>
 
@@ -261,6 +264,7 @@ O operador ‘+’ é utilizado para converter o valor do ‘id’ para número.
 
 * Cadastro
 
+Crie o arquivo _app/components/alunos/aluno-cadastrar-component.ts_:
 ```typescript
 import { Component } from '@angular/core';
 import { Aluno } from '../.././models/aluno';
@@ -294,6 +298,7 @@ export class AlunoCadastrarComponent implements OnInit {
 
 Neste componente é utilizado um objeto do tipo _Route_ para realizar a navegação para a página de listagem de alunos ao fim do cadastro.
 
+Crie o arquivo _app/views/alunos/cadastrar.html_:
 ```html
 <h1>Cadastrar Aluno</h1>
 
@@ -361,7 +366,7 @@ export class AlunoEditarComponent implements OnInit {
 }
 ```
 
-Crie o arquivo _app/views/alunos/editar_:
+Crie o arquivo _app/views/alunos/editar.html_:
 ```html
 <h1>Editar Aluno</h1>
 
