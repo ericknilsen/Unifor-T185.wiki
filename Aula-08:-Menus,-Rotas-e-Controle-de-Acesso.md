@@ -199,6 +199,63 @@ export class AlunoListarComponent implements OnInit {
     </table>
 </div>
 ```
+
+* Visualização
+
+```typescript
+
+import { Component } from '@angular/core';
+import { Aluno } from '../.././models/aluno';
+import { AlunoService } from '../.././services/aluno-service';
+import { OnInit } from '@angular/core';
+import { ROUTER_DIRECTIVES, ActivatedRoute } from '@angular/router';
+
+@Component({
+	selector: 'aluno-visualizar',
+	templateUrl: 'app/views/alunos/visualizar.html',
+	providers: [ AlunoService ],
+	directives: [ ROUTER_DIRECTIVES ]
+})
+export class AlunoVisualizarComponent implements OnInit {
+
+	private id: number;
+	private aluno: Aluno;
+
+	constructor(
+		private route: ActivatedRoute, 
+		private alunoService: AlunoService) {
+	}
+
+	ngOnInit() {
+		this.id = +this.route.snapshot.params['id'];
+		this.aluno = this.alunoService.buscarPorId(this.id);
+	}
+}
+```
+
+```html
+<h1>Visualizar Aluno</h1>
+
+<div>
+    <table class="table table-striped">
+        <tr>
+            <th>Nome</th>
+			<td>{{ aluno.nome }}</td>
+		</tr>
+		<tr>
+            <th>Email</th>
+            <td>{{ aluno.email }}</td>
+        </tr>
+    </table>
+	<div class="text-center">
+		<a class="btn btn-default" [routerLink]="['/aluno-listar']">
+			Voltar
+		</a>
+	</div>
+</div>
+```
+
+
 ### Referências
 
 - [DevDocs / Angular 2.0 TypeScript](http://devdocs.io/angular~2.0_typescript/)
