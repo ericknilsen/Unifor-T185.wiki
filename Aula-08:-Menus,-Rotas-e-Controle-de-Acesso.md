@@ -397,6 +397,7 @@ Crie o arquivo _app/views/alunos/editar.html_:
 ### Exercício
 
 1) Acrescente um item para manter cursos no menu utilizando os elementos de navegação vistos na aula.
+
 2) Altere a implementação dos Services para consumir os [serviços REST já construídos](https://github.com/ericknilsen/Unifor-T185/wiki/Aula-04:-Cria%C3%A7%C3%A3o-da-Camada-de-Servi%C3%A7o) utilizando requisições HTTP.
 
 ### Referências
