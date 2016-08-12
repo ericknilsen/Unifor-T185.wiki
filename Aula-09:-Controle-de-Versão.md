@@ -19,3 +19,5 @@ git add *
 git commit -m "first commit"
 git push -u origin master
 ```
+
+5) Para controle de versão via Git no Eclipse, acesse [aqui](https://github.com/ericknilsen/Aulas/wiki/Manual-GIt---Eclipse)
