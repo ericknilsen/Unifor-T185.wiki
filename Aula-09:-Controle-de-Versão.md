@@ -10,6 +10,11 @@ git init
 git remote add origin https://github.com/<seu usuario>/T185.git
 git config --global user.email "<seu email>"
 git config --global user.name "seu nome"
+```
+
+4) Adicione os arquivos do projeto no diretório e execute: 
+
+```script
 git add *
 git commit -m "first commit"
 git push -u origin master
