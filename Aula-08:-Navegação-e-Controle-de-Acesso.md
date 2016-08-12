@@ -204,7 +204,7 @@ Crie o arquivo _app/views/alunos/listar.html_:
 
 * Visualização
 
-Crie o arquivo _app/components/alunos/aluno-visualizar-components.ts_:
+Crie o arquivo _app/components/alunos/aluno-visualizar-component.ts_:
 ```typescript
 import { Component } from '@angular/core';
 import { Aluno } from '../.././models/aluno';
