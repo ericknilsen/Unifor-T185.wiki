@@ -292,7 +292,9 @@ export class AlunoCadastrarComponent implements OnInit {
 }
 ```
 
-```typescript
+Neste componente é utilizado um objeto do tipo _Route_ para realizar a navegação para a página de listagem de alunos ao fim do cadastro.
+
+```html
 <h1>Cadastrar Aluno</h1>
 
 <div class="well">
