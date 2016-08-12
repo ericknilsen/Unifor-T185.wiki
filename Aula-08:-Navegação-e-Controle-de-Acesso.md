@@ -483,7 +483,9 @@ export const APP_ROUTER_PROVIDERS = [
 
 ### Exercício
 1) Crie um item no menu para realizar o logout do sistema.
+
 2) Realize o controle de acesso para as páginas de curso criadas no exercício anterior.
+
 3) Altere a função _logar()_ em _login-service.ts_ para verificar se as credenciais inseridas na tela de login correspondem a um usuário cadastrado no banco de dados da aplicação. Para isso, crie um novo recurso REST na camada de serviços e acesse-o a partir de em _login-service.ts_.
 
 ### Referências
