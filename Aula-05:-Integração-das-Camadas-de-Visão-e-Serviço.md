@@ -133,7 +133,7 @@ export class FormAlunoComponent implements OnInit {
 }
 ```
 
-4) Modifique o arquivo _app/view/form-aluno.html
+4) Modifique o arquivo _app/view/form-aluno.html_
 
 Inclua a _div_:
 
@@ -161,7 +161,7 @@ Ao clicar nos botões de editar e excluir, serão passados os alunos ao componen
 
 ## Configurando o CORS
 
-Ao executar a aplicação, você verá um erro no console do navegador: '_Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource_'. Isso ocorre porque o front-end está fora do servidor de aplicação (no nosso caso, o JBOSS), e por padrão tais requisições são bloqueadas. Para contornar esse problema, temos duas opções. A primeira consiste em mover o front-end para o WebContent da nossa aplicação web dinâmica no JBOSS. A segunda é criar um filtro no back-end para desbloquear requisições HTTP vindas de fora do servidor de aplicação. Iremos adotar a segunda opção seguindo os passos seguintes: 
+Ao executar a aplicação, você verá um erro no console do navegador: '_Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource_'. Isso ocorre porque o front-end está fora do servidor de aplicação (no nosso caso, o JBOSS), e por padrão tais requisições são bloqueadas. Para contornar esse problema, temos duas opções. A primeira consiste em mover o front-end para o WebContent da nossa aplicação Web dinâmica no JBOSS. A segunda é criar um filtro no back-end para desbloquear requisições HTTP vindas de fora do servidor de aplicação. Iremos adotar a segunda opção seguindo os passos seguintes: 
 
 1) Baixe as versões mais atuais das bibliotecas [java-property-utils.jar](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.thetransactioncompany%22%20AND%20a%3A%22java-property-utils%22) e [cors-filter.jar](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.thetransactioncompany%22%20AND%20a%3A%22cors-filter%22)
 
