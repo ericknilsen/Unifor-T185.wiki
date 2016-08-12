@@ -129,6 +129,40 @@ Altere a página _app/menu.html_ para o seguinte conteúdo:
 
 Repare que adicionamos um link no menu principal para a página de listagem de alunos, através da utilização do atributo _routerLink_ seguido do nome do mapeamento (path) encontrado no arquivo de rotas _app/components/alunos/alunos-routes.ts_. Foi incluída também a diretiva _<router-outlet>_ para o processamento da rota.
 
+4) Criação das views
+
+Listagem
+
+```typescript
+import { Component } from '@angular/core';
+import { Aluno } from '../.././models/aluno';
+import { AlunoService } from '../.././services/aluno-service';
+import { OnInit } from '@angular/core';
+import { ROUTER_DIRECTIVES } from '@angular/router';
+
+@Component({
+	selector: 'aluno-listar',
+	templateUrl: 'app/views/alunos/listar.html',
+	providers: [ AlunoService ],
+	directives: [ ROUTER_DIRECTIVES ]
+})
+export class AlunoListarComponent implements OnInit {
+
+	private alunos: Aluno[];
+
+	constructor(private alunoService: AlunoService) {
+	}
+
+	ngOnInit() {
+		this.alunos = this.alunoService.listarTodos();
+	}
+
+	excluir(id: number) {
+		this.alunoService.excluir(id);
+		this.alunos = this.alunoService.listarTodos();
+	}
+}
+```
 ### Referências
 
 - [DevDocs / Angular 2.0 TypeScript](http://devdocs.io/angular~2.0_typescript/)
