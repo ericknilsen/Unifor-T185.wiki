@@ -233,6 +233,10 @@ export class AlunoVisualizarComponent implements OnInit {
 }
 ```
 
+A variável route do tipo _ActivatedRoute_ é utilizada para obtenção do parâmetro _id_ definido na url da visualização de um aluno. Sua instanciação ocorre via injeção de dependência no método construtor do componente.
+
+O operador ‘+’ é utilizado para converter o valor do ‘id’ para número.
+
 ```html
 <h1>Visualizar Aluno</h1>
 
