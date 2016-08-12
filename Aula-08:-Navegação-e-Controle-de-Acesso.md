@@ -462,6 +462,24 @@ export const AlunosRoutes: RouterConfig = [
 	}
 ];
 ```
+
+Altere o arquivo _app/app-routes.ts_ para:
+```typescript
+import { provideRouter, RouterConfig } from '@angular/router'; 
+import { AlunosRoutes } from './components/alunos/alunos-routes';
+import { LoginRoutes } from './components/autenticacao/login-routes';
+import { AUTH_PROVIDERS } from './components/autenticacao/login-routes';
+
+export const routes: RouterConfig = [
+	...AlunosRoutes,
+	...LoginRoutes
+]; 
+
+export const APP_ROUTER_PROVIDERS = [ 
+	provideRouter(routes),
+	AUTH_PROVIDERS
+];
+```
 ### Referências
 
 - [DevDocs / Angular 2.0 TypeScript](http://devdocs.io/angular~2.0_typescript/)
