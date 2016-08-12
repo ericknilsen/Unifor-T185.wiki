@@ -259,6 +259,67 @@ O operador ‘+’ é utilizado para converter o valor do ‘id’ para número.
 </div>
 ```
 
+* Cadastro
+
+```typescript
+import { Component } from '@angular/core';
+import { Aluno } from '../.././models/aluno';
+import { AlunoService } from '../.././services/aluno-service';
+import { OnInit } from '@angular/core';
+import { Router, ROUTER_DIRECTIVES } from '@angular/router'; 
+
+@Component({
+	selector: 'aluno-cadastrar',
+	templateUrl: 'app/views/alunos/cadastrar.html',
+	providers: [ AlunoService ],
+	directives: [ ROUTER_DIRECTIVES ]
+})
+export class AlunoCadastrarComponent implements OnInit {
+
+	private aluno: Aluno;
+
+	constructor(private router: Router, private alunoService: AlunoService) {
+	}
+
+	ngOnInit() {
+		this.aluno = new Aluno();
+	}
+
+	cadastrar() {
+		this.alunoService.cadastrar(this.aluno);
+		this.router.navigate(['/aluno-listar']);
+	}
+}
+```
+
+```typescript
+<h1>Cadastrar Aluno</h1>
+
+<div class="well">
+    <form role="form">
+        <div class="form-group">
+            <label class="control-label" for="nome">Nome</label>
+            <input type="text" class="form-control" name="nome" 
+                id="nome" [(ngModel)]="aluno.nome">
+        </div>
+        <div class="form-group">
+            <label class="control-label" for="email">Email</label>
+            <input type="email" class="form-control" name="email" 
+                id="email" [(ngModel)]="aluno.email">
+        </div>
+        <div class="form-group text-center">
+            <button class="btn btn-success" (click)="cadastrar()">
+                Cadastrar
+            </button>
+			<a class="btn btn-default" [routerLink]="['/aluno-listar']">
+                Voltar
+            </a>
+        </div>
+    </form>
+</div>
+
+```
+
 
 ### Referências
 
