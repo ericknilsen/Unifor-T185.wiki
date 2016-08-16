@@ -35,10 +35,12 @@ Desenvolver o projeto de um sistema Web utilizando os conceitos e tecnologias es
 ## Artefatos
 
 Os seguintes artefatos devem ser entregues:
-- Documento de arquitetura de software
+- Termo de Abertura do Projeto (TAP)
+- Estrutura Analítica do Projeto (EAP)
 - Documento de requisitos
 - Modelo de dados
 - Protótipo evolutivo
+- Documento de arquitetura de software
 - Manual do usuário
 
 ## Avaliações
@@ -49,11 +51,13 @@ Os seguintes artefatos devem ser entregues:
 ## Planejamento de entregas
 
 ### Entregas da Sprint 1: 02/09
+- Termo de Abertura do Projeto (TAP)
+- Estrutura Analítica do Projeto (EAP)
 - Documento de Requisitos
-- Modelo de Dados
 
 ### Entregas da Sprint 2: 23/09
 - Protótipo evolutivo
+- Modelo de Dados
 - Implementação de conjunto de funcionalidades definidas por projeto
 
 ### Entregas da Sprint 3: 14/10
