@@ -38,7 +38,7 @@ Os seguintes artefatos devem ser entregues:
 - Documento de arquitetura de software
 - Documento de requisitos
 - Modelo de dados
-- Casos de teste
+- Protótipo evolutivo
 - Manual do usuário
 
 ## Avaliações
@@ -53,7 +53,7 @@ Os seguintes artefatos devem ser entregues:
 - Modelo de Dados
 
 ### Entregas da Sprint 2: 23/09
-- Casos de teste
+- Protótipo evolutivo
 - Implementação de conjunto de funcionalidades definidas por projeto
 
 ### Entregas da Sprint 3: 14/10
