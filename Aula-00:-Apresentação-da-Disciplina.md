@@ -77,29 +77,33 @@ Os seguintes artefatos devem ser entregues:
 ## Equipes
 
 Equipe 1: Gerenciador de bolão
-André Fiorito
-André Froes
-Lucas Félix
-Samuel
+
+- André Fiorito
+- André Froes
+- Lucas Félix
+- Samuel
 
 Equipe 2: Gerenciador de serviços
-Roberto Evangelista
-Yuri
-Jefferson Inácio
-Fabrício Melo
+
+- Roberto Evangelista
+- Yuri
+- Jefferson Inácio
+- Fabrício Melo
 
 Equipe 3: Venda de remédios
-Rômulo
-Juan
-Débora
-Ana Raquel
-Arley
+
+- Rômulo
+- Juan
+- Débora
+- Ana Raquel
+- Arley
 
 Equipe 4: Sistema de monitoria
-James
-Matheus
-Jordan
-Enilton
+
+- James
+- Matheus
+- Jordan
+- Enilton
 
 
 ## Links Externos
