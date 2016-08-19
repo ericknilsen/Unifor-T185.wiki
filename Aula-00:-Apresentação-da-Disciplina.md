@@ -71,6 +71,13 @@ Os seguintes artefatos devem ser entregues:
 - Manual do usuário
 - Implementação de conjunto de funcionalidades definidas por projeto
 
+## Apresentações
+[Construindo Estórias de Usuário](https://drive.google.com/drive/folders/0B8K4IyiBSlnNM1c2bERxS0gyZzg?usp=sharing)
+
+## Equipes
+
+
+
 ## Links Externos
 - [Aprenda Scrum em 9 minutos](https://www.youtube.com/watch?v=XfvQWnRgxG0)
 - [Visão de produto no Scrum](https://www.youtube.com/watch?v=vg1S1WYZa6o)
