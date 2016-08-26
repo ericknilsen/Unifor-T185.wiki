@@ -72,7 +72,7 @@ Os seguintes artefatos devem ser entregues:
 - Implementação de conjunto de funcionalidades definidas por projeto
 
 ## Apresentações
-[Construindo Estórias de Usuário](https://drive.google.com/drive/folders/0B8K4IyiBSlnNM1c2bERxS0gyZzg?usp=sharing)
+[Construindo Estórias de Usuário](https://docs.google.com/presentation/d/1bQhMbR6lNXKm8Y8BtWCCj7scDtksWDE1SuC4M4Fweyg/edit?usp=sharing)
 
 ## Equipes
 
