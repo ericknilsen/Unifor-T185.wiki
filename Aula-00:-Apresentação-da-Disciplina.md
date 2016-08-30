@@ -37,6 +37,7 @@ Desenvolver o projeto de um sistema Web utilizando os conceitos e tecnologias es
 Os seguintes artefatos devem ser entregues:
 - Termo de Abertura do Projeto (TAP)
 - Estrutura Analítica do Projeto (EAP)
+- Projeto Completo
 - Estórias de Usuário
 - Modelo Entidade Relacionamento (MER)
 - Protótipo Evolutivo
@@ -56,9 +57,9 @@ Os seguintes artefatos devem ser entregues:
 - Estórias de Usuário
 
 ### Entregas da Sprint 2: 23/09
+- Projeto Completo
 - Protótipo Evolutivo
 - Modelo Entidade Relacionamento (MER)
-- Implementação de conjunto de funcionalidades definidas por projeto
 
 ### Entregas da Sprint 3: 14/10
 - Implementação de conjunto de funcionalidades definidas por projeto
