@@ -11,3 +11,41 @@
 - 04/11/2016 - Entregas da Sprint 4
 - 25/11/2016 - Entregas da Sprint 5
 
+
+## Apresentações
+[Construindo Estórias de Usuário](https://docs.google.com/presentation/d/1bQhMbR6lNXKm8Y8BtWCCj7scDtksWDE1SuC4M4Fweyg/edit?usp=sharing)
+
+
+## [Modelos](https://github.com/ericknilsen/Unifor-T185/tree/master/modelos) 
+
+
+## Equipes
+
+Equipe 1: Gerenciador de bolão
+
+- André Fiorito
+- André Froes
+- Lucas Félix
+- Samuel
+
+Equipe 2: Gerenciador de serviços
+
+- Roberto Evangelista
+- Yuri
+- Jefferson Inácio
+- Fabrício Melo
+
+Equipe 3: Venda de remédios
+
+- Rômulo
+- Juan
+- Débora
+- Ana Raquel
+- Arley
+
+Equipe 4: Sistema de monitoria
+
+- James
+- Matheus
+- Jordan
+- Enilton
