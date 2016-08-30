@@ -16,10 +16,10 @@
 [Construindo Estórias de Usuário](https://docs.google.com/presentation/d/1bQhMbR6lNXKm8Y8BtWCCj7scDtksWDE1SuC4M4Fweyg/edit?usp=sharing)
 
 
-## [Modelos](https://github.com/ericknilsen/Unifor-T185/tree/master/modelos) 
+### [Modelos](https://github.com/ericknilsen/Unifor-T185/tree/master/modelos) 
 
 
-## Equipes
+### Equipes
 
 Equipe 1: Gerenciador de bolão
 
