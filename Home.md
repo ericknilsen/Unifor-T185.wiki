@@ -16,8 +16,11 @@
 [Construindo Estórias de Usuário](https://docs.google.com/presentation/d/1bQhMbR6lNXKm8Y8BtWCCj7scDtksWDE1SuC4M4Fweyg/edit?usp=sharing)
 
 
-### [Modelos](https://github.com/ericknilsen/Unifor-T185/tree/master/modelos) 
+### Modelos
 
+- [Projeto](https://github.com/ericknilsen/Unifor-T185/tree/master/modelos) 
+- [Estórias de usuário](https://github.com/ericknilsen/SAD/issues/1)
+- [Documento de arquitetura](https://github.com/ericknilsen/SAD/wiki/Documento-de-Arquitetura-de-Software)
 
 ### Equipes
 
