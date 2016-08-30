@@ -21,21 +21,21 @@
 
 ### Equipes
 
-Equipe 1: Gerenciador de bolão
+Equipe 1: Bolão
 
 - André Fiorito
 - André Froes
 - Lucas Félix
 - Samuel
 
-Equipe 2: Gerenciador de serviços
+Equipe 2: Cartão de vacina
 
 - Roberto Evangelista
 - Yuri
 - Jefferson Inácio
 - Fabrício Melo
 
-Equipe 3: Venda de remédios
+Equipe 3: Pontos de promoções
 
 - Rômulo
 - Juan
@@ -43,7 +43,7 @@ Equipe 3: Venda de remédios
 - Ana Raquel
 - Arley
 
-Equipe 4: Sistema de monitoria
+Equipe 4: Serviços para carros
 
 - James
 - Matheus
