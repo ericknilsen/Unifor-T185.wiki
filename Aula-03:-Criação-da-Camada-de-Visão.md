@@ -341,7 +341,7 @@ export class FormAlunoComponent{
 }
 ```
 
-Neste método, todos os validadores agrupados em _alunoForm_ são verificados. O atributo _valid_ indica se as regras definidas em um validador foram obedecidas. O atributo _pristine_ com valor _false_ indica que o campo foi editado. Checamos esse estado porque não queremos que a mensagem de erro seja exibida sem ao menos o usuário ter alterado o seu valor.
+Neste método, todos os validadores agrupados em _alunoForm_ são verificados. O atributo _valid_ indica se as regras definidas em um validador foram obedecidas. O atributo _pristine_ com valor _false_ significa que o campo foi editado. Checamos esse estado porque não queremos que a mensagem de erro seja exibida sem ao menos o usuário ter alterado o seu valor.
 
 3) Inclua os elementos de validação no formulário.
 
@@ -378,6 +378,7 @@ Atributos do formulário:
      <button type="submit" class="btn btn-primary" [disabled]="!alunoForm.valid">Enviar</button>
 </form>
 ```
+Para fazer o bind de um objeto _ControlGroup_ na view, é necessário referenciá-lo utilizando a diretiva ngFormModel. Da mesma forma, precisamos fazer o bind das mensagens de validação por meio da diretiva _ngControl_.
 
 ## Service
 
