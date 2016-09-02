@@ -13,29 +13,28 @@ Esta view contém um formulário para cadastro de um aluno e sua associação a 
 <div class="container">
     <h2 class="text-center">Cadastro de Aluno</h2>
     <hr />
-
+    <div class="alert alert-success" role="alert">
+        Formulário enviado com sucesso!
+        <br /> {{debug()}}
+    </div>
+    
     <div class="col-md-4"></div>
     <div class="col-md-4">
-        <div class="alert alert-success" role="alert">
-            Formulário enviado com sucesso!
-            <br /> {{debug()}}
-        </div>
-
         <form>
             <div class="form-group">
-                <label class="control-label" for="nome">Nome</label>
+                <label class="control-label">Nome</label>
                 <input type="text" class="form-control" name="nome" id="nome">
             </div>
             <div class="form-group">
-                <label class="control-label" for="email">Email</label>
+                <label class="control-label">Email</label>
                 <input type="text" class="form-control" name="email" id="email">
             </div>
             <div class="form-group">
-                <label class="control-label" for="idade">Idade</label>
+                <label class="control-label">Idade</label>
                 <input type="text" class="form-control" name="idade" id="idade">
             </div>
             <div class="form-group">
-                <label class="control-label" for="curso">Curso</label>
+                <label class="control-label">Curso</label>
                 <select name="curso" id="curso" class="form-control">
                 <option value="">Selecione</option>
                 <option>
