@@ -54,13 +54,15 @@ Esta view contém um formulário para cadastro de um aluno e sua associação a 
 
 Nesta view é possível observar a utilização de classes do Bootstrap, como em _class="form-group"_ e _class="control-label"_. O Bootstrap é um framework que permite a criação de interfaces responsivas. A documentação dos seus componentes pode ser encontrada [aqui](http://getbootstrap.com.br/components/). 
 
-Em _{{debug()}}_ existe uma referência a um método contido no component associado a esta view. Nos próximos passos você entenderá como ocorre esta associação.
-
-Inclua a dependência abaixo no arquivo _index.html_:
+Inclua a dependência do Bootstrap no arquivo _index.html_:
 
 ```html
 <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
 ```
+
+
+Em _{{debug()}}_ existe uma referência a um método contido no component associado a esta view. Nos próximos passos você entenderá como ocorre esta associação.
+
 
 
 3) Crie os models de aluno e curso em _app/model/aluno.ts_ e _app/model/curso.ts_, respectivamente:
