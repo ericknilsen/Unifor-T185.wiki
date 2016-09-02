@@ -56,6 +56,13 @@ Nesta view é possível observar a utilização de classes do Bootstrap, como em
 
 Em _{{debug()}}_ existe uma referência a um método contido no component associado a esta view. Nos próximos passos você entenderá como ocorre esta associação.
 
+Inclua a dependência abaixo no arquivo _index.html_:
+
+```html
+<link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+```
+
+
 3) Crie os models de aluno e curso em _app/model/aluno.ts_ e _app/model/curso.ts_, respectivamente:
 
 As classes de Aluno e Curso representam entidades que compõem a view de aluno.
