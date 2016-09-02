@@ -10,46 +10,51 @@ A camada de visão do projeto aplicado será desenvolvida com HTML5, Bootstrap e
 Esta view contém um formulário para cadastro de um aluno e sua associação a determinado curso.
 
 ```html
-<div class="jumbotron">
-	<h2 class="text-center">Cadastro de Aluno</h2>
-	<hr />
-	<div class="alert alert-success" role="alert">
-		Formulário enviado com sucesso!
-		<br />
-		{{debug()}}
-	</div>
+<div class="container">
+    <h2 class="text-center">Cadastro de Aluno</h2>
+    <hr />
 
-	<form>
-		<div class="form-group">
-			<label class="control-label" for="nome">Nome</label>
-			<input type="text" class="form-control" name="nome" 
-				id="nome">
-		</div>
-		<div class="form-group">
-			<label class="control-label" for="email">Email</label>
-			<input type="text" class="form-control" name="email" 
-				id="email">
-		</div>
-		<div class="form-group">
-			<label class="control-label" for="idade">Idade</label>
-			<input type="text" class="form-control" name="idade" 
-				id="idade">
-		</div>
-		<div class="form-group">
-			<label class="control-label" for="curso">Curso</label>
-			<select name="curso" id="curso" class="form-control">
-				<option value="">Selecione</option>
-				<option>
-					
-				</option>
-			</select>
-		</div>
-		<hr />
-		<div class="form-group text-center">
-			<button type="submit" class="btn btn-primary"
-				>Enviar</button>
-		</div>
-	</form>
+    <div class="col-md-4"></div> 
+    <div class="col-md-4">   
+    <div class="alert alert-success" role="alert">
+        Formulário enviado com sucesso!
+        <br />
+        {{debug()}}
+    </div>
+     
+    <form>
+        <div class="form-group">
+            <label class="control-label" for="nome">Nome</label>
+            <input type="text" class="form-control" name="nome" 
+                id="nome">
+        </div>
+        <div class="form-group">
+            <label class="control-label" for="email">Email</label>
+            <input type="text" class="form-control" name="email" 
+                id="email">
+        </div>
+        <div class="form-group">
+            <label class="control-label" for="idade">Idade</label>
+            <input type="text" class="form-control" name="idade" 
+                id="idade">
+        </div>
+        <div class="form-group">
+            <label class="control-label" for="curso">Curso</label>
+            <select name="curso" id="curso" class="form-control">
+                <option value="">Selecione</option>
+                <option>
+
+                </option>
+            </select>
+        </div>
+        <hr />
+        <div class="form-group text-center">
+            <button type="submit" class="btn btn-primary"
+                >Enviar</button>
+        </div>
+    </form>
+    </div>
+   
 </div>
 ```
 
