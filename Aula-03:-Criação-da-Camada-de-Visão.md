@@ -378,7 +378,7 @@ Atributos do formulário:
      <button type="submit" class="btn btn-primary" [disabled]="!alunoForm.valid">Enviar</button>
 </form>
 ```
-Para fazer o bind de um objeto _ControlGroup_ na view, é necessário referenciá-lo utilizando a diretiva ngFormModel. Da mesma forma, precisamos fazer o bind das mensagens de validação por meio da diretiva _ngControl_.
+Para fazer o bind de um objeto _ControlGroup_ na view, é necessário referenciá-lo utilizando a diretiva _ngFormModel_. Da mesma forma, precisamos fazer o bind das mensagens de validação por meio da diretiva _ngControl_.
 
 ## Service
 
