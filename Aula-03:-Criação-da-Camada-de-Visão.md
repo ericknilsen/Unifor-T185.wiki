@@ -249,6 +249,10 @@ export class FormAlunoComponent{
 
 ## Validação
 
+A validação no cliente é importante para evitar requisições inválidas, permitindo assim uma melhor utilização dos recursos de rede e redução de carga desnecessária no servidor.
+
+Nesta parte veremos como o Angular 2 permite realizar validações nativas como as de campo obrigatório e como criar validadores personalizados.
+
 1) Crie um validador para o campo email em _app/validators/email-validator.ts_:
 
 ```typescript
@@ -265,6 +269,8 @@ export class EmailValidator {
  	}
 }
 ```
+
+Este validador verifica se um email digitado pelo usuário pertence a um formato definido por uma expressão regular. Neste exemplo, emails válidos são os que contém o formato <letras e/ou números>@<letras e/ou números>.<letras e/ou números>. Exemplo de email válido: ana@mail.com.
 
 2) Crie um FormBuilder para agrupar os validadores do formulário
 
