@@ -121,7 +121,9 @@ import {FormAlunoComponent} from './form-aluno-component';
 })
 export class AppComponent{}
 ```
- 
+
+O novo component nos informa que o template a ser carregado será _app/view/form-aluno.html_, referenciado pela teg _<form-aluno>_. O atributo _directives_ determina o componente que irá associar um comportamento à página; mais precisamente, quais diretivas irão manipular a árvore DOM dinamicamente.
+
 ## Adição de comportamento
 
 1) Acrescente o atributo 'sucesso' em _app/form-aluno-component.ts_
