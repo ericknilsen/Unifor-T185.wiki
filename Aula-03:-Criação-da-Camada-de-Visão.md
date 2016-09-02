@@ -252,6 +252,7 @@ export class FormAlunoComponent{
 1) Crie um validador para o campo email em _app/validators/email-validator.ts_:
 
 ```typescript
+import {Control} from 'angular2/common';
 export class EmailValidator {
  
  	private static EMAIL_REGEX = /^[a-zA-Z0-9_.+-]+@[a-zA-Z0-9-]+\.[a-zA-Z0-9-.]+$/;
