@@ -170,8 +170,8 @@ export class FormAlunoComponent{
 Importe os arquivos dos models:
 
 ```typescript
-import {Curso} from './models/curso';
-import {Aluno} from './models/aluno';
+import {Curso} from './model/curso';
+import {Aluno} from './model/aluno';
 ```
 
 Crie um construtor para inicializar os atributos:
