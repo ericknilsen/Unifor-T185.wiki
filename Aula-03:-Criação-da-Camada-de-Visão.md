@@ -304,6 +304,8 @@ export class FormAlunoComponent{
 }
 ```
 
+Repare que o método _Validators.compose_ permite compor vários validadores para um mesmo campo, sejam eles nativos como os do objeto _Validators_ ou customizados como os do objeto _EmailValidator_.
+
 Injete o FormBuilder no construtor:
 ```typescript
 export class FormAlunoComponent{
@@ -315,6 +317,8 @@ export class FormAlunoComponent{
 (...)
 }
 ```
+
+O agrupador de validadores _fb_ é instanciado por injeção de dependência no construtor do componente.
 
 Crie um método para verificar os erros do formulário:
 ```typescript
