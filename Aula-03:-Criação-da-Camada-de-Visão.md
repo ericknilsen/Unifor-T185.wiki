@@ -272,7 +272,7 @@ export class EmailValidator {
 
 Este validador verifica se um email digitado pelo usuário pertence a um formato definido por uma expressão regular. Neste exemplo, emails válidos são os que contém o formato \<letras e/ou números\>@\<letras e/ou números\>.\<letras e/ou números\>. Exemplo de email válido: ana@mail.com.
 
-2) Crie um FormBuilder para agrupar os validadores do formulário
+2) Crie um FormBuilder para agrupar os validadores do formulário em _app/form-aluno-component.ts_
 
 Importe as dependências:
 ```typescript
