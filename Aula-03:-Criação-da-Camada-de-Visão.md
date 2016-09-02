@@ -209,6 +209,12 @@ export class FormAlunoComponent{
 (...)
 ```
 
+No Angular 2, o two-way binding é realizado pelo operador _[( )]_, onde:
+- _( )_ representa a direção de dados e eventos da view para o component e 
+- _[ ]_ representa a direção de dados e eventos do component para a view
+
+Por exemplo, _[value]="curso.codigo"_ indica que o valor de cada _option_ virá do component para a view. Já em _[(ngModel)]="aluno.nome"_, o valor do atributo _nome_ no objeto _aluno_ é atualizado na view e no component ao sofrer qualquer alteração. 
+
 4) Implemente o envio do formulário
 
 Crie o método _enviar()_:
