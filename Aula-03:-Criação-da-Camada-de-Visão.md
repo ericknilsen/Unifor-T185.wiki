@@ -521,7 +521,7 @@ export class FormAlunoComponent implements OnInit {
 }
 ```
 
-Remova os métodos _hasErrors()_, _enviar()_ e _debug()_
+Remova os métodos _hasErrors()_, _enviar()_ e _debug()_, pois não serão mais necessários.
 
 3) Modifique o arquivo app/view/form-aluno.html para:
 
