@@ -490,7 +490,7 @@ export class FormAlunoComponent implements OnInit {
 (...)
 }
 ```
-Repare que o papel do construtor passa a se limitar à injeção de dependência dos seus atributos, ao passo que a inicialização dos atributos do componente são inicializados em _ngOnInit()_.
+Repare que o papel do construtor passa a se limitar à injeção de dependência dos seus atributos, ao passo que a inicialização dos atributos do componente é realizada em _ngOnInit()_.
 
 Acrescente os métodos:
 
