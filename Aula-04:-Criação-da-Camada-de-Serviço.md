@@ -22,6 +22,8 @@ public class AlunoVO {
 }
 ```
 
+A anotação _@XmlRootElement_ permite que os dados 
+
 3) Crie um resource para manter alunos
 
 ```java
