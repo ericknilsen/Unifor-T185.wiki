@@ -446,6 +446,12 @@ export class FormAlunoComponent implements OnInit {
 }
 ```
 
+É preciso acrescentar a importação da interface a partir de _angular2/core_:
+
+```typescript
+   import {Component, OnInit} from 'angular2/core';
+```
+
 A interface _OnInit_ permite executar a inicialização dos atributos do componente com a garantia de que todas as propriedades de diretivas do Angular 2 foram carregadas. Para isso, basta inicializar os atributos do componente na implementação do método _ngOnInit()_ da interface.
 
 Esta boa prática evita a ocorrência de problemas de inicialização em algumas situações, tais como nas chamadas assíncronas.
