@@ -382,6 +382,8 @@ Para fazer o bind de um objeto _ControlGroup_ na view, é necessário referenci�
 
 ## Service
 
+Um serviço em Angular 2 corresponde a uma classe que pode ser utilizada por um componente. No contexto deste projeto, um serviço será utilizado para modularizar o front-ende da aplicação, permitindo reduzir a complexidade dos componentes.
+
 1) Crie o arquivo _app/service/aluno-service.ts_
 
 ```typescript
@@ -414,6 +416,8 @@ export class AlunoService {
 }
 ```
 
+Este serviço agrupa todas as operações de negócio realizadas pelo componente de aluno. Perceba que as operações de CRUD são realizada em memória dentro do próprio front-end. Dessa maneira, quando fizermos o front-end acessar a camada de serviço em aulas seguintes, iremos alterar apenas esta classe de serviço, o que não irá afetar a implementação do componente que o utiliza.
+
 2) Altere o arquivo _app/form-aluno-component.ts_ para utilizar os métodos de negócio do service
 
 Importe o serviço:
@@ -432,6 +436,8 @@ Altere a anotação do componente para referenciar o serviço:
 })
 ```
 
+Perceba que o atributo _providers_ informa que o componente pode utilizar os métodos do serviço recém implementado _AlunoService_. 
+
 Implemente a interface OnInit:
 
 ```typescript
@@ -439,6 +445,10 @@ export class FormAlunoComponent implements OnInit {
 (...)
 }
 ```
+
+A interface _OnInit_ permite executar a inicialização dos atributos do componente com a garantia de que todas as propriedades de diretivas do Angular 2 foram carregadas. Para isso, basta inicializar os atributos do componente na implementação do método _ngOnInit()_ da interface.
+
+Esta boa prática evita a ocorrência de problemas de inicialização em algumas situações, tais como nas chamadas assíncronas.
 
 Crie os atributos:
 
@@ -474,6 +484,7 @@ export class FormAlunoComponent implements OnInit {
 (...)
 }
 ```
+Repare que o papel do construtor passa a se limitar à injeção de dependência dos seus atributos, ao passo que a inicialização dos atributos do componente são inicializados em _ngOnInit()_.1
 
 Acrescente os métodos:
 
