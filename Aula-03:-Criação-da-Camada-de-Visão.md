@@ -436,7 +436,7 @@ Altere a anotação do componente para referenciar o serviço:
 })
 ```
 
-Perceba que o atributo _providers_ informa que o componente pode utilizar os métodos do serviço recém implementado _AlunoService_. 
+Perceba que o atributo _providers_ informa que o componente pode utilizar os métodos do serviço _AlunoService_ implementado. 
 
 Implemente a interface OnInit:
 
@@ -484,7 +484,7 @@ export class FormAlunoComponent implements OnInit {
 (...)
 }
 ```
-Repare que o papel do construtor passa a se limitar à injeção de dependência dos seus atributos, ao passo que a inicialização dos atributos do componente são inicializados em _ngOnInit()_.1
+Repare que o papel do construtor passa a se limitar à injeção de dependência dos seus atributos, ao passo que a inicialização dos atributos do componente são inicializados em _ngOnInit()_.
 
 Acrescente os métodos:
 
