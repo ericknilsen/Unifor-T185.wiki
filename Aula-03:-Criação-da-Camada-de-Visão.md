@@ -386,7 +386,7 @@ Para fazer o bind de um objeto _ControlGroup_ na view, é necessário referenci�
 
 ```typescript
 import {Injectable} from 'angular2/core';
-import {Aluno} from '../models/aluno';
+import {Aluno} from '../model/aluno';
 
 @Injectable()
 export class AlunoService {
