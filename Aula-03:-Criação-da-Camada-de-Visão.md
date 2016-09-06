@@ -416,7 +416,7 @@ export class AlunoService {
 }
 ```
 
-Este serviço agrupa todas as operações de negócio realizadas pelo componente de aluno. Perceba que as operações de CRUD são realizada em memória dentro do próprio front-end. Dessa maneira, quando fizermos o front-end acessar a camada de serviço em aulas seguintes, iremos alterar apenas esta classe de serviço, o que não irá afetar a implementação do componente que o utiliza.
+Este serviço agrupa todas as operações de negócio realizadas pelo componente de aluno. Perceba que as operações de CRUD são realizadas em memória dentro do próprio front-end. Dessa maneira, quando fizermos o front-end acessar a camada de serviço em aulas seguintes, iremos alterar apenas esta classe de serviço, o que não irá afetar a implementação do componente que o utiliza.
 
 2) Altere o arquivo _app/form-aluno-component.ts_ para utilizar os métodos de negócio do service
 
