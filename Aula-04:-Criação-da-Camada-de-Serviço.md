@@ -22,7 +22,7 @@ public class AlunoVO {
 }
 ```
 
-A anotação _@XmlRootElement_ permite que os dados 
+A anotação _@XmlRootElement_ permite que os valores dos objetos JSON vindos do front-end sejam automaticamente mapeados para os atributos dos _value objects_ Java correspondentes e vice-versa. Por exemplo, no método de assinatura _public String adicionaAluno(AlunoVO alunoVO)_, os valores do objeto JSON Aluno que vem na requisição HTTP do front-end são mapeados para o objeto alunoVO. De forma semelhante, a coleção de objetos do tipo AlunoVO retornada pelo método _public Collection<AlunoVO> listaAlunos()_ é mapeada para um array de objetos JSON no front-end. 
 
 3) Crie um resource para manter alunos
 
