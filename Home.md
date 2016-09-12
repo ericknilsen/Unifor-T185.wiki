@@ -26,11 +26,27 @@
 
 Equipe 1: Bolão
 
+Termo de Abertura do Projeto (TAP)
+Estrutura Analítica do Projeto (EAP)
+Projeto Completo
+Estórias de Usuário
+Modelo Entidade Relacionamento (MER)
+Protótipo Evolutivo
+Documento de Arquitetura de Software
+Manual do Usuário
+
+
 | Artefato        | Nota           |
 | ------------- |:-------------:|
-| Estórias de usuário      | 10 |
-| TAP      | --      |
-| EAP | --      |
+| Termo de Abertura do Projeto (TAP)      | |
+| Estrutura Analítica do Projeto (EAP)      | |
+| Projeto Completo | |
+| Estórias de Usuário      | |
+| Modelo Entidade Relacionamento (MER)      | |
+| Protótipo Evolutivo | |
+| Documento de Arquitetura de Software | |
+| Manual do Usuário | |
+
 
 - André Fiorito
 - André Froes
