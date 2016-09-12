@@ -39,12 +39,25 @@ Equipe 1: Bolão
 
 Equipe 2: Cartão de vacina
 
+| Artefato        | Nota           |
+| ------------- |:-------------:|
+| Estórias de usuário      | 5 |
+| TAP      | --      |
+| EAP | --      |
+
+
 - Roberto Evangelista
 - Yuri
 - Jefferson Inácio
 - Fabrício Melo
 
 Equipe 3: Pontos de promoções
+
+| Artefato        | Nota           |
+| ------------- |:-------------:|
+| Estórias de usuário      | 10 |
+| TAP      | --      |
+| EAP | --      |
 
 - Rômulo
 - Juan
@@ -53,6 +66,12 @@ Equipe 3: Pontos de promoções
 - Arley
 
 Equipe 4: Serviços para carros
+
+| Artefato        | Nota           |
+| ------------- |:-------------:|
+| Estórias de usuário      | 9 |
+| TAP      | --      |
+| EAP | --      |
 
 - James
 - Matheus
