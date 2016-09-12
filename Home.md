@@ -26,6 +26,12 @@
 
 Equipe 1: Bolão
 
+| Artefato        | Nota           |
+| ------------- |:-------------:|
+| Estórias de usuário      | 10 |
+| TAP      | --      |
+| EAP | --      |
+
 - André Fiorito
 - André Froes
 - Lucas Félix
