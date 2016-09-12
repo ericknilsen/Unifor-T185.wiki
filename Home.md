@@ -26,27 +26,16 @@
 
 Equipe 1: Bolão
 
-Termo de Abertura do Projeto (TAP)
-Estrutura Analítica do Projeto (EAP)
-Projeto Completo
-Estórias de Usuário
-Modelo Entidade Relacionamento (MER)
-Protótipo Evolutivo
-Documento de Arquitetura de Software
-Manual do Usuário
-
-
 | Artefato        | Nota           |
 | ------------- |:-------------:|
 | Termo de Abertura do Projeto (TAP)      | |
 | Estrutura Analítica do Projeto (EAP)      | |
 | Projeto Completo | |
-| Estórias de Usuário      | |
+| Estórias de Usuário      | 10 |
 | Modelo Entidade Relacionamento (MER)      | |
 | Protótipo Evolutivo | |
 | Documento de Arquitetura de Software | |
 | Manual do Usuário | |
-
 
 - André Fiorito
 - André Froes
@@ -57,10 +46,14 @@ Equipe 2: Cartão de vacina
 
 | Artefato        | Nota           |
 | ------------- |:-------------:|
-| Estórias de usuário      | 5 |
-| TAP      | --      |
-| EAP | --      |
-
+| Termo de Abertura do Projeto (TAP)      | |
+| Estrutura Analítica do Projeto (EAP)      | |
+| Projeto Completo | |
+| Estórias de Usuário      | 5 |
+| Modelo Entidade Relacionamento (MER)      | |
+| Protótipo Evolutivo | |
+| Documento de Arquitetura de Software | |
+| Manual do Usuário | |
 
 - Roberto Evangelista
 - Yuri
@@ -71,9 +64,14 @@ Equipe 3: Pontos de promoções
 
 | Artefato        | Nota           |
 | ------------- |:-------------:|
-| Estórias de usuário      | 10 |
-| TAP      | --      |
-| EAP | --      |
+| Termo de Abertura do Projeto (TAP)      | |
+| Estrutura Analítica do Projeto (EAP)      | |
+| Projeto Completo | |
+| Estórias de Usuário      | 10 |
+| Modelo Entidade Relacionamento (MER)      | |
+| Protótipo Evolutivo | |
+| Documento de Arquitetura de Software | |
+| Manual do Usuário | |
 
 - Rômulo
 - Juan
@@ -85,9 +83,14 @@ Equipe 4: Serviços para carros
 
 | Artefato        | Nota           |
 | ------------- |:-------------:|
-| Estórias de usuário      | 9 |
-| TAP      | --      |
-| EAP | --      |
+| Termo de Abertura do Projeto (TAP)      | |
+| Estrutura Analítica do Projeto (EAP)      | |
+| Projeto Completo | |
+| Estórias de Usuário      | 9 |
+| Modelo Entidade Relacionamento (MER)      | |
+| Protótipo Evolutivo | |
+| Documento de Arquitetura de Software | |
+| Manual do Usuário | |
 
 - James
 - Matheus
