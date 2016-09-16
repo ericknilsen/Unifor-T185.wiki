@@ -64,7 +64,7 @@ export class AlunoService {
 ```
 
 Repare que a variável _urlServico_ contém o endereço do serviço REST construído na aula passada. 
-O método _listar_ faz uma requisição a um serviço utilizando o método GET do HTTP, passando a url do serviço e retornando um mapeamento de objetos JSON na resposta. Os outros métodos contém uma estrutura semelhante, cujas diferenças referentes ao tipo de método do HTTP utilizado na requisição e o tipo de resposta retornada. 
+O método _listar_ faz uma requisição a um serviço utilizando o método GET do HTTP, passando a url do serviço e retornando um mapeamento de objetos JSON na resposta. Os outros métodos contém uma estrutura semelhante, cujas diferenças são referentes ao tipo de método do HTTP utilizado na requisição e o tipo de resposta retornada. 
 
 3) Modifique o arquivo _app/form-aluno-component.ts_
 
@@ -158,9 +158,11 @@ export class FormAlunoComponent implements OnInit {
 }
 ```
 
+As requisições dos serviços REST em _alunoService_ retornam os dados por meio do método _subscribe_, onde _data_ contém os dados retornados e _error_ contém a mensagem de erro na requisição. Perceba que em alguns métodos (como _atualizar_) foi utilizado o elemento _()_, indicando que a chamada ao método _this.listar()_ deve ser realizada imediatamente após o carregamento dos dados e da mensagem de erro.
+
 4) Modifique o arquivo _app/view/form-aluno.html_
 
-Inclua a _div_:
+Inclua a _div_ logo acima da _div_ do formulário para mostrar uma mensagem de resposta a uma requisição, caso exista:
 
 ```html
 <div [hidden]="mensagem == ''" class="alert alert-warning">{{mensagem}}</div>
