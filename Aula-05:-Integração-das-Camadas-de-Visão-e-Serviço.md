@@ -79,7 +79,7 @@ export class FormAlunoComponent implements OnInit {
 }
 ```
 
-Caso ocorra um erro na requisição HTTP, a variável _error_ irá armazenar a mensagem de erro. A variável _mensagem_ o valor de retorno da requisição HTTP quando este for uma string.
+Caso ocorra um erro na requisição HTTP, a variável _error_ irá armazenar a mensagem de erro. A variável _mensagem_ conterá o valor de retorno da requisição HTTP quando este for uma string.
 
 Acrescente o id na classe _Aluno.ts_:
 
