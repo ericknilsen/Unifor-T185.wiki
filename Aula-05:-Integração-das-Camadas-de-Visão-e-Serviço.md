@@ -1,3 +1,6 @@
+Nas aulas passadas nos dedicamos a construir as camadas de visão e serviço. Nesta aula iremos integrar essas  camadas, permitindo que objetos sejam transmitidos entre elas.
+
+
 ## Consumindo um serviço
 
 1) Importe as dependências para permitir requisições via HTTP
@@ -10,6 +13,8 @@ import {HTTP_PROVIDERS} from 'angular2/http';
 
 bootstrap(AppComponent, [HTTP_PROVIDERS]);
 ```
+
+O carregamento do módulo _HTTP_PROVIDERS_ vai permitir que a aplicação Angular 2 no front-end consiga instanciar por injeção de dependência o objeto do tipo _Http_ de _angular2/http_. Através desse objeto será possível realizar requisições utilizando os métodos do protocolo HTTP para acesso aos serviços REST disponibilizados na camada de serviço.
 
 Inclua a linha abaixo em _index.html_:
 ```html
@@ -58,6 +63,9 @@ export class AlunoService {
 }
 ```
 
+Repare que a variável _urlServico_ contém o endereço do serviço REST construído na aula passada. 
+O método _listar_ faz uma requisição a um serviço utilizando o método GET do HTTP, passando a url do serviço e retornando um mapeamento de objetos JSON na resposta. Os outros métodos contém uma estrutura semelhante, cujas diferenças referentes ao tipo de método do HTTP utilizado na requisição e o tipo de resposta retornada. 
+
 3) Modifique o arquivo _app/form-aluno-component.ts_
 
 Acrescente os atributos:
@@ -71,6 +79,8 @@ export class FormAlunoComponent implements OnInit {
 }
 ```
 
+Caso ocorra um erro na requisição HTTP, a variável _error_ irá armazenar a mensagem de erro. A variável _mensagem_ o valor de retorno da requisição HTTP quando este for uma string.
+
 Acrescente o id na classe _Aluno.ts_:
 
 ```typescript
@@ -83,6 +93,8 @@ export class Aluno {
 		public curso?:string){}
 }
 ```
+
+A função do id consiste em permitir identificar um aluno unicamente em uma coleção nas ações de edição e exclusão de aluno.
 
 Altere os métodos:
 
@@ -174,7 +186,7 @@ Ao clicar nos botões de editar e excluir, serão passados os alunos ao componen
 
 ## Configurando o CORS
 
-Ao executar a aplicação, você verá um erro no console do navegador: '_Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource_'. Isso ocorre porque o front-end está fora do servidor de aplicação (no nosso caso, o JBOSS), e por padrão tais requisições são bloqueadas. Para contornar esse problema, temos duas opções. A primeira consiste em mover o front-end para o WebContent da nossa aplicação Web dinâmica no JBOSS. A segunda é criar um filtro no back-end para desbloquear requisições HTTP vindas de fora do servidor de aplicação. Iremos adotar a segunda opção seguindo os passos seguintes: 
+Ao executar a aplicação, você verá um erro no console do navegador: '_Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource_'. Isso ocorre porque o front-end está fora do servidor de aplicação (no nosso caso, o JBOSS), e por padrão tais requisições são bloqueadas. Para contornar esse problema, temos duas opções. A primeira consiste em mover o front-end para o WebContent da nossa aplicação Web dinâmica no JBOSS. A segunda é criar um filtro no back-end para desbloquear requisições HTTP vindas de fora do servidor de aplicação. Iremos adotar a segunda opção seguindo os passos: 
 
 1) Baixe as versões mais atuais das bibliotecas [java-property-utils.jar](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.thetransactioncompany%22%20AND%20a%3A%22java-property-utils%22) e [cors-filter.jar](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.thetransactioncompany%22%20AND%20a%3A%22cors-filter%22)
 
