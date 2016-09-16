@@ -14,11 +14,9 @@ A camada de negócio encapsula todas as regras de negócio da aplicação no mod
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/app/app05.png)
 
-3) Transfira a interface remota br.unifor.bean.MeuBeanRemote do cliente EJB para o módulo EJB
+3) Remova o cliente EJB, pois este não será mais necessário
 
-4) Remova o cliente EJB, pois este não será mais necessário
-
-5) Adicione o módulo EJB ao Build Path do projeto Rest
+4) Adicione o módulo EJB ao Build Path do projeto Rest
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/app/app06.png)
 
@@ -52,6 +50,10 @@ public class Aluno implements Serializable {
 }
 ```
 
+Essa classe representa uma entidade Aluno que deverá ser persistida. Como ainda não construímos a camada de persistência (assunto da próxima aula), por enquanto iremos realizar o armazenamento em memória principal. Veremos a seguir que os dados de Aluno deverão vir de AlunoVO populado na camada de serviço pelos dados do JSON vindo da camada de visão.
+
+A implementação da interface _Serializable_ é necessária pois o objeto do tipo Aluno será manipulado por um EJB remoto, o que significa que o objeto poderá ser transmitido via rede. Sendo assim, será necessária sua serialização.
+
 Crie a interface _br.unifor.bean.AlunoBeanRemote_:
 
 ```java
@@ -75,6 +77,8 @@ public interface AlunoBeanRemote {
 	public String alteraAluno(Aluno aluno);
 }
 ```
+
+Essa interface declara as assinaturas de todos os métodos de negócio de Aluno.
 
 Implemente a lógica de negócio em _br.unifor.bean.AlunoBean_:
 ```java
@@ -170,6 +174,9 @@ public class AlunoBean implements AlunoBeanRemote {
 	}
 }
 ```
+
+Nesta classe são implementadas todas as regras de negócio referentes ao Aluno. Sendo um CRUD, essas regras se limitam à manutenção dos dados de aluno. No entanto, regras de negócio mais complexas podem surgir (como o cálculo de uma média de notas, descontos em mensalidades etc.) e devem ser incluídas aqui.
+
 
 2) Na API REST
 
