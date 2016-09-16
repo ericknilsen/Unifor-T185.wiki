@@ -20,7 +20,7 @@ Inclua a linha abaixo em _index.html_:
 
 ```typescript
 import {Injectable} from 'angular2/core';
-import {Aluno} from '../models/aluno';
+import {Aluno} from '../model/aluno';
 import {Http, Headers, RequestOptions } from 'angular2/http';
 import 'rxjs/Rx';
 
