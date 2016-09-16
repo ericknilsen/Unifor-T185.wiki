@@ -32,7 +32,7 @@ Este arquivo contém as configurações da unidade de persistência utilizada na
 - O privider _HibernatePersistence_: API que provê o mapeamento objeto-relacional; poderíamos utilizar outra API, como a do EclipseLink.
 - O data source criado no passo anterior, que irá prover os serviços de gerenciamento transacional via o driver JDBC implantado no servidor de aplicação.
 - As entidades gerenciadas. Neste exemplo, existe apenas a entidade _Aluno_, mas você deve inserir o mapeamento para as outras entidades persistentes que precise utilizar.
-- As propriedades: a propriedade _hibernate.hbm2ddl.auto_ com valor "update" significa que a cada execução do servidor as tabelas serão apenas atualizadas, conservando seus valores. Se o valor for modificado para "create", as tabelas serão recriadas a cada execução do servidor de aplicação. Em seguida, _hibernate.dialect_ e _hibernate.show_sql_ indicam que será utilizado o dialeto do Postgres e as consultas serão exibidas no console de execução, respectivamente.
+- As propriedades: a propriedade _hibernate.hbm2ddl.auto_ com valor "update" significa que a cada execução do servidor as tabelas serão apenas atualizadas, conservando seus valores. Se o valor for modificado para "create", as tabelas serão recriadas a cada execução do servidor de aplicação. Em seguida, _hibernate.dialect_ e _hibernate.show_sql_, ambas com valor _true_, indicam que será utilizado o dialeto do Postgres e as consultas serão exibidas no console de execução, respectivamente.
 
 ## Implementação da Camada de Persistência
 
