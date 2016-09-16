@@ -2,7 +2,7 @@
 
 1) Importe as dependências para permitir requisições via HTTP
 
-Importe o HTTP_PROVIDERS em _app/boot.ts_:
+Importe o HTTP_PROVIDERS em _app/boot.ts_ e carregue-o no método _bootstrap_:
 ```typescript
 import {bootstrap}    from 'angular2/platform/browser';
 import {AppComponent} from './app-component';
