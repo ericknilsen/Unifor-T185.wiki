@@ -207,7 +207,7 @@ import br.unifor.restful.model.AlunoVO;
 @Path("/alunos")
 public class AlunoResource {
 	
-	@EJB
+        @EJB
         private AlunoBeanRemote alunoBean;
 		
 	private Aluno montaAluno(AlunoVO alunoVO) {
@@ -280,3 +280,6 @@ public class AlunoResource {
 }
 ```
 
+A anotação _@EJB_ informa ao conteiner EJB que o objeto _alunoBean_ deve ser instanciado por injeção de dependência. Dessa maneira, os métodos do recurso passam a chamar os métodos de negócio implementados em _alunoBean_.
+
+Os métodos _montaAluno_ e _montaAlunoVO_ são usados para a cópia dos dados do objeto persistente Aluno para AlunoVO e vice-versa, para permitir o fluxo dos dados do front-end para o back-end em ambas as direções.
