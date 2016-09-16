@@ -89,6 +89,19 @@ Altere os métodos:
 ```typescript
 export class FormAlunoComponent implements OnInit {
 (...)
+
+   ngOnInit() {
+        this.aluno = new Aluno();
+        this.cursos = [
+            new Curso('angular2', 'Angular 2'),
+            new Curso('javaee', 'Java EE')
+        ];
+        this.buildForm(this.fb);
+
+        this.idEditar = -1;
+        this.listar();
+   }
+
    listar() {
         this.alunoService.listar().subscribe(
             data => this.alunos = data,
@@ -116,7 +129,7 @@ export class FormAlunoComponent implements OnInit {
     }
 
     editar(aluno: Aluno) {
-        this.idEditar = id;
+        this.idEditar = aluno.id;
         this.aluno = aluno;
     }
 
