@@ -103,7 +103,6 @@ Refatore a classe _br.unifor.bean.AlunoBean.java_:
 ```java
 package br.unifor.bean;
 
-import java.util.ArrayList;
 import java.util.Collection;
 import javax.ejb.EJB;
 import javax.ejb.Stateless;
