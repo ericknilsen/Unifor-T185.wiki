@@ -60,7 +60,7 @@ Equipe 2: Cartão de vacina
 - Jefferson Inácio
 - Fabrício Melo
 
-Equipe 3: Pontos de promoções
+Equipe 3: [PointStore](http://github.com/projeto-aplicado/PointStore)
 
 | Artefato        | Nota           |
 | ------------- |:-------------:|
