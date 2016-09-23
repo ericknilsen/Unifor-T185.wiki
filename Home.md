@@ -42,7 +42,7 @@ Equipe 1: Bolão
 - Lucas Félix
 - Samuel
 
-Equipe 2: Cartão de vacina
+Equipe 2: [Cartão de vacina](http://github.com/jefersonJim/minhasvacinas)
 
 | Artefato        | Nota           |
 | ------------- |:-------------:|
@@ -50,7 +50,7 @@ Equipe 2: Cartão de vacina
 | Estrutura Analítica do Projeto (EAP)      | |
 | Projeto Completo | |
 | Estórias de Usuário      | 5 |
-| Modelo Entidade Relacionamento (MER)      | |
+| Modelo Entidade Relacionamento (MER)      | 0 |
 | Protótipo Evolutivo | |
 | Documento de Arquitetura de Software | |
 | Manual do Usuário | |
