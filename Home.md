@@ -24,7 +24,7 @@
 
 ### Equipes
 
-Equipe 1: Bolão
+Equipe 1: [Bolão](http://github.com/reffer/projeto-bolao)
 
 | Artefato        | Nota           |
 | ------------- |:-------------:|
