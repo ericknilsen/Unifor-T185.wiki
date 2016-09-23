@@ -68,7 +68,7 @@ Equipe 3: Pontos de promoções
 | Estrutura Analítica do Projeto (EAP)      | |
 | Projeto Completo | |
 | Estórias de Usuário      | 10 |
-| Modelo Entidade Relacionamento (MER)      | |
+| Modelo Entidade Relacionamento (MER)      | 0 |
 | Protótipo Evolutivo | |
 | Documento de Arquitetura de Software | |
 | Manual do Usuário | |
