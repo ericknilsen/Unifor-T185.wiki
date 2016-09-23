@@ -79,7 +79,7 @@ Equipe 3: [PointStore](http://github.com/projeto-aplicado/PointStore)
 - Ana Raquel
 - Arley
 
-Equipe 4: Serviços para carros
+Equipe 4: [CarWash](http://github.com/eniltonangelim/my.carwash)
 
 | Artefato        | Nota           |
 | ------------- |:-------------:|
