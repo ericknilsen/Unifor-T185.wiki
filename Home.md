@@ -87,8 +87,8 @@ Equipe 4: [CarWash](http://github.com/eniltonangelim/my.carwash)
 | Estrutura Analítica do Projeto (EAP)      | |
 | Projeto Completo | |
 | Estórias de Usuário      | 9 |
-| Modelo Entidade Relacionamento (MER)      | |
-| Protótipo Evolutivo | |
+| Modelo Entidade Relacionamento (MER)      | 6 |
+| Protótipo Evolutivo | 5 |
 | Documento de Arquitetura de Software | |
 | Manual do Usuário | |
 
