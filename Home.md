@@ -32,8 +32,8 @@ Equipe 1: [Bolão](http://github.com/reffer/projeto-bolao)
 | Estrutura Analítica do Projeto (EAP)      | |
 | Projeto Completo | |
 | Estórias de Usuário      | 10 |
-| Modelo Entidade Relacionamento (MER)      | |
-| Protótipo Evolutivo | |
+| Modelo Entidade Relacionamento (MER)      | 10 |
+| Protótipo Evolutivo | 5 |
 | Documento de Arquitetura de Software | |
 | Manual do Usuário | |
 
@@ -51,7 +51,7 @@ Equipe 2: [Minhas Vacinas](http://github.com/jefersonJim/minhasvacinas)
 | Projeto Completo | |
 | Estórias de Usuário      | 5 |
 | Modelo Entidade Relacionamento (MER)      | 0 |
-| Protótipo Evolutivo | |
+| Protótipo Evolutivo | 0 |
 | Documento de Arquitetura de Software | |
 | Manual do Usuário | |
 
