@@ -42,7 +42,7 @@ Equipe 1: Bolão
 - Lucas Félix
 - Samuel
 
-Equipe 2: [Cartão de vacina](http://github.com/jefersonJim/minhasvacinas)
+Equipe 2: [Minhas Vacinas](http://github.com/jefersonJim/minhasvacinas)
 
 | Artefato        | Nota           |
 | ------------- |:-------------:|
