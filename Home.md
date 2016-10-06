@@ -49,8 +49,8 @@ Equipe 2: [Minhas Vacinas](http://github.com/jefersonJim/minhasvacinas)
 | Termo de Abertura do Projeto (TAP)      | |
 | Estrutura Analítica do Projeto (EAP)      | |
 | Projeto Completo | |
-| Estórias de Usuário      | 5 |
-| Modelo Entidade Relacionamento (MER)      | 0 |
+| Estórias de Usuário      | 8 |
+| Modelo Entidade Relacionamento (MER)      | 7,5 |
 | Protótipo Evolutivo | 0 |
 | Documento de Arquitetura de Software | |
 | Manual do Usuário | |
