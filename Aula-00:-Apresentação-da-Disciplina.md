@@ -58,10 +58,11 @@ Os seguintes artefatos devem ser entregues:
 
 ### Entregas da Sprint 2: 23/09
 - Projeto Completo
-- Protótipo Evolutivo
+- Protótipo Evolutivo Parcial - telas
 - Modelo Entidade Relacionamento (MER)
 
-### Entregas da Sprint 3: 14/10
+### Entregas da Sprint 3: 21/10
+- Protótipo Evolutivo Completo - telas, navegação, menus, controle de acesso
 - Implementação de conjunto de funcionalidades definidas por projeto
 
 ### Entregas da Sprint 4: 04/11
@@ -70,7 +71,7 @@ Os seguintes artefatos devem ser entregues:
 
 ### Entregas da Sprint 5: 25/11
 - Manual do Usuário
-- Implementação de conjunto de funcionalidades definidas por projeto
+- Implementação de funcionalidades restantes definidas por projeto
 
 ## Links Externos
 - [Aprenda Scrum em 9 minutos](https://www.youtube.com/watch?v=XfvQWnRgxG0)
