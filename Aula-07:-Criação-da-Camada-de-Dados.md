@@ -34,6 +34,8 @@ Este arquivo contém as configurações da unidade de persistência utilizada na
 - As entidades gerenciadas. Neste exemplo, existe apenas a entidade _Aluno_, mas você deve inserir o mapeamento para as outras entidades persistentes que precise utilizar.
 - As propriedades: a propriedade _hibernate.hbm2ddl.auto_ com valor "update" significa que a cada execução do servidor as tabelas serão apenas atualizadas, conservando seus valores. Se o valor for modificado para "create", as tabelas serão recriadas a cada execução do servidor de aplicação. Em seguida, _hibernate.dialect_ e _hibernate.show_sql_, ambas com valor _true_, indicam que será utilizado o dialeto do Postgres e as consultas serão exibidas no console de execução, respectivamente.
 
+Perceba que a linha \<class\>br.unifor.entity.Aluno\</class\>_ informa que a entidade Aluno será persistida no banco de dados, isto é, será criada uma tabela para representar o objeto Aluno no mapeamento objeto-relacional.
+
 ## Implementação da Camada de Persistência
 
 Cria a classe _br.unifor.dao.AlunoDAO.java_:
