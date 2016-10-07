@@ -33,7 +33,7 @@ Equipe 1: [Bolão](http://github.com/reffer/projeto-bolao)
 | Projeto Completo | |
 | Estórias de Usuário      | 10 |
 | Modelo Entidade Relacionamento (MER)      | 10 |
-| Protótipo Evolutivo | 5 |
+| Protótipo Evolutivo | 10 |
 | Documento de Arquitetura de Software | |
 | Manual do Usuário | |
 
@@ -51,7 +51,7 @@ Equipe 2: [Minhas Vacinas](http://github.com/jefersonJim/minhasvacinas)
 | Projeto Completo | |
 | Estórias de Usuário      | 8 |
 | Modelo Entidade Relacionamento (MER)      | 7,5 |
-| Protótipo Evolutivo | 0 |
+| Protótipo Evolutivo | 10 |
 | Documento de Arquitetura de Software | |
 | Manual do Usuário | |
 
@@ -88,7 +88,7 @@ Equipe 4: [CarWash](http://github.com/eniltonangelim/my.carwash)
 | Projeto Completo | |
 | Estórias de Usuário      | 9 |
 | Modelo Entidade Relacionamento (MER)      | 9 |
-| Protótipo Evolutivo | 5 |
+| Protótipo Evolutivo | 10 |
 | Documento de Arquitetura de Software | |
 | Manual do Usuário | |
 
