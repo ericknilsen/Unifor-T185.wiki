@@ -69,7 +69,7 @@ Equipe 3: [PointStore](http://github.com/projeto-aplicado/PointStore)
 | Projeto Completo | |
 | Estórias de Usuário      | 10 |
 | Modelo Entidade Relacionamento (MER)      | 9 |
-| Protótipo Evolutivo | 6 |
+| Protótipo Evolutivo | 9 |
 | Documento de Arquitetura de Software | |
 | Manual do Usuário | |
 
