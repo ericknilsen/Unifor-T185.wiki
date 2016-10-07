@@ -68,7 +68,7 @@ Equipe 3: [PointStore](http://github.com/projeto-aplicado/PointStore)
 | Estrutura Analítica do Projeto (EAP)      | |
 | Projeto Completo | |
 | Estórias de Usuário      | 10 |
-| Modelo Entidade Relacionamento (MER)      | 8 |
+| Modelo Entidade Relacionamento (MER)      | 9 |
 | Protótipo Evolutivo | 6 |
 | Documento de Arquitetura de Software | |
 | Manual do Usuário | |
