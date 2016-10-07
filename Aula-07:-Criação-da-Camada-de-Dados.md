@@ -34,7 +34,7 @@ Este arquivo contém as configurações da unidade de persistência utilizada na
 - As entidades gerenciadas. Neste exemplo, existe apenas a entidade _Aluno_, mas você deve inserir o mapeamento para as outras entidades persistentes que precise utilizar.
 - As propriedades: a propriedade _hibernate.hbm2ddl.auto_ com valor "update" significa que a cada execução do servidor as tabelas serão apenas atualizadas, conservando seus valores. Se o valor for modificado para "create", as tabelas serão recriadas a cada execução do servidor de aplicação. Em seguida, _hibernate.dialect_ e _hibernate.show_sql_, ambas com valor _true_, indicam que será utilizado o dialeto do Postgres e as consultas serão exibidas no console de execução, respectivamente.
 
-Perceba que a linha \<class\>br.unifor.entity.Aluno\</class\>_ informa que a entidade Aluno será persistida no banco de dados, isto é, será criada uma tabela para representar o objeto Aluno no mapeamento objeto-relacional.
+Perceba que a linha _\<class\>br.unifor.entity.Aluno\</class\>_ informa que a entidade Aluno será persistida no banco de dados, isto é, será criada uma tabela para representar o objeto Aluno, caracterizando o mapeamento objeto-relacional.
 
 ## Implementação da Camada de Persistência
 
@@ -105,6 +105,10 @@ public class AlunoDAO {
 	}
 }
 ```
+
+A classe _AlunoDAO_ é anotada com _@Stateless_ pois ela será um Session Bean instanciado por injeção de dependência na camada de negócio. 
+
+A anotação _@PersistenceContext_ informa que o _EntityManager_ da aplicação será instanciado via injeção de dependência. O _EntityManager_ provê os serviços de persistência configurados no Data Source, tais como controle de concorrência, controle transacional (commits e rollbacks automáticos), geração automática de queries no banco de dados etc.
 
 Refatore a classe _br.unifor.bean.AlunoBean.java_:
 
