@@ -156,6 +156,8 @@ public class AlunoBean implements AlunoBeanRemote {
 }
 ```
 
+A classe é refatorada para utilizar os métodos do _AlunoDAO_ instanciado via injeção de dependência.
+
 Inclua as anotações abaixo na classe _br.unifor.entity.Aluno_:
 
 ```java
@@ -174,3 +176,7 @@ public class Aluno implements Serializable {
 (...)
 }
 ```
+
+A anotação _@Entity_ torna Aluno um Entity Bean, cujos atributos serão mapeados em uma tabela no banco de dados.
+
+As anotações _@Id_ e _@GeneratedValue_ indicam que o atributo _id_ na tabela de aluno será uma chave primária auto-incrementada.
