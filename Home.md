@@ -7,7 +7,7 @@
 ### Datas importantes
 - 02/09/2016 - Entregas da Sprint 1
 - 23/09/2016 - Entregas da Sprint 2
-- 14/10/2016 - Entregas da Sprint 3
+- 21/10/2016 - Entregas da Sprint 3
 - 04/11/2016 - Entregas da Sprint 4
 - 25/11/2016 - Entregas da Sprint 5
 
