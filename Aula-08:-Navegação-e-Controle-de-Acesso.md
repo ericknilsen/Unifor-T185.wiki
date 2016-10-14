@@ -127,7 +127,7 @@ Altere a página _app/menu.html_ para o seguinte conteúdo:
 <router-outlet></router-outlet>
 ```
 
-Repare que adicionamos um link no menu principal para a página de listagem de alunos, através da utilização do atributo _routerLink_ seguido do nome do mapeamento (path) encontrado no arquivo de rotas _app/components/alunos/alunos-routes.ts_. Foi incluída também a diretiva _<router-outlet>_ para o processamento da rota.
+Repare que adicionamos um link no menu principal para a página de listagem de alunos, através da utilização do atributo _routerLink_ seguido do nome do mapeamento (path) encontrado no arquivo de rotas _app/components/alunos/alunos-routes.ts_. Foi incluída também a diretiva _\<router-outlet\>_ para o processamento da rota.
 
 4) Criação das views
 
