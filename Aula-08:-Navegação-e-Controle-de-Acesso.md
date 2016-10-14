@@ -427,6 +427,8 @@ export class LoginGuard implements CanActivate {
 }
 ```
 
+O método _canActivate()_ implementa a assinatura da interface _CanActivate_ de _@angular/router_,  decidindo se uma rota pode ser realizada (ativada) ou não. No exemplo, a rota é ativada apenas se o usuário estiver logado no sistema.
+
 Altere o arquivo _app/components/alunos/alunos-routes.ts_ para:
 ```typescript
 import { RouterConfig } from '@angular/router'; 
@@ -464,6 +466,8 @@ export const AlunosRoutes: RouterConfig = [
 	}
 ];
 ```
+
+O elemento _canActivate_ informa qual componente deve ser utilizado para verificar a ativação de uma rota. No exemplo, informamos que as rotas em _AlunosRoutes_ devem ser ativadas de acordo com a implementação de _canActivate()_ em _LoginGuard_ implementado no passo anterior.
 
 Altere o arquivo _app/app-routes.ts_ para:
 ```typescript
