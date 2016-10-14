@@ -469,6 +469,26 @@ export const AlunosRoutes: RouterConfig = [
 
 O elemento _canActivate_ informa qual componente deve ser utilizado para verificar a ativação de uma rota. No exemplo, informamos que as rotas em _AlunosRoutes_ devem ser ativadas de acordo com a implementação de _canActivate()_ em _LoginGuard_ implementado no passo anterior.
 
+
+Descomente as linhas em _app/components/autenticacao/login-routes.ts_:
+
+```typescript
+import { RouterConfig } from '@angular/router'; 
+import { LoginComponent } from './login-component';
+import { LogoutComponent } from './logout-component';
+//import { LoginGuard } from '../../login-guard';
+import { LoginService } from '../../services/login-service';
+
+export const LoginRoutes: RouterConfig = [
+	{ path: 'login', component: LoginComponent }, 
+	{ path: 'logout', component: LogoutComponent }
+];
+
+//export const AUTH_PROVIDERS = [ LoginGuard, LoginService ];
+```
+
+Neste arquivo é definido o componente de rotas para o login, assim como foi definido para aluno. Os componentes _LoginComponent_ e _LogoutComponent_ contém as implementações das regras de acesso ao sistema, realizadas por meio de _LoginService_.
+
 Altere o arquivo _app/app-routes.ts_ para:
 ```typescript
 import { provideRouter, RouterConfig } from '@angular/router'; 
@@ -487,22 +507,7 @@ export const APP_ROUTER_PROVIDERS = [
 ];
 ```
 
-Descomente as linhas em _app/components/autenticacao/login-routes.ts_:
-
-```typescript
-import { RouterConfig } from '@angular/router'; 
-import { LoginComponent } from './login-component';
-import { LogoutComponent } from './logout-component';
-//import { LoginGuard } from '../../login-guard';
-import { LoginService } from '../../services/login-service';
-
-export const LoginRoutes: RouterConfig = [
-	{ path: 'login', component: LoginComponent }, 
-	{ path: 'logout', component: LogoutComponent }
-];
-
-//export const AUTH_PROVIDERS = [ LoginGuard, LoginService ];
-```
+O arquivo de rotas da aplicação deve contemplar as rotas de login definidas em _LoginRoutes_. A constante _APP_ROUTER_PROVIDERS_ (carregada no método _bootstrap()_ em _app/main.ts_) deve incluir a constante _AUTH_PROVIDERS_ definida no passo anterior.
 
 ### Exercício
 1) Crie um item no menu para realizar o logout do sistema.
