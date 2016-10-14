@@ -84,7 +84,7 @@ bootstrap(AppComponent, [
 
 O processamento de uma rota depende da diretiva _router-outlet_ encontrada no módulo de rotas e navegação _@angular/router_.
 
-Para a utilização da diretiva _router-outlet_, devemos primeiro importar a definição _ROUTER_DIRECTIVES_, e registrá-la na metadata _directives_ da anotação _Component_.
+Para a utilização de diretivas em componentes, devemos primeiro importar a definição _ROUTER_DIRECTIVES_, e registrá-la na metadata _directives_ da anotação _Component_. Isso permite utilizar as diretivas de navegação, tais como _router-outlet_ e _routerLink_, na página referenciada por _AppComponent_.
 
 Altere o arquivo _app/app-component.ts_:
 ```typescript
