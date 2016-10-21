@@ -78,7 +78,7 @@ Equipe 3: [PointStore](http://github.com/projeto-aplicado/PointStore)
 | Protótipo Evolutivo | 9 |
 | Documento de Arquitetura de Software | |
 | Manual do Usuário | |
-| Código-fonte do primeiro grupo de funcionalidades | |
+| Código-fonte do primeiro grupo de funcionalidades | 0 |
 | Código-fonte do segundo grupo de funcionalidades | |
 | Código-fonte do terceiro grupo de funcionalidades | |
 
