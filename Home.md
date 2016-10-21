@@ -57,7 +57,7 @@ Equipe 2: [Minhas Vacinas](http://github.com/jefersonJim/minhasvacinas)
 | Protótipo Evolutivo | 10 |
 | Documento de Arquitetura de Software | |
 | Manual do Usuário | |
-| Código-fonte do primeiro grupo de funcionalidades | |
+| Código-fonte do primeiro grupo de funcionalidades | 0 |
 | Código-fonte do segundo grupo de funcionalidades | |
 | Código-fonte do terceiro grupo de funcionalidades | |
 
