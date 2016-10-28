@@ -36,7 +36,7 @@ Equipe 1: [Bolão](http://github.com/reffer/projeto-bolao)
 | Protótipo Evolutivo | 10 |
 | Documento de Arquitetura de Software | |
 | Manual do Usuário | |
-| Código-fonte do primeiro grupo de funcionalidades | |
+| Código-fonte do primeiro grupo de funcionalidades | 0 |
 | Código-fonte do segundo grupo de funcionalidades | |
 | Código-fonte do terceiro grupo de funcionalidades | |
 
@@ -100,7 +100,7 @@ Equipe 4: [CarWash](http://github.com/eniltonangelim/my.carwash)
 | Protótipo Evolutivo | 10 |
 | Documento de Arquitetura de Software | |
 | Manual do Usuário | |
-| Código-fonte do primeiro grupo de funcionalidades | |
+| Código-fonte do primeiro grupo de funcionalidades | 7,0 |
 | Código-fonte do segundo grupo de funcionalidades | |
 | Código-fonte do terceiro grupo de funcionalidades | |
 
