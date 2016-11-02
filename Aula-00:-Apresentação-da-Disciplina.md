@@ -41,7 +41,7 @@ Os seguintes artefatos devem ser entregues:
 - Estórias de Usuário
 - Modelo Entidade Relacionamento (MER)
 - Protótipo Evolutivo
-- Documento de Arquitetura de Software
+- [Documento de Arquitetura de Software](https://github.com/ericknilsen/SAD/wiki/Documento-de-Arquitetura-de-Software)
 - Manual do Usuário
 
 ## Avaliações
