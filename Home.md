@@ -98,7 +98,7 @@ Equipe 4: [CarWash](http://github.com/eniltonangelim/my.carwash)
 | Estórias de Usuário      | 9 |
 | Modelo Entidade Relacionamento (MER)      | 9 |
 | Protótipo Evolutivo | 10 |
-| Documento de Arquitetura de Software | |
+| Documento de Arquitetura de Software | 0 |
 | Manual do Usuário | |
 | Código-fonte do primeiro grupo de funcionalidades | 7,5 |
 | Código-fonte do segundo grupo de funcionalidades | 3,0 |
