@@ -55,10 +55,10 @@ Equipe 2: [Minhas Vacinas](http://github.com/jefersonJim/minhasvacinas)
 | Estórias de Usuário      | 8 |
 | Modelo Entidade Relacionamento (MER)      | 7,5 |
 | Protótipo Evolutivo | 10 |
-| Documento de Arquitetura de Software | |
+| Documento de Arquitetura de Software | 0 |
 | Manual do Usuário | |
 | Código-fonte do primeiro grupo de funcionalidades | 8,5 |
-| Código-fonte do segundo grupo de funcionalidades | |
+| Código-fonte do segundo grupo de funcionalidades | 3,0 |
 | Código-fonte do terceiro grupo de funcionalidades | |
 
 - Roberto Evangelista
@@ -101,7 +101,7 @@ Equipe 4: [CarWash](http://github.com/eniltonangelim/my.carwash)
 | Documento de Arquitetura de Software | |
 | Manual do Usuário | |
 | Código-fonte do primeiro grupo de funcionalidades | 7,5 |
-| Código-fonte do segundo grupo de funcionalidades | 5,0 |
+| Código-fonte do segundo grupo de funcionalidades | 3,0 |
 | Código-fonte do terceiro grupo de funcionalidades | |
 
 - James
