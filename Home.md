@@ -34,10 +34,10 @@ Equipe 1: [Bolão](http://github.com/reffer/projeto-bolao)
 | Estórias de Usuário      | 10 |
 | Modelo Entidade Relacionamento (MER)      | 10 |
 | Protótipo Evolutivo | 10 |
-| Documento de Arquitetura de Software | |
+| Documento de Arquitetura de Software | 10 |
 | Manual do Usuário | |
 | Código-fonte do primeiro grupo de funcionalidades | 0 |
-| Código-fonte do segundo grupo de funcionalidades | |
+| Código-fonte do segundo grupo de funcionalidades | 0 |
 | Código-fonte do terceiro grupo de funcionalidades | |
 
 - André Fiorito
@@ -79,7 +79,7 @@ Equipe 3: [PointStore](http://github.com/projeto-aplicado/PointStore)
 | Documento de Arquitetura de Software | |
 | Manual do Usuário | |
 | Código-fonte do primeiro grupo de funcionalidades | 0 |
-| Código-fonte do segundo grupo de funcionalidades | |
+| Código-fonte do segundo grupo de funcionalidades | 0 |
 | Código-fonte do terceiro grupo de funcionalidades | |
 
 - Rômulo
