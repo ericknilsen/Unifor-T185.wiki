@@ -110,7 +110,7 @@ public class AlunoResource {
 	}	
 	
 	
-	private AlunoVO buscaAlunoPorId(Long id) {
+	private Aluno buscaAlunoPorId(Long id) {
 		
 		Aluno alunoEncontrado = null;
 		for (Aluno aluno : this.listaAlunos) {
