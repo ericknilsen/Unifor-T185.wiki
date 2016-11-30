@@ -2,15 +2,12 @@ A camada de serviço provê uma interface de acesso à API dos serviços REST pr
 
 1) Execute o [manual para criação de um serviço REST](https://github.com/ericknilsen/aulas/wiki/Manual-REST)
 
-2) Crie uma classe para representar um aluno
+2) Crie a classe br.unifor.entity.Aluno para representar um aluno
 
 ```java
-package br.unifor.restful.model;
+package br.unifor.entity;
 
-import javax.xml.bind.annotation.XmlRootElement;
-
-@XmlRootElement
-public class AlunoVO {
+public class Aluno {
 
         private Long id;
         private String nome;
@@ -22,7 +19,7 @@ public class AlunoVO {
 }
 ```
 
-A anotação _@XmlRootElement_ permite que os valores dos objetos JSON vindos do front-end sejam automaticamente mapeados para os atributos dos _value objects_ Java correspondentes e vice-versa. Por exemplo, no método de assinatura _public String adicionaAluno(AlunoVO alunoVO)_, os valores do objeto JSON Aluno que vem na requisição HTTP do front-end são mapeados para o objeto alunoVO. De forma semelhante, a coleção de objetos do tipo AlunoVO retornada pelo método _public Collection<AlunoVO> listaAlunos()_ é mapeada para um array de objetos JSON no front-end. 
+A API do JAXB irá permitir que os valores dos objetos JSON vindos do front-end sejam automaticamente mapeados para os atributos dos objetos Java correspondentes e vice-versa. Por exemplo, no método de assinatura _public String adicionaAluno(Aluno aluno)_, os valores do objeto JSON aluno que vêm na requisição HTTP do front-end são mapeados para o objeto aluno do Java. De forma semelhante, a coleção de objetos do tipo Aluno retornada pelo método _public Collection<Aluno> listaAlunos()_ é mapeada para um array de objetos JSON no front-end. 
 
 3) Crie um resource para manter alunos
 
@@ -42,49 +39,48 @@ import javax.ws.rs.Path;
 import javax.ws.rs.PathParam;
 import javax.ws.rs.Produces;
 
-import br.unifor.restful.model.AlunoVO;
+import br.unifor.entity.Aluno;
 
 
 @Stateless
 @Path("/alunos")
 public class AlunoResource {
 
-	private static ArrayList<AlunoVO> listaAlunosVO = new ArrayList<AlunoVO>();
+	private static ArrayList<Aluno> listaAlunos = new ArrayList<Aluno>();
 	
 	static {
-		AlunoVO a1 = new AlunoVO();
-		a1.setId((long) listaAlunosVO.size());
+		Aluno a1 = new Aluno();
+		a1.setId((long) listaAlunos.size());
 		a1.setNome("Maria");
 		a1.setEmail("maria@mail.com");
 		a1.setCurso("Angular 2");
-		listaAlunosVO.add(a1);
+		listaAlunos.add(a1);
 		
-		AlunoVO a2 = new AlunoVO();
-		a2.setId((long) listaAlunosVO.size());
+		Aluno a2 = new Aluno();
+		a2.setId((long) listaAlunos.size());
 		a2.setNome("Pedro");
 		a2.setEmail("pedro@mail.com");
 		a2.setCurso("Java EE");
-		listaAlunosVO.add(a2);
+		listaAlunos.add(a2);
 		
 	}
 	
 	@GET
 	@Produces("application/json")
-	public Collection<AlunoVO> listaAlunos() {		
+	public Collection<Aluno> listaAlunos() {		
 		
-		return this.listaAlunosVO;			
-		
+		return this.listaAlunos;
 	}	
 	
 	
 	@POST
 	@Consumes("application/json")
 	@Produces("text/plain")
-	public String adicionaAluno(AlunoVO alunoVO) {
+	public String adicionaAluno(Aluno aluno) {
 		
-		alunoVO.setId((long) this.listaAlunosVO.size());
+		aluno.setId((long) this.listaAlunos.size());
 		
-		this.listaAlunosVO.add(alunoVO);
+		this.listaAlunos.add(aluno);
 				
 		return "Aluno cadastrado";
 	}	
@@ -92,12 +88,12 @@ public class AlunoResource {
 	@PUT
 	@Consumes("application/json")
 	@Produces("text/plain")
-	public String alteraAluno(AlunoVO alunoVO) {	
-		AlunoVO alunoEncontradoVO = this.buscaAlunoPorId(alunoVO.getId());
-		alunoEncontradoVO.setNome(alunoVO.getNome());
-		alunoEncontradoVO.setEmail(alunoVO.getEmail());
-		alunoEncontradoVO.setIdade(alunoVO.getIdade());
-		alunoEncontradoVO.setCurso(alunoVO.getCurso());
+	public String alteraAluno(Aluno aluno) {	
+		Aluno alunoEncontrado = this.buscaAlunoPorId(aluno.getId());
+		alunoEncontrado.setNome(aluno.getNome());
+		alunoEncontrado.setEmail(aluno.getEmail());
+		alunoEncontrado.setIdade(aluno.getIdade());
+		alunoEncontrado.setCurso(aluno.getCurso());
 				
 		return "Aluno alterado";
 	}
@@ -107,7 +103,7 @@ public class AlunoResource {
 	@Produces("text/plain")
 	public String removeAluno(@PathParam("id") Long id) {
 		
-		if(listaAlunosVO.remove(buscaAlunoPorId(id)))		
+		if(listaAlunos.remove(buscaAlunoPorId(id)))		
 			return "Aluno removido";
 		else 
 			return "Erro ao remover aluno";
@@ -116,13 +112,13 @@ public class AlunoResource {
 	
 	private AlunoVO buscaAlunoPorId(Long id) {
 		
-		AlunoVO alunoEncontradoVO = null;
-		for (AlunoVO alunoVO : this.listaAlunosVO) {
-			if(alunoVO.getId().equals(id)) 
-				alunoEncontradoVO = alunoVO;
+		Aluno alunoEncontrado = null;
+		for (Aluno aluno : this.listaAlunos) {
+			if(aluno.getId().equals(id)) 
+				alunoEncontrado = aluno;
 		}
 		
-		return alunoEncontradoVO;
+		return alunoEncontrado;
 	}
 
 }
