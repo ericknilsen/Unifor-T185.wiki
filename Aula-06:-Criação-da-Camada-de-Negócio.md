@@ -50,7 +50,7 @@ public class Aluno implements Serializable {
 }
 ```
 
-Essa classe representará uma entidade Aluno que deverá ser persistida. Como ainda não construímos a camada de persistência (assunto da próxima aula), por enquanto iremos realizar seu armazenamento em memória principal. Para que o projeto REST continue "enxergando" o tipo Aluno, é preciso incluir o módulo EJB no projeto REST através das propriedades do projeto.
+Essa classe representará uma entidade Aluno que deverá ser persistida. Como ainda não construímos a camada de persistência (assunto da próxima aula), por enquanto iremos realizar seu armazenamento em memória principal. 
 
 A implementação da interface _Serializable_ é necessária pois o objeto do tipo Aluno será manipulado por um EJB remoto, o que significa que o objeto poderá ser transmitido via rede. Sendo assim, será necessária sua serialização.
 
