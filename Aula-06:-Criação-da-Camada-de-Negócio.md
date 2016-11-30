@@ -205,6 +205,7 @@ import br.unifor.entity.Aluno;
 @Stateless
 @Path("/alunos")
 public class AlunoResource {
+
         @EJB
         private AlunoBeanRemote alunoBean;
 	
