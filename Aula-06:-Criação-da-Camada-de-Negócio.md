@@ -24,7 +24,7 @@ A camada de negócio encapsula todas as regras de negócio da aplicação no mod
 
 1) No módulo EJB
 
-Crie a classe _br.unifor.entity.Aluno.java_:
+Transfira a classe _br.unifor.entity.Aluno.java_ do projeto REST para o módulo EJB:
 
 ```java
 package br.unifor.entity;
@@ -50,7 +50,7 @@ public class Aluno implements Serializable {
 }
 ```
 
-Essa classe representa uma entidade Aluno que deverá ser persistida. Como ainda não construímos a camada de persistência (assunto da próxima aula), por enquanto iremos realizar o armazenamento em memória principal. Veremos a seguir que os dados de Aluno deverão vir de AlunoVO populado na camada de serviço pelos dados do JSON vindo da camada de visão.
+Essa classe representará uma entidade Aluno que deverá ser persistida. Como ainda não construímos a camada de persistência (assunto da próxima aula), por enquanto iremos realizar seu armazenamento em memória principal. Para que o projeto REST continue "enxergando" o tipo Aluno, é preciso incluir o módulo EJB no projeto REST através das propriedades do projeto.
 
 A implementação da interface _Serializable_ é necessária pois o objeto do tipo Aluno será manipulado por um EJB remoto, o que significa que o objeto poderá ser transmitido via rede. Sendo assim, será necessária sua serialização.
 
@@ -200,7 +200,6 @@ import javax.ws.rs.Produces;
 
 import br.unifor.bean.AlunoBeanRemote;
 import br.unifor.entity.Aluno;
-import br.unifor.restful.model.AlunoVO;
 
 
 @Stateless
@@ -209,65 +208,29 @@ public class AlunoResource {
 	
         @EJB
         private AlunoBeanRemote alunoBean;
-		
-	private Aluno montaAluno(AlunoVO alunoVO) {
-		
-		Aluno aluno = new Aluno();
-		aluno.setId(alunoVO.getId());
-		aluno.setNome(alunoVO.getNome());
-		aluno.setEmail(alunoVO.getEmail());
-		aluno.setIdade(alunoVO.getIdade());
-		aluno.setCurso(alunoVO.getCurso());
-		
-		return aluno;
-	}
-	
-	private AlunoVO montaAlunoVO(Aluno aluno) {
-		
-		AlunoVO alunoVO = new AlunoVO();
-		alunoVO.setId(aluno.getId());
-		alunoVO.setNome(aluno.getNome());
-		alunoVO.setEmail(aluno.getEmail());
-		alunoVO.setIdade(aluno.getIdade());
-		alunoVO.setCurso(aluno.getCurso());
-		
-		
-		return alunoVO;
-	}
-	
-	private Collection<AlunoVO> montaAlunosVO(Collection<Aluno> listaAlunos) {
-		
-		Collection<AlunoVO> listaAlunosVO = new ArrayList<AlunoVO>();
-		for (Aluno aluno : listaAlunos) {
-			listaAlunosVO.add(this.montaAlunoVO(aluno));			
-		}
-		
-		return listaAlunosVO;
-	}
 	
 	@GET
 	@Produces("application/json")
-	public Collection<AlunoVO> listaAlunos() {				
+	public Collection<Aluno> listaAlunos() {				
 		
-		return this.montaAlunosVO(alunoBean.listaAlunos());			
-		
+		return alunoBean.listaAlunos();					
 	}	
 	
 	
 	@POST
 	@Consumes("application/json")
 	@Produces("text/plain")
-	public String adicionaAluno(AlunoVO alunoVO) {
+	public String adicionaAluno(Aluno aluno) {
 						
-		return alunoBean.adicionaAluno(montaAluno(alunoVO));
+		return alunoBean.adicionaAluno(aluno);
 	}	
 		
 	@PUT
 	@Consumes("application/json")
 	@Produces("text/plain")
-	public String alteraAluno(AlunoVO alunoVO) {		
+	public String alteraAluno(Aluno aluno) {		
 				
-		return alunoBean.alteraAluno(montaAluno(alunoVO));
+		return alunoBean.alteraAluno(aluno);
 	}
 	
 	@Path("{id}")
@@ -280,6 +243,4 @@ public class AlunoResource {
 }
 ```
 
-A anotação _@EJB_ informa ao conteiner EJB que o objeto _alunoBean_ deve ser instanciado por injeção de dependência. Dessa maneira, os métodos do recurso se tornam mais simples e passam a chamar os métodos de negócio implementados em _alunoBean_.
-
-Os métodos _montaAluno_ e _montaAlunoVO_ são usados para a cópia dos dados do objeto persistente Aluno para AlunoVO e vice-versa, permitindo o fluxo dos dados do _front-end_ para o _back-end_ em ambas as direções.
+A anotação _@EJB_ informa ao conteiner EJB que o objeto _alunoBean_ deve ser instanciado por injeção de dependência. Dessa maneira, os métodos do serviço se tornam mais simples e passam a chamar os métodos de negócio implementados em _alunoBean_.
