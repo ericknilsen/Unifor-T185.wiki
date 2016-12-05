@@ -35,7 +35,7 @@ Equipe 1: [Bolão](http://github.com/reffer/projeto-bolao)
 | Modelo Entidade Relacionamento (MER)      | 10 |
 | Protótipo Evolutivo | 10 |
 | Documento de Arquitetura de Software | 10 |
-| Manual do Usuário | |
+| Manual do Usuário | 0 |
 | Código-fonte | 9,0 |
 
 - André Fiorito
@@ -54,7 +54,7 @@ Equipe 2: [Minhas Vacinas](http://github.com/jefersonJim/minhasvacinas)
 | Modelo Entidade Relacionamento (MER)      | 7,5 |
 | Protótipo Evolutivo | 10 |
 | Documento de Arquitetura de Software | 0 |
-| Manual do Usuário | |
+| Manual do Usuário | 0 |
 | Código-fonte | 8,0 |
 
 - Roberto Evangelista
@@ -72,8 +72,8 @@ Equipe 3: [PointStore](http://github.com/projeto-aplicado/PointStore)
 | Estórias de Usuário      | 10 |
 | Modelo Entidade Relacionamento (MER)      | 9 |
 | Protótipo Evolutivo | 9 |
-| Documento de Arquitetura de Software | |
-| Manual do Usuário | |
+| Documento de Arquitetura de Software | 7,0 |
+| Manual do Usuário | 0 |
 | Código-fonte | 0 |
 
 - Rômulo
@@ -93,7 +93,7 @@ Equipe 4: [CarWash](http://github.com/eniltonangelim/my.carwash)
 | Modelo Entidade Relacionamento (MER)      | 9 |
 | Protótipo Evolutivo | 10 |
 | Documento de Arquitetura de Software | 9,5 |
-| Manual do Usuário | |
+| Manual do Usuário | 0 |
 | Código-fonte | 8,0 |
 
 - James
