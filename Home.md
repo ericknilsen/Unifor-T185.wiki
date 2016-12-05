@@ -36,9 +36,7 @@ Equipe 1: [Bolão](http://github.com/reffer/projeto-bolao)
 | Protótipo Evolutivo | 10 |
 | Documento de Arquitetura de Software | 10 |
 | Manual do Usuário | |
-| Código-fonte do primeiro grupo de funcionalidades | 0 |
-| Código-fonte do segundo grupo de funcionalidades | 0 |
-| Código-fonte do terceiro grupo de funcionalidades | |
+| Código-fonte | 9,0 |
 
 - André Fiorito
 - André Froes
@@ -57,9 +55,7 @@ Equipe 2: [Minhas Vacinas](http://github.com/jefersonJim/minhasvacinas)
 | Protótipo Evolutivo | 10 |
 | Documento de Arquitetura de Software | 0 |
 | Manual do Usuário | |
-| Código-fonte do primeiro grupo de funcionalidades | 8,5 |
-| Código-fonte do segundo grupo de funcionalidades | 3,0 |
-| Código-fonte do terceiro grupo de funcionalidades | |
+| Código-fonte | 8,0 |
 
 - Roberto Evangelista
 - Yuri
@@ -78,9 +74,7 @@ Equipe 3: [PointStore](http://github.com/projeto-aplicado/PointStore)
 | Protótipo Evolutivo | 9 |
 | Documento de Arquitetura de Software | |
 | Manual do Usuário | |
-| Código-fonte do primeiro grupo de funcionalidades | 0 |
-| Código-fonte do segundo grupo de funcionalidades | 0 |
-| Código-fonte do terceiro grupo de funcionalidades | |
+| Código-fonte | 0 |
 
 - Rômulo
 - Juan
@@ -100,9 +94,7 @@ Equipe 4: [CarWash](http://github.com/eniltonangelim/my.carwash)
 | Protótipo Evolutivo | 10 |
 | Documento de Arquitetura de Software | 9,5 |
 | Manual do Usuário | |
-| Código-fonte do primeiro grupo de funcionalidades | 7,5 |
-| Código-fonte do segundo grupo de funcionalidades | 3,0 |
-| Código-fonte do terceiro grupo de funcionalidades | |
+| Código-fonte | 8,0 |
 
 - James
 - Matheus
