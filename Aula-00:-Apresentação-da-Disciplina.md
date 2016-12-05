@@ -75,7 +75,6 @@ Os seguintes artefatos devem ser entregues:
 - Implementação de conjunto de funcionalidades definidas por projeto
 
 ### Entregas da Sprint 5: 25/11
-- Projeto Finalizado
 - Implementação de funcionalidades restantes definidas por projeto
 
 ## Links Externos
