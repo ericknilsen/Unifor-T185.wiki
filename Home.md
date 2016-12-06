@@ -28,8 +28,8 @@ Equipe 1: [Bolão](http://github.com/reffer/projeto-bolao)
 
 | Artefato        | Nota           |
 | ------------- |:-------------:|
-| Termo de Abertura do Projeto (TAP)      | |
-| Estrutura Analítica do Projeto (EAP)      | |
+| Termo de Abertura do Projeto (TAP)      | 10 |
+| Estrutura Analítica do Projeto (EAP)      | 9,0 |
 | Projeto Completo | |
 | Estórias de Usuário      | 10 |
 | Modelo Entidade Relacionamento (MER)      | 10 |
@@ -47,14 +47,14 @@ Equipe 2: [Minhas Vacinas](http://github.com/jefersonJim/minhasvacinas)
 
 | Artefato        | Nota           |
 | ------------- |:-------------:|
-| Termo de Abertura do Projeto (TAP)      | |
-| Estrutura Analítica do Projeto (EAP)      | |
+| Termo de Abertura do Projeto (TAP)      | 9,0 |
+| Estrutura Analítica do Projeto (EAP)      | 8,0 |
 | Projeto Completo | |
-| Estórias de Usuário      | 8 |
+| Estórias de Usuário      | 8,0 |
 | Modelo Entidade Relacionamento (MER)      | 7,5 |
 | Protótipo Evolutivo | 10 |
 | Documento de Arquitetura de Software | 0 |
-| Manual do Usuário | 0 |
+| Manual do Usuário | 8,0 |
 | Código-fonte | 8,0 |
 
 - Roberto Evangelista
@@ -66,8 +66,8 @@ Equipe 3: [PointStore](http://github.com/projeto-aplicado/PointStore)
 
 | Artefato        | Nota           |
 | ------------- |:-------------:|
-| Termo de Abertura do Projeto (TAP)      | |
-| Estrutura Analítica do Projeto (EAP)      | |
+| Termo de Abertura do Projeto (TAP)      | 8,0 |
+| Estrutura Analítica do Projeto (EAP)      | 10 |
 | Projeto Completo | |
 | Estórias de Usuário      | 10 |
 | Modelo Entidade Relacionamento (MER)      | 9 |
@@ -86,11 +86,11 @@ Equipe 4: [CarWash](http://github.com/eniltonangelim/my.carwash)
 
 | Artefato        | Nota           |
 | ------------- |:-------------:|
-| Termo de Abertura do Projeto (TAP)      | |
-| Estrutura Analítica do Projeto (EAP)      | |
+| Termo de Abertura do Projeto (TAP)      | 9,0 |
+| Estrutura Analítica do Projeto (EAP)      | 10 |
 | Projeto Completo | |
-| Estórias de Usuário      | 9 |
-| Modelo Entidade Relacionamento (MER)      | 9 |
+| Estórias de Usuário      | 9,0 |
+| Modelo Entidade Relacionamento (MER)      | 9,0 |
 | Protótipo Evolutivo | 10 |
 | Documento de Arquitetura de Software | 9,5 |
 | Manual do Usuário | 0 |
