@@ -57,19 +57,16 @@ Os seguintes artefatos devem ser entregues:
 - Estórias de Usuário
 
 ### Entregas da Sprint 2: 23/09
-- Relatório Parcial
 - Projeto Completo
 - Protótipo Evolutivo Parcial - telas
 - Modelo Entidade Relacionamento (MER)
 
 ### Entregas da Sprint 3: 21/10
-- Relatório Parcial
 - Projeto Completo
 - Protótipo Evolutivo Completo - telas, navegação, menus, controle de acesso
 - Implementação de conjunto de funcionalidades definidas por projeto
 
 ### Entregas da Sprint 4: 04/11
-- Relatório Parcial
 - Projeto Completo
 - Documento de Arquitetura de Software
 - Implementação de conjunto de funcionalidades definidas por projeto
