@@ -30,7 +30,7 @@ Equipe 1: [Bolão](http://github.com/reffer/projeto-bolao)
 | ------------- |:-------------:|
 | Termo de Abertura do Projeto (TAP)      | 10 |
 | Estrutura Analítica do Projeto (EAP)      | 9,0 |
-| Projeto Completo | |
+| Projeto Completo | 9,0 |
 | Estórias de Usuário      | 10 |
 | Modelo Entidade Relacionamento (MER)      | 10 |
 | Protótipo Evolutivo | 10 |
@@ -49,7 +49,7 @@ Equipe 2: [Minhas Vacinas](http://github.com/jefersonJim/minhasvacinas)
 | ------------- |:-------------:|
 | Termo de Abertura do Projeto (TAP)      | 9,0 |
 | Estrutura Analítica do Projeto (EAP)      | 8,0 |
-| Projeto Completo | |
+| Projeto Completo | 8,0 |
 | Estórias de Usuário      | 8,0 |
 | Modelo Entidade Relacionamento (MER)      | 7,5 |
 | Protótipo Evolutivo | 10 |
@@ -68,12 +68,12 @@ Equipe 3: [PointStore](http://github.com/projeto-aplicado/PointStore)
 | ------------- |:-------------:|
 | Termo de Abertura do Projeto (TAP)      | 8,0 |
 | Estrutura Analítica do Projeto (EAP)      | 10 |
-| Projeto Completo | |
+| Projeto Completo | 7,5 |
 | Estórias de Usuário      | 10 |
 | Modelo Entidade Relacionamento (MER)      | 9 |
 | Protótipo Evolutivo | 9 |
 | Documento de Arquitetura de Software | 7,0 |
-| Manual do Usuário | 0 |
+| Manual do Usuário | 9,0 |
 | Código-fonte | 0 |
 
 - Rômulo
@@ -88,7 +88,7 @@ Equipe 4: [CarWash](http://github.com/eniltonangelim/my.carwash)
 | ------------- |:-------------:|
 | Termo de Abertura do Projeto (TAP)      | 9,0 |
 | Estrutura Analítica do Projeto (EAP)      | 10 |
-| Projeto Completo | |
+| Projeto Completo | 8,5 |
 | Estórias de Usuário      | 9,0 |
 | Modelo Entidade Relacionamento (MER)      | 9,0 |
 | Protótipo Evolutivo | 10 |
