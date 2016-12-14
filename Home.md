@@ -93,7 +93,7 @@ Equipe 4: [CarWash](http://github.com/eniltonangelim/my.carwash)
 | Modelo Entidade Relacionamento (MER)      | 9,0 |
 | Protótipo Evolutivo | 10 |
 | Documento de Arquitetura de Software | 9,5 |
-| Manual do Usuário | 0 |
+| Manual do Usuário | 8,0 |
 | Código-fonte | 8,0 |
 
 - James
