@@ -13,6 +13,8 @@
 
 
 ## Apresentações
+Apresentação da Disciplina
+
 Construindo Estórias de Usuário
 
 Versionamento
