@@ -25,7 +25,8 @@ Desenvolver o projeto de um sistema Web utilizando os conceitos e tecnologias es
 - Cada solução implementada será avaliada pelos professores da disciplina quanto ao alinhamento ao escopo e aos testes de software definidos.
 
 7) Apresentação do projeto:
-- Cada equipe irá apresentar o projeto à comunidade acadêmica no Dia T.
+- Cada equipe irá apresentar o projeto em sala.
+- Os melhores trabalhos serão apresentados à comunidade acadêmica no Dia T.
 
 ## Cronograma
 
@@ -42,12 +43,11 @@ Os seguintes artefatos devem ser entregues:
 - Modelo Entidade Relacionamento (MER)
 - Protótipo Evolutivo
 - [Documento de Arquitetura de Software](https://github.com/ericknilsen/SAD/wiki/Documento-de-Arquitetura-de-Software)
-- Manual do Usuário
 
 ## Avaliações
 
-- A nota final atribuída ao projeto será a média aritmética entre a nota do professor da disciplina e a nota da banca avaliadora da apresentação no Dia T.
-- A nota do professor da disciplina será composta por cinco notas, correspondentes às entregas das sprints definidas no planejamento de entregas.
+- A cada entrega de sprint será atribuída uma nota com valor de 0 a 10, com desconto de 1,0 (um ponto) na nota por dia de atraso.
+- A nota final atribuída ao projeto será a média ponderada entre as notas das sprints.
 
 ## Planejamento de entregas
 
