@@ -39,7 +39,6 @@ Equipe 1:
 | Modelo Entidade Relacionamento (MER)      |  |
 | Protótipo Evolutivo |  |
 | Documento de Arquitetura de Software |  |
-| Manual do Usuário |  |
 | Código-fonte |  |
 
 - 
@@ -58,7 +57,6 @@ Equipe 2:
 | Modelo Entidade Relacionamento (MER)      |  |
 | Protótipo Evolutivo |  |
 | Documento de Arquitetura de Software |  |
-| Manual do Usuário |  |
 | Código-fonte |  |
 
 - 
@@ -77,7 +75,6 @@ Equipe 3:
 | Modelo Entidade Relacionamento (MER)      |  |
 | Protótipo Evolutivo |  |
 | Documento de Arquitetura de Software |  |
-| Manual do Usuário |  |
 | Código-fonte |  |
 
 - 
@@ -96,7 +93,6 @@ Equipe 4:
 | Modelo Entidade Relacionamento (MER)      |  |
 | Protótipo Evolutivo |  |
 | Documento de Arquitetura de Software |  |
-| Manual do Usuário |  |
 | Código-fonte |  |
 
 - 
