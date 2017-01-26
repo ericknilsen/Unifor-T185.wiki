@@ -13,7 +13,7 @@
 
 
 ## Apresentações
-Apresentação da Disciplina
+[Apresentação da Disciplina](https://docs.google.com/presentation/d/14xwLL98TCcUXUqXh68hNY7HtPyqC-tLZAqodeA9MT4M/edit?usp=sharing)
 
 Construindo Estórias de Usuário
 
