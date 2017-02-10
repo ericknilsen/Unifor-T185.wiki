@@ -30,6 +30,13 @@ Versionamento
 
 Equipe 1:
 
+- Matheus Tanaques
+- Adriano Moda
+- Maicon Albuquerque
+- Daniel macedo
+- Jessica
+
+
 | Artefato        | Nota           |
 | ------------- |:-------------:|
 | Termo de Abertura do Projeto (TAP)      |  |
@@ -41,30 +48,14 @@ Equipe 1:
 | Documento de Arquitetura de Software |  |
 | Código-fonte |  |
 
-- 
--
--
--
 
 Equipe 2:
 
-| Artefato        | Nota           |
-| ------------- |:-------------:|
-| Termo de Abertura do Projeto (TAP)      |  |
-| Estrutura Analítica do Projeto (EAP)      |  |
-| Projeto Completo |  |
-| Estórias de Usuário      |  |
-| Modelo Entidade Relacionamento (MER)      |  |
-| Protótipo Evolutivo |  |
-| Documento de Arquitetura de Software |  |
-| Código-fonte |  |
-
-- 
--
--
--
-
-Equipe 3:
+- Lucas Viana
+- keven Carneiro
+- Ives Levi
+- Victor Conde
+- George Magalhães
 
 | Artefato        | Nota           |
 | ------------- |:-------------:|
@@ -77,25 +68,3 @@ Equipe 3:
 | Documento de Arquitetura de Software |  |
 | Código-fonte |  |
 
-- 
--
--
--
-
-Equipe 4:
-
-| Artefato        | Nota           |
-| ------------- |:-------------:|
-| Termo de Abertura do Projeto (TAP)      |  |
-| Estrutura Analítica do Projeto (EAP)      |  |
-| Projeto Completo |  |
-| Estórias de Usuário      |  |
-| Modelo Entidade Relacionamento (MER)      |  |
-| Protótipo Evolutivo |  |
-| Documento de Arquitetura de Software |  |
-| Código-fonte |  |
-
-- 
--
--
--
