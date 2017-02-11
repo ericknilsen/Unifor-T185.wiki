@@ -52,7 +52,7 @@ Equipe 1:
 Equipe 2:
 
 - Lucas Viana
-- keven Carneiro
+- Keven Carneiro
 - Ives Levi
 - Victor Conde
 - George Magalhães
