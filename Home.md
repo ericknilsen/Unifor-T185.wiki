@@ -33,7 +33,7 @@ Equipe 1:
 - Matheus Tanaques
 - Adriano Moda
 - Maicon Albuquerque
-- Daniel macedo
+- Daniel Macedo
 - Jessica
 
 
