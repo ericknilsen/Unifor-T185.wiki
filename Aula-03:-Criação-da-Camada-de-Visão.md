@@ -382,7 +382,7 @@ Para fazer o bind de um objeto _ControlGroup_ na view, é necessário referenci�
 
 ## Service
 
-Um serviço em Angular 2 corresponde a uma classe que pode ser utilizada por um componente. No contexto deste projeto, um serviço será utilizado para modularizar o front-ende da aplicação, permitindo reduzir a complexidade dos componentes.
+Um serviço em Angular 2 corresponde a uma classe que pode ser utilizada por um componente. No contexto deste projeto, um serviço será utilizado para modularizar o front-end da aplicação, permitindo reduzir a complexidade dos componentes.
 
 1) Crie o arquivo _app/service/aluno-service.ts_
 
