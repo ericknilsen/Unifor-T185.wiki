@@ -15,7 +15,7 @@
 ## Apresentações
 [Apresentação da Disciplina](https://docs.google.com/presentation/d/14xwLL98TCcUXUqXh68hNY7HtPyqC-tLZAqodeA9MT4M/edit?usp=sharing)
 
-Construindo Estórias de Usuário
+[Construindo Estórias de Usuário](https://docs.google.com/presentation/d/1iReqM3kRZYWlQ7nEH2UO4j7iioiAz0OsGyNKo9YUP4Y/edit?usp=sharing)
 
 Versionamento
 
