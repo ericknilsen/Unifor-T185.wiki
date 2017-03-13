@@ -51,12 +51,12 @@ Os seguintes artefatos devem ser entregues:
 
 ## Planejamento de entregas
 
-### Entregas da Sprint 1: 24/02
+### Entregas da Sprint 1: 17/03 
 - Termo de Abertura do Projeto (TAP)
 - Estrutura Analítica do Projeto (EAP)
 - Estórias de Usuário
 
-### Entregas da Sprint 2: 17/03
+### Entregas da Sprint 2: 24/03
 - Projeto Completo
 - Protótipo Evolutivo Parcial - telas
 - Modelo Entidade Relacionamento (MER)
