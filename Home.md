@@ -62,7 +62,7 @@ Equipe 2:
 | Termo de Abertura do Projeto (TAP)      |  |
 | Estrutura Analítica do Projeto (EAP)      |  |
 | Projeto Completo |  |
-| Estórias de Usuário      |  |
+| Estórias de Usuário      | 9,5 |
 | Modelo Entidade Relacionamento (MER)      |  |
 | Protótipo Evolutivo |  |
 | Documento de Arquitetura de Software |  |
