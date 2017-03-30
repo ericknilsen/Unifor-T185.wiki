@@ -43,7 +43,7 @@ Equipe 1:
 | Estrutura Analítica do Projeto (EAP)      |  |
 | Projeto Completo |  |
 | Estórias de Usuário      | 7,0  |
-| Modelo Entidade Relacionamento (MER)      |  |
+| Modelo Entidade Relacionamento (MER)      | 0 |
 | Protótipo Evolutivo |  |
 | Documento de Arquitetura de Software |  |
 | Código-fonte |  |
@@ -63,7 +63,7 @@ Equipe 2:
 | Estrutura Analítica do Projeto (EAP)      |  |
 | Projeto Completo |  |
 | Estórias de Usuário      | 9,5 |
-| Modelo Entidade Relacionamento (MER)      |  |
+| Modelo Entidade Relacionamento (MER)      | 9,8 |
 | Protótipo Evolutivo |  |
 | Documento de Arquitetura de Software |  |
 | Código-fonte |  |
