@@ -5,8 +5,8 @@
 ### [Notas](https://docs.google.com/spreadsheets/d/1f-Uv1OVY-s7wqRP45zrfY6MuG1VyDAKK-YNCx9-2S6Y/edit?usp=sharing)
 
 ### Datas importantes
-- 24/02/2017 - Entregas da Sprint 1
-- 17/03/2017 - Entregas da Sprint 2
+- 17/03/2017 - Entregas da Sprint 1
+- 24/03/2017 - Entregas da Sprint 2
 - 07/04/2017 - Entregas da Sprint 3
 - 19/05/2017 - Entregas da Sprint 4
 - 16/06/2017 - Entregas da Sprint 5
