@@ -57,14 +57,14 @@ Equipe 2:
 - Victor Conde
 - George Magalhães
 
-| Artefato        | Nota           |
-| ------------- |:-------------:|
-| Termo de Abertura do Projeto (TAP)      |  |
-| Estrutura Analítica do Projeto (EAP)      |  |
-| Projeto Completo |  |
-| Estórias de Usuário      | 9,5 |
-| Modelo Entidade Relacionamento (MER)      | 9,8 |
-| Protótipo Evolutivo |  |
-| Documento de Arquitetura de Software |  |
-| Código-fonte |  |
+| Artefato        | Nota           | Observação |
+| ------------- |:-------------|:-------------:|
+| Termo de Abertura do Projeto (TAP)      |  |  |
+| Estrutura Analítica do Projeto (EAP)      |  |  |
+| Projeto Completo |  |  |
+| Estórias de Usuário      | 9,5 |  |
+| Modelo Entidade Relacionamento (MER)      | 9,8 |  |
+| Protótipo Evolutivo |  |  |
+| Documento de Arquitetura de Software |  |  |
+| Código-fonte |  |  |
 
