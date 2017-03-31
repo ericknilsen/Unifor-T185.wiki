@@ -37,16 +37,16 @@ Equipe 1:
 - Jessica
 
 
-| Artefato        | Nota           |
-| ------------- |:-------------:|
-| Termo de Abertura do Projeto (TAP)      |  |
-| Estrutura Analítica do Projeto (EAP)      |  |
-| Projeto Completo |  |
-| Estórias de Usuário      | 7,0  |
-| Modelo Entidade Relacionamento (MER)      | 0 |
-| Protótipo Evolutivo |  |
-| Documento de Arquitetura de Software |  |
-| Código-fonte |  |
+| Artefato        | Nota           | Observação |
+| ------------- |:-------------|:-------------:|
+| Termo de Abertura do Projeto (TAP)      |  |  |
+| Estrutura Analítica do Projeto (EAP)      |  |  |
+| Projeto Completo |  |  |
+| Estórias de Usuário      | 7,0 |  |
+| Modelo Entidade Relacionamento (MER)      | 0 | Em atraso  |
+| Protótipo Evolutivo |  |  |
+| Documento de Arquitetura de Software |  |  |
+| Código-fonte |  |  |
 
 
 Equipe 2:
