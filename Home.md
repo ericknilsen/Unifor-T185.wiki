@@ -28,7 +28,7 @@ Versionamento
 
 ### Equipes
 
-Equipe 1:
+Equipe 1: [Akicupom](https://github.com/michael-alb/akicupom)
 
 - Matheus Tanaques
 - Adriano Moda
@@ -42,7 +42,7 @@ Equipe 1:
 | Termo de Abertura do Projeto (TAP)      |  |  |
 | Estrutura Analítica do Projeto (EAP)      |  |  |
 | Projeto Completo |  |  |
-| Estórias de Usuário      | 7,0 | Correções não realizadas  |
+| Estórias de Usuário      | 8,0 | Correções realizadas  |
 | Modelo Entidade Relacionamento (MER)      | 0 | Em atraso  |
 | Protótipo Evolutivo |  |  |
 | Documento de Arquitetura de Software |  |  |
