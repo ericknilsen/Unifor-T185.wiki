@@ -63,7 +63,7 @@ Equipe 2: [Probex](https://github.com/pino/probex)
 | Estrutura Analítica do Projeto (EAP)      |  |  |
 | Projeto Completo |  |  |
 | Estórias de Usuário      | 9,5 | Correções realizadas |
-| Modelo Entidade Relacionamento (MER)      | 9,8 |  |
+| Modelo Entidade Relacionamento (MER)      | 10 |  |
 | Protótipo Evolutivo |  |  |
 | Documento de Arquitetura de Software |  |  |
 | Código-fonte |  |  |
