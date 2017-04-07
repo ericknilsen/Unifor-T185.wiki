@@ -43,7 +43,7 @@ Equipe 1: [Akicupom](https://github.com/michael-alb/akicupom)
 | Estrutura Analítica do Projeto (EAP)      |  |  |
 | Projeto Completo |  |  |
 | Estórias de Usuário      | 8,0 | Correções realizadas  |
-| Modelo Entidade Relacionamento (MER)      | 0 | Em atraso  |
+| Modelo Entidade Relacionamento (MER)      | 8,5 |  |
 | Protótipo Evolutivo |  |  |
 | Documento de Arquitetura de Software |  |  |
 | Código-fonte |  |  |
