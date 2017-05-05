@@ -37,6 +37,15 @@ Equipe 1: [Akicupom](https://github.com/michael-alb/akicupom)
 - Jessica
 
 
+Funcionalidades
+
+Sprint 4:
+- Filtragem de cupons por categoria, detalhamento do cupon, listagem de cupons
+
+
+Sprint 5:
+compra do cupom, controle de acesso, validações das telas de cadastro
+
 | Artefato        | Nota           | Observação |
 | ------------- |:-------------|:-------------:|
 | Termo de Abertura do Projeto (TAP)      |  |  |
