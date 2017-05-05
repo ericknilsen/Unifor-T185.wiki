@@ -37,7 +37,7 @@ Equipe 1: [Akicupom](https://github.com/michael-alb/akicupom)
 - Jessica
 
 
-Funcionalidades
+Funcionalidades restantes:
 
 Sprint 4:
 - Filtragem de cupons por categoria, detalhamento do cupon, listagem de cupons
