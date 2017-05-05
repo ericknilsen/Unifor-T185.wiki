@@ -61,12 +61,12 @@ Os seguintes artefatos devem ser entregues:
 - Protótipo Evolutivo Parcial - telas
 - Modelo Entidade Relacionamento (MER)
 
-### Entregas da Sprint 3: 07/04
+### Entregas da Sprint 3: 05/05
 - Projeto Completo
 - Protótipo Evolutivo Completo - telas, navegação, menus, controle de acesso
 - Implementação de conjunto de funcionalidades definidas por projeto
 
-### Entregas da Sprint 4: 19/05
+### Entregas da Sprint 4: 26/05
 - Projeto Completo
 - Documento de Arquitetura de Software
 - Implementação de conjunto de funcionalidades definidas por projeto
