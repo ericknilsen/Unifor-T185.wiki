@@ -57,6 +57,15 @@ Equipe 2: [Probex](https://github.com/pino/probex)
 - Victor Conde
 - George Magalhães
 
+Funcionalidades restantes:
+
+Sprint 4:
+- melhoria geral do layout (cores, funcionamento do menu), tela nova de visualizar post, funcionalidades de incluir comentário e votar nos posts, paginação de posts na home, selecionar tipo de usuário no cadastro, corrigir o controle de acesso, busca de posts por palavra-chave.
+
+Sprint 5:
+- reportar abuso, visualização de reports de abuso pelo administrador, postar soluções pela empresa, página com informações de usuário (nome, posts realizados, comentários).
+
+
 | Artefato        | Nota           | Observação |
 | ------------- |:-------------|:-------------:|
 | Termo de Abertura do Projeto (TAP)      |  |  |
