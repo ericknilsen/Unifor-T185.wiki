@@ -40,11 +40,11 @@ Equipe 1: [Akicupom](https://github.com/michael-alb/akicupom)
 Funcionalidades restantes:
 
 Sprint 4:
-- Filtragem de cupons por categoria, detalhamento do cupon, listagem de cupons
+- filtragem de cupons por categoria, detalhamento do cupon, listagem de cupons
 
 
 Sprint 5:
-compra do cupom, controle de acesso, validações das telas de cadastro
+- compra do cupom, controle de acesso, validações das telas de cadastro
 
 | Artefato        | Nota           | Observação |
 | ------------- |:-------------|:-------------:|
