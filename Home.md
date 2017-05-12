@@ -48,9 +48,9 @@ Sprint 5:
 
 | Artefato        | Nota           | Observação |
 | ------------- |:-------------|:-------------:|
-| Termo de Abertura do Projeto (TAP)      |  |  |
+| Canvas      |  |  |
 | Estrutura Analítica do Projeto (EAP)      |  |  |
-| Projeto Completo |  |  |
+| Painel do Projeto |  |  |
 | Estórias de Usuário      | 8,0 | Correções realizadas  |
 | Modelo Entidade Relacionamento (MER)      | 8,5 |  |
 | Protótipo Evolutivo | 9,5 | Algumas telas não implementadas ou com erro de funcionamento  |
@@ -77,9 +77,9 @@ Sprint 5:
 
 | Artefato        | Nota           | Observação |
 | ------------- |:-------------|:-------------:|
-| Termo de Abertura do Projeto (TAP)      |  |  |
+| Canvas      |  |  |
 | Estrutura Analítica do Projeto (EAP)      |  |  |
-| Projeto Completo |  |  |
+| Painel do Projeto |  |  |
 | Estórias de Usuário      | 9,5 | Correções realizadas |
 | Modelo Entidade Relacionamento (MER)      | 10 |  |
 | Protótipo Evolutivo | 8,5 | Algumas telas não implementadas ou com erro de funcionamento  |
