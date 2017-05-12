@@ -52,22 +52,22 @@ Os seguintes artefatos devem ser entregues:
 ## Planejamento de entregas
 
 ### Entregas da Sprint 1: 17/03 
-- Termo de Abertura do Projeto (TAP)
+- Canvas
 - Estrutura Analítica do Projeto (EAP)
 - Estórias de Usuário
 
 ### Entregas da Sprint 2: 24/03
-- Projeto Completo
+- Painel do Projeto
 - Protótipo Evolutivo Parcial - telas
 - Modelo Entidade Relacionamento (MER)
 
 ### Entregas da Sprint 3: 05/05
-- Projeto Completo
+- Painel do Projeto
 - Protótipo Evolutivo Completo - telas, navegação, menus, controle de acesso
 - Implementação de conjunto de funcionalidades definidas por projeto
 
 ### Entregas da Sprint 4: 26/05
-- Projeto Completo
+- Painel do Projeto
 - Documento de Arquitetura de Software
 - Implementação de conjunto de funcionalidades definidas por projeto
 
