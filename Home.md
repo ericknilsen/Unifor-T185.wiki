@@ -72,12 +72,13 @@ Funcionalidades restantes:
 
 Sprint 4:
 - melhoria geral do layout (cores, funcionamento do menu):
-- tela nova de visualizar post:
-- funcionalidades de incluir comentário e votar nos posts:
-- paginação de posts na home:
-- selecionar tipo de usuário no cadastro:
-- corrigir o controle de acesso:
-- busca de posts por palavra-chave:
+- tela nova de visualizar post: Ok
+- funcionalidades de incluir comentário e votar nos posts: não fizeram a votação.
+- paginação de posts na home: Não fizeram.
+- selecionar tipo de usuário no cadastro: Não fizeram.
+- corrigir o controle de acesso: feito, porém deve tratar erros de login, não sobrepõe mensagem no login
+- busca de posts por palavra-chave: Não fizeram.
+- transferir as regras de negócio do resource para o bean. 
 
 Sprint 5:
 - reportar abuso, visualização de reports de abuso pelo administrador, postar soluções pela empresa, página com informações de usuário (nome, posts realizados, comentários).
@@ -91,6 +92,6 @@ Sprint 5:
 | Estórias de Usuário      | 9,5 | Correções realizadas |
 | Modelo Entidade Relacionamento (MER)      | 10 |  |
 | Protótipo Evolutivo | 8,5 | Algumas telas não implementadas ou com erro de funcionamento  |
-| Documento de Arquitetura de Software |  |  |
+| Documento de Arquitetura de Software | 0 | Não foi entregue |
 | Código-fonte |  |  |
 
