@@ -71,7 +71,7 @@ Equipe 2: [Probex](https://github.com/pino/probex)
 Funcionalidades restantes:
 
 Sprint 4:
-- melhoria geral do layout (cores, funcionamento do menu):
+- melhoria geral do layout (cores, funcionamento do menu): Ok
 - tela nova de visualizar post: Ok
 - funcionalidades de incluir comentário e votar nos posts: não fizeram a votação.
 - paginação de posts na home: Não fizeram.
