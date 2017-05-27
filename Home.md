@@ -40,9 +40,9 @@ Equipe 1: [Akicupom](https://github.com/michael-alb/akicupom)
 Funcionalidades restantes:
 
 Sprint 4:
-- filtragem de cupons por categoria: 
-- detalhamento do cupon:
-- listagem de cupons:
+- filtragem de cupons por categoria: Não fizeram.
+- detalhamento do cupon: Não fizeram.
+- manter cupons: fizeram apenas listagem e remoção, porém não está integrado com a tela principal da aplicação.
 
 
 Sprint 5:
