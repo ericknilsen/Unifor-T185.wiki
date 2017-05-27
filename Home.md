@@ -79,6 +79,7 @@ Sprint 4:
 - corrigir o controle de acesso: feito, porém deve tratar erros de login, não sobrepõe mensagem no login
 - busca de posts por palavra-chave: Não fizeram.
 - transferir as regras de negócio do resource para o bean. 
+- o documento de arquitetura não foi entregue. 
 
 Sprint 5:
 - reportar abuso, visualização de reports de abuso pelo administrador, postar soluções pela empresa, página com informações de usuário (nome, posts realizados, comentários).
