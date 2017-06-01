@@ -57,7 +57,7 @@ Sprint 5:
 | Modelo Entidade Relacionamento (MER)      | 8,5 |  |
 | Protótipo Evolutivo | 9,5 | Algumas telas não implementadas ou com erro de funcionamento  |
 | Documento de Arquitetura de Software |  |  |
-| Código-fonte |  |  |
+| Código-fonte | 3,5 |  |
 
 
 Equipe 2: [Probex](https://github.com/pino/probex)
@@ -94,5 +94,5 @@ Sprint 5:
 | Modelo Entidade Relacionamento (MER)      | 10 |  |
 | Protótipo Evolutivo | 8,5 | Algumas telas não implementadas ou com erro de funcionamento  |
 | Documento de Arquitetura de Software | 0 | Não foi entregue |
-| Código-fonte |  |  |
+| Código-fonte | 5,5  |  |
 
