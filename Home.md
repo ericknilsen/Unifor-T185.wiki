@@ -56,7 +56,7 @@ Sprint 5:
 | Estórias de Usuário      | 8,0 | Correções realizadas  |
 | Modelo Entidade Relacionamento (MER)      | 8,5 |  |
 | Protótipo Evolutivo | 9,5 | Algumas telas não implementadas ou com erro de funcionamento  |
-| Documento de Arquitetura de Software |  |  |
+| Documento de Arquitetura de Software | 9,5 |  |
 | Código-fonte | 3,5 |  |
 
 
