@@ -28,7 +28,7 @@ Versionamento
 
 ### Equipes
 
-Equipe 1: [Akicupom](https://github.com/michael-alb/akicupom)
+Equipe 1: [Akicupom](https://github.com/michael-alb/akicupom) - Nota dia T: 1,0
 
 - Matheus Tanaques
 - Adriano Moda
@@ -60,7 +60,7 @@ Sprint 5:
 | Código-fonte | 3,5 |  |
 
 
-Equipe 2: [Probex](https://github.com/pino/probex)
+Equipe 2: [Probex](https://github.com/pino/probex) - Nota dia T: 0,9
 
 - Lucas Viana
 - Keven Carneiro
