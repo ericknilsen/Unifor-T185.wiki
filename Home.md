@@ -46,7 +46,9 @@ Sprint 4:
 
 
 Sprint 5:
-- compra do cupom, controle de acesso, validações das telas de cadastro
+- compra do cupom:
+- controle de acesso:
+- validações das telas de cadastro:
 
 | Artefato        | Nota           | Observação |
 | ------------- |:-------------|:-------------:|
@@ -82,7 +84,10 @@ Sprint 4:
 - o documento de arquitetura não foi entregue. 
 
 Sprint 5:
-- reportar abuso, visualização de reports de abuso pelo administrador, postar soluções pela empresa, página com informações de usuário (nome, posts realizados, comentários).
+- reportar abuso:
+- visualização de reports de abuso pelo administrador:
+- postar soluções pela empresa:
+- página com informações de usuário (nome, posts realizados, comentários):
 
 
 | Artefato        | Nota           | Observação |
