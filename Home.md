@@ -53,7 +53,7 @@ Sprint 5:
 | Canvas      | 0 |  |
 | Estrutura Analítica do Projeto (EAP)      | 0 |  |
 | Painel do Projeto | 7 |  |
-| Estórias de Usuário      | 8,0 | Correções realizadas  |
+| Estórias de Usuário      | 8 | Correções realizadas  |
 | Modelo Entidade Relacionamento (MER)      | 8,5 |  |
 | Protótipo Evolutivo | 9,5 | Algumas telas não implementadas ou com erro de funcionamento  |
 | Documento de Arquitetura de Software | 9,5 |  |
@@ -93,6 +93,6 @@ Sprint 5:
 | Estórias de Usuário      | 9,5 | Correções realizadas |
 | Modelo Entidade Relacionamento (MER)      | 10 |  |
 | Protótipo Evolutivo | 8,5 | Algumas telas não implementadas ou com erro de funcionamento  |
-| Documento de Arquitetura de Software | 9,0 | Entregue com atraso e alguns erros |
+| Documento de Arquitetura de Software | 9 | Entregue com atraso e alguns erros |
 | Código-fonte | 5,5  |  |
 
