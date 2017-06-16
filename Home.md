@@ -75,19 +75,19 @@ Funcionalidades restantes:
 Sprint 4:
 - melhoria geral do layout (cores, funcionamento do menu): Ok
 - tela nova de visualizar post: Ok
-- funcionalidades de incluir comentário e votar nos posts: não fizeram a votação.
-- paginação de posts na home: Não fizeram.
-- selecionar tipo de usuário no cadastro: Não fizeram.
-- corrigir o controle de acesso: feito, porém deve tratar erros de login, não sobrepõe mensagem no login
-- busca de posts por palavra-chave: Não fizeram.
-- transferir as regras de negócio do resource para o bean. 
-- o documento de arquitetura não foi entregue. 
+- funcionalidades de incluir comentário e votar nos posts: Ok, com atraso.
+- paginação de posts na home: Ok, com atraso.
+- selecionar tipo de usuário no cadastro: Ok, com atraso.
+- corrigir o controle de acesso: Ok, com atraso.
+- busca de posts por palavra-chave: Ok, com atraso.
+- transferir as regras de negócio do resource para o bean: Ok, com atraso. 
+- o documento de arquitetura não foi entregue: Ok, com atraso. 
 
 Sprint 5:
-- reportar abuso:
-- visualização de reports de abuso pelo administrador:
-- postar soluções pela empresa:
-- página com informações de usuário (nome, posts realizados, comentários):
+- reportar abuso: Ok
+- visualização de reports de abuso pelo administrador: Ok.
+- postar soluções pela empresa: Ok.
+- página com informações de usuário (nome, posts realizados, comentários): Ok.
 
 
 | Artefato        | Nota           | Observação |
