@@ -46,9 +46,9 @@ Sprint 4:
 
 
 Sprint 5:
-- compra do cupom:
-- controle de acesso:
-- validações das telas de cadastro:
+- compra do cupom: Não fizeram.
+- controle de acesso: Não fizeram.
+- validações das telas de cadastro: Não fizeram.
 
 | Artefato        | Nota           | Observação |
 | ------------- |:-------------|:-------------:|
