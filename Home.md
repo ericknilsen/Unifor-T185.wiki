@@ -5,11 +5,11 @@
 ### Notas
 
 ### Datas importantes
-- 17/03/2017 - Entregas da Sprint 1
-- 24/03/2017 - Entregas da Sprint 2
-- 05/05/2017 - Entregas da Sprint 3
-- 26/05/2017 - Entregas da Sprint 4
-- 16/06/2017 - Entregas da Sprint 5
+- 15/09/2017 - Entregas da Sprint 1
+- 13/10/2017 - Entregas da Sprint 2
+- 10/11/2017 - Entregas da Sprint 3
+- 08/12/2017 - Entregas da Sprint 4
+
 
 
 ## Apresentações
