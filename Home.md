@@ -22,7 +22,7 @@ Apresentação da Disciplina
 
 ### Equipes
 
-Equipe 1: [Akicupom](https://github.com/michael-alb/akicupom) - Nota dia T: 1,0
+Equipe 1: [Akicupom](https://github.com/michael-alb/akicupom)
 
 - Matheus Tanaques
 - Adriano Moda
@@ -43,7 +43,7 @@ Equipe 1: [Akicupom](https://github.com/michael-alb/akicupom) - Nota dia T: 1,0
 | Código-fonte |  |  |
 
 
-Equipe 2: [Probex](https://github.com/pino/probex) - Nota dia T: 0,9
+Equipe 2: [Probex](https://github.com/pino/probex) 
 
 - Lucas Viana
 - Keven Carneiro
