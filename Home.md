@@ -24,42 +24,22 @@ Apresentação da Disciplina
 
 Equipe 1: [Akicupom](https://github.com/michael-alb/akicupom)
 
-- Matheus Tanaques
+- Jordan
 - Adriano Moda
 - Maicon Albuquerque
-- Daniel Macedo
-- Jessica
-
-
-| Artefato        | Nota           | Observação |
-| ------------- |:-------------|:-------------:|
-| Canvas      |  |  |
-| Estrutura Analítica do Projeto (EAP)      |  |  |
-| Painel do Projeto |  |  |
-| Estórias de Usuário      |  |  |
-| Modelo Entidade Relacionamento (MER)      |  |  |
-| Protótipo Evolutivo |  |  |
-| Documento de Arquitetura de Software |  |  |
-| Código-fonte |  |  |
 
 
 Equipe 2: [Probex](https://github.com/pino/probex) 
 
 - Lucas Viana
-- Keven Carneiro
-- Ives Levi
 - Victor Conde
 - George Magalhães
 
+Equipe 3: Me Poupe
+- Kevin
 
-| Artefato        | Nota           | Observação |
-| ------------- |:-------------|:-------------:|
-| Canvas      |  |  |
-| Estrutura Analítica do Projeto (EAP)      |  |  |
-| Painel do Projeto |  |  |
-| Estórias de Usuário      |  |  |
-| Modelo Entidade Relacionamento (MER)      |  |  |
-| Protótipo Evolutivo |  |  |
-| Documento de Arquitetura de Software |  |  |
-| Código-fonte |  |  |
+Funcionalidades: CRUDs de movimentações financeiras, importação do arquivo OFX, identificar automaticamente as categorias de compras, recomendações para atingir o objetivo definido, controle de acesso, inclusão de registro de transação manual. 
+
+Equipe: PointStore
+- Raquel
 
