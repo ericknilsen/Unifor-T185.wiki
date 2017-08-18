@@ -29,6 +29,12 @@ Equipe 1: [Akicupom](https://github.com/michael-alb/akicupom)
 - Adriano Moda
 - Maicon Albuquerque
 
+Funcionalidades: listagem de cupons na tela inicial por categoria e prioridade com paginação, CRUD do Admin Caixa, Telas de login, adicionar cupom na carteira, tela de administração do usuário (mostrar carteira de cupons, listagem de cupons por categoria, adicionar lembrete de uso de cupons
+
+Sprint 1: 
+- CRUD do Admin Caixa
+- Telas de login com validação
+- Tela de administração do usuário mostrando a carteira de cupons
 
 Equipe 2: [Probex](https://github.com/pino/probex) 
 
@@ -36,7 +42,11 @@ Equipe 2: [Probex](https://github.com/pino/probex)
 - Victor Conde
 - George Magalhães
 
-Funcionalidades: ranking de empresas com soluções mais bem avaliadas, telas de perfil de usuário, seguir usuários e empresas, usuários não devem precisar logar para ver os postes, melhoria do layout
+Funcionalidades: ranking de empresas com soluções mais bem avaliadas, telas de perfil de usuário, seguir usuários e empresas, usuários não devem precisar logar para ver os postes, melhoria do layout.
+
+Sprint 1: 
+- usuários não devem precisar logar para ver os postes
+- melhoria do layout: definir melhorias específicas 
 
 Equipe 3: Me Poupe
 - Kevin
