@@ -20,6 +20,7 @@ Apresentação da Disciplina
 - [Estórias de usuário](https://github.com/ericknilsen/SAD/issues/1)
 - [Documento de arquitetura](https://github.com/ericknilsen/SAD/wiki/Documento-de-Arquitetura-de-Software)
 
+ 
 ### Equipes
 
 Equipe 1: [Akicupom](https://github.com/michael-alb/akicupom)
@@ -35,11 +36,16 @@ Equipe 2: [Probex](https://github.com/pino/probex)
 - Victor Conde
 - George Magalhães
 
+Funcionalidades: ranking de empresas com soluções mais bem avaliadas, telas de perfil de usuário, seguir usuários e empresas, usuários não devem precisar logar para ver os postes, melhoria do layout
+
 Equipe 3: Me Poupe
 - Kevin
 
-Funcionalidades: CRUDs de movimentações financeiras, importação do arquivo OFX, identificar automaticamente as categorias de compras, recomendações para atingir o objetivo definido, controle de acesso, inclusão de registro de transação manual. 
+Funcionalidades: movimentações financeiras por categoria, importação do arquivo OFX, identificar automaticamente as categorias de compras, recomendações para atingir o objetivo definido, controle de acesso, inclusão de registro de transação manual, cálculo do tempo estimado para atingir o objetivo, identificação automática de gastos futuros (compras parceladas), gerenciar múltiplas contas bancárias, definição de objetivos, tela principal (objetivos ordenados por prioridade + gráfico de despesas do mês com link p/ detalhamento). 
 
+Sprint 1:
+- movimentações financeiras por categoria: CRUDs de categoria, movimentação financeira (receita/despesa), gráfico pizza de receitas/despesas por categoria  
+- definição de objetivos: CRUD de objetivos
+ 
 Equipe: PointStore
 - Raquel
-
