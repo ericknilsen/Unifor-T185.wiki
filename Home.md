@@ -58,7 +58,7 @@ Sprint 1:
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 18/08/17      | 7 | Definição das funcionalidades macro que devem ser acrescentadas/melhoradas  | Número de funcionalidades insuficiente |
+| 18/08/17      | 7,5 | Definição das funcionalidades macro que devem ser acrescentadas/melhoradas  | Número de funcionalidades insuficiente |
 | 25/08/17      | 0 | Apresentação do sistema na versão atual em funcionamento e refinamento das funcionalidades |  |
 | 08/09/17      | 0 | Implementação das funcionalidades 1.1 e 1.2 |  |  
 | 15/09/17 | 0 | Implementação da funcionalidade 1.3 |   |
