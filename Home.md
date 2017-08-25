@@ -39,7 +39,7 @@ Sprint 1:
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
 | 18/08/17      | 10 | Definição das funcionalidades macro que devem ser acrescentadas/melhoradas  | OK |
-| 25/08/17      | 0 | Apresentação do sistema na versão atual em funcionamento |  |
+| 25/08/17      | 0 | Apresentação do sistema na versão atual em funcionamento e refinamento das funcionalidades |  |
 | 08/09/17      | 0 | Implementação das funcionalidades 1.1 e 1.2 |  |  
 | 15/09/17 | 0 | Implementação da funcionalidade 1.3 |   |
 
@@ -52,8 +52,16 @@ Equipe 2: [Probex](https://github.com/pino/probex)
 Funcionalidades: ranking de empresas com soluções mais bem avaliadas, telas de perfil de usuário, seguir usuários e empresas, usuários não devem precisar logar para ver os postes, melhoria do layout.
 
 Sprint 1: 
-- usuários não devem precisar logar para ver os postes
-- melhoria do layout: definir melhorias específicas 
+- 1.1 - usuários não devem precisar logar para ver os postes
+- 1.2 - melhoria do layout: definir melhorias específicas 
+- 1.3 - ?
+
+| Entregas parciais        | Nota           | Descrição | Observação |
+| ------------- |:-------------|:-------------:|:-------------:|
+| 18/08/17      | 7 | Definição das funcionalidades macro que devem ser acrescentadas/melhoradas  | Número de funcionalidades insuficiente |
+| 25/08/17      | 0 | Apresentação do sistema na versão atual em funcionamento e refinamento das funcionalidades |  |
+| 08/09/17      | 0 | Implementação das funcionalidades 1.1 e 1.2 |  |  
+| 15/09/17 | 0 | Implementação da funcionalidade 1.3 |   |
 
 Equipe 3: Me Poupe
 - Kevin
@@ -61,8 +69,15 @@ Equipe 3: Me Poupe
 Funcionalidades: movimentações financeiras por categoria, importação do arquivo OFX, identificar automaticamente as categorias de compras, recomendações para atingir o objetivo definido, controle de acesso, inclusão de registro de transação manual, cálculo do tempo estimado para atingir o objetivo, identificação automática de gastos futuros (compras parceladas), gerenciar múltiplas contas bancárias, definição de objetivos, tela principal (objetivos ordenados por prioridade + gráfico de despesas do mês com link p/ detalhamento). 
 
 Sprint 1:
-- movimentações financeiras por categoria: CRUDs de categoria, movimentação financeira (receita/despesa), gráfico pizza de receitas/despesas por categoria  
-- definição de objetivos: CRUD de objetivos
+- 1.1 - movimentações financeiras por categoria: CRUDs de categoria, movimentação financeira (receita/despesa), gráfico pizza de receitas/despesas por categoria  
+- 1.2 - definição de objetivos: CRUD de objetivos
+
+| Entregas parciais        | Nota           | Descrição | Observação |
+| ------------- |:-------------|:-------------:|:-------------:|
+| 18/08/17      | 10 | Definição das funcionalidades macro que devem ser desenvolvidas  | OK |
+| 25/08/17      | 0 | Apresentação da arquitetura SPA do sistema proposto e refinamento das funcionalidades |  |
+| 08/09/17      | 0 | Implementação da funcionalidade 1.1 |  |  
+| 15/09/17 | 0 | Implementação da funcionalidade 1.2 |   |
  
 Equipe: PointStore
 - Raquel
