@@ -39,7 +39,7 @@ Sprint 1:
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
 | 18/08/17      | 10 | Definição das funcionalidades macro que devem ser acrescentadas/melhoradas  | OK |
-| 25/08/17      | 0 | Apresentação do sistema na versão atual em funcionamento e refinamento das funcionalidades |  |
+| 25/08/17      | 0 | Apresentação do sistema na versão atual em funcionamento e refinamento das funcionalidades | Não entregue |
 | 08/09/17      | 0 | Implementação das funcionalidades 1.1 e 1.2 |  |  
 | 15/09/17 | 0 | Implementação da funcionalidade 1.3 |   |
 
@@ -49,7 +49,7 @@ Equipe 2: [Probex](https://github.com/pino/probex)
 - Victor Conde
 - George Magalhães
 
-Funcionalidades: ranking de empresas com soluções mais bem avaliadas, telas de perfil de usuário, seguir usuários e empresas, usuários não devem precisar logar para ver os postes, melhoria do layout.
+Funcionalidades: ranking de empresas com soluções mais bem avaliadas, telas de perfil de usuário, seguir usuários e empresas, usuários não devem precisar logar para ver os postes, melhoria do layout, moderação automática/manual de postes, denúncia de postes.
 
 Sprint 1: 
 - 1.1 - usuários não devem precisar logar para ver os postes
@@ -59,7 +59,7 @@ Sprint 1:
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
 | 18/08/17      | 7,5 | Definição das funcionalidades macro que devem ser acrescentadas/melhoradas  | Número de funcionalidades insuficiente |
-| 25/08/17      | 0 | Apresentação do sistema na versão atual em funcionamento e refinamento das funcionalidades |  |
+| 25/08/17      | 0 | Apresentação do sistema na versão atual em funcionamento e refinamento das funcionalidades | Não entregue |
 | 08/09/17      | 0 | Implementação das funcionalidades 1.1 e 1.2 |  |  
 | 15/09/17 | 0 | Implementação da funcionalidade 1.3 |   |
 
@@ -75,7 +75,7 @@ Sprint 1:
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
 | 18/08/17      | 10 | Definição das funcionalidades macro que devem ser desenvolvidas  | OK |
-| 25/08/17      | 0 | Apresentação da arquitetura SPA do sistema proposto e refinamento das funcionalidades |  |
+| 25/08/17      | 0 | Apresentação da arquitetura SPA do sistema proposto e refinamento das funcionalidades | Não entregue |
 | 08/09/17      | 0 | Implementação da funcionalidade 1.1 |  |  
 | 15/09/17 | 0 | Implementação da funcionalidade 1.2 |   |
  
