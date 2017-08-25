@@ -36,6 +36,12 @@ Sprint 1:
 - Telas de login com validação
 - Tela de administração do usuário mostrando a carteira de cupons
 
+| Entregas parciais        | Nota           | Descrição | Observação |
+| ------------- |:-------------|:-------------:|:-------------:|
+| 25/08/17      | 0 |  |  |
+| 08/09/17      | 0 |  |  |  
+| 15/09/17 | 0 |  |   |
+
 Equipe 2: [Probex](https://github.com/pino/probex) 
 
 - Lucas Viana
