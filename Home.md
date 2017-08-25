@@ -32,15 +32,16 @@ Equipe 1: [Akicupom](https://github.com/michael-alb/akicupom)
 Funcionalidades: listagem de cupons na tela inicial por categoria e prioridade com paginação, CRUD do Admin Caixa, Telas de login, adicionar cupom na carteira, tela de administração do usuário (mostrar carteira de cupons, listagem de cupons por categoria, adicionar lembrete de uso de cupons
 
 Sprint 1: 
-- CRUD do Admin Caixa
-- Telas de login com validação
-- Tela de administração do usuário mostrando a carteira de cupons
+- 1.1 - CRUD do Admin Caixa
+- 1.2 - Telas de login com validação
+- 1.3 - Tela de administração do usuário mostrando a carteira de cupons
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 25/08/17      | 0 |  |  |
-| 08/09/17      | 0 |  |  |  
-| 15/09/17 | 0 |  |   |
+| 18/08/17      | 10 | Definição das funcionalidades macro que devem ser acrescentadas/melhoradas  | OK |
+| 25/08/17      | 0 | Apresentação do sistema na versão atual em funcionamento |  |
+| 08/09/17      | 0 | Implementação das funcionalidades 1.1 e 1.2 |  |  
+| 15/09/17 | 0 | Implementação da funcionalidade 1.3 |   |
 
 Equipe 2: [Probex](https://github.com/pino/probex) 
 
