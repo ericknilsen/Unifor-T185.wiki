@@ -40,7 +40,7 @@ Sprint 1:
 | ------------- |:-------------|:-------------:|:-------------:|
 | 18/08/17      | 10 | Definição das funcionalidades macro que devem ser acrescentadas/melhoradas  | OK |
 | 25/08/17      | 0 | Apresentação do sistema na versão atual em funcionamento e refinamento das funcionalidades | Não entregue |
-| 08/09/17      | 0 | Implementação das funcionalidades 1.1 e 1.2 |  |  
+| 01/09/17      | 0 | Implementação das funcionalidades 1.1 e 1.2 |  |  
 | 15/09/17 | 0 | Implementação da funcionalidade 1.3 |   |
 
 Equipe 2: [Probex](https://github.com/pino/probex) 
@@ -60,7 +60,7 @@ Sprint 1:
 | ------------- |:-------------|:-------------:|:-------------:|
 | 18/08/17      | 7,5 | Definição das funcionalidades macro que devem ser acrescentadas/melhoradas  | Número de funcionalidades insuficiente |
 | 25/08/17      | 0 | Apresentação do sistema na versão atual em funcionamento e refinamento das funcionalidades | Não entregue |
-| 08/09/17      | 0 | Implementação das funcionalidades 1.1 e 1.2 |  |  
+| 01/09/17      | 0 | Implementação das funcionalidades 1.1 e 1.2 |  |  
 | 15/09/17 | 0 | Implementação da funcionalidade 1.3 |   |
 
 Equipe 3: Me Poupe
@@ -76,8 +76,16 @@ Sprint 1:
 | ------------- |:-------------|:-------------:|:-------------:|
 | 18/08/17      | 10 | Definição das funcionalidades macro que devem ser desenvolvidas  | OK |
 | 25/08/17      | 0 | Apresentação da arquitetura SPA do sistema proposto e refinamento das funcionalidades | Não entregue |
-| 08/09/17      | 0 | Implementação da funcionalidade 1.1 |  |  
+| 01/09/17      | 0 | Implementação da funcionalidade 1.1 |  |  
 | 15/09/17 | 0 | Implementação da funcionalidade 1.2 |   |
  
 Equipe: PointStore
 - Raquel
+
+
+| Entregas parciais        | Nota           | Descrição | Observação |
+| ------------- |:-------------|:-------------:|:-------------:|
+| 18/08/17      | 0 | Definição das funcionalidades macro que devem ser desenvolvidas  | Não entregue |
+| 25/08/17      | 0 | Apresentação da arquitetura SPA do sistema proposto e refinamento das funcionalidades | Não entregue |
+| 01/09/17      | 0 | Implementação da funcionalidade 1.1 |  |  
+| 15/09/17 | 0 | Implementação da funcionalidade 1.2 |   |
