@@ -66,7 +66,7 @@ Funcionalidades: ranking de empresas com soluções mais bem avaliadas, telas de
 Sprint 1: 1,0
 - 1.1 - usuários não devem precisar logar para ver os postes
 - 1.2 - melhoria do layout: definir melhorias específicas 
-- 1.3 - ?
+- 1.3 - telas de perfil de usuário
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
@@ -77,16 +77,16 @@ Sprint 1: 1,0
 
 
 Sprint 2: 
-- 2.1 - ? 
-- 2.2 - ? 
-- 2.3 - ?
+- 2.1 - manter perfil de usuário
+- 2.2 - seguir usuários 
+- 2.3 - seguir empresas
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 22/09/17      |  |  |  |
-| 29/09/17      |  |  |  |
-| 06/10/17      |  |  |  |  
-| 13/10/17      |  |  |  |
+| 22/09/17      | Implementação das funcionalidades 2.1  |  |  |
+| 29/09/17      | Implementação das funcionalidades 2.2  |  |  |
+| 06/10/17      | Implementação das funcionalidades 2.3  |  |  |  
+| 13/10/17      | Apresentação da Sprint 2  |  |  |
 
 
 Equipe 3: Me Poupe
