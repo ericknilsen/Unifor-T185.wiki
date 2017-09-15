@@ -43,6 +43,18 @@ Sprint 1:
 | 01/09/17      | 0 | Implementação das funcionalidades 1.1 e 1.2 | Não entregue. Apenas o Jordan compareceu, mas foi embora sem realizar nenhuma atividade |  
 | 15/09/17 | 0 | Implementação da funcionalidade 1.3 |   |
 
+Sprint 2: 
+- 2.1 - ? 
+- 2.2 - ? 
+- 2.3 - ?
+
+| Entregas parciais        | Nota           | Descrição | Observação |
+| ------------- |:-------------|:-------------:|:-------------:|
+| 22/09/17      |  |  |  |
+| 29/09/17      |  |  |  |
+| 06/10/17      |  |  |  |  
+| 13/10/17      |  |  |  |
+
 Equipe 2: [Probex](https://github.com/pino/probex) 
 
 - Lucas Viana
@@ -63,6 +75,20 @@ Sprint 1:
 | 01/09/17      | 0 | Implementação das funcionalidades 1.1 e 1.2 | Não entregue. Lucas e Victor compareceram e iniciaram as atividades para a entrega do dia 25/08. |  
 | 15/09/17 | 0 | Implementação da funcionalidade 1.3 |   |
 
+
+Sprint 2: 
+- 2.1 - ? 
+- 2.2 - ? 
+- 2.3 - ?
+
+| Entregas parciais        | Nota           | Descrição | Observação |
+| ------------- |:-------------|:-------------:|:-------------:|
+| 22/09/17      |  |  |  |
+| 29/09/17      |  |  |  |
+| 06/10/17      |  |  |  |  
+| 13/10/17      |  |  |  |
+
+
 Equipe 3: Me Poupe
 - Kevin
 
@@ -78,6 +104,20 @@ Sprint 1:
 | 25/08/17      | 0 | Apresentação da arquitetura SPA do sistema proposto e refinamento das funcionalidades | Não entregue |
 | 01/09/17      | 0 | Implementação da funcionalidade 1.1 | Não entregue. Kevin iniciou as atividades para a entrega do dia 25/08. |  
 | 15/09/17 | 0 | Implementação da funcionalidade 1.2 |   |
+
+
+Sprint 2: 
+- 2.1 - ? 
+- 2.2 - ? 
+- 2.3 - ?
+
+| Entregas parciais        | Nota           | Descrição | Observação |
+| ------------- |:-------------|:-------------:|:-------------:|
+| 22/09/17      |  |  |  |
+| 29/09/17      |  |  |  |
+| 06/10/17      |  |  |  |  
+| 13/10/17      |  |  |  |
+
  
 Equipe: PointStore
 - Raquel
@@ -89,3 +129,16 @@ Equipe: PointStore
 | 25/08/17      | 0 | Apresentação da arquitetura SPA do sistema proposto e refinamento das funcionalidades | Não entregue. Não compareceu. |
 | 01/09/17      | 0 | Implementação da funcionalidade 1.1 | Não entregue. Não compareceu.  |  
 | 15/09/17 | 0 | Implementação da funcionalidade 1.2 |   |
+
+
+Sprint 2: 
+- 2.1 - ? 
+- 2.2 - ? 
+- 2.3 - ?
+
+| Entregas parciais        | Nota           | Descrição | Observação |
+| ------------- |:-------------|:-------------:|:-------------:|
+| 22/09/17      |  |  |  |
+| 29/09/17      |  |  |  |
+| 06/10/17      |  |  |  |  
+| 13/10/17      |  |  |  |
