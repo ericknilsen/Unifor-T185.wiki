@@ -50,10 +50,10 @@ Sprint 2:
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 22/09/17      | Implementação das funcionalidades 2.1  |  |  |
-| 29/09/17      | Implementação das funcionalidades 2.2  |  |  |
-| 06/10/17      | Implementação das funcionalidades 2.3  |  |  |  
-| 13/10/17      | Apresentação da Sprint 2  |  |  |
+| 22/09/17      |   | Implementação das funcionalidades 2.1 |  |
+| 29/09/17      |   | Implementação das funcionalidades 2.2 |  |
+| 06/10/17      |   | Implementação das funcionalidades 2.3 |  |  
+| 13/10/17      |   | Apresentação da Sprint 2 |  |
 
 Equipe 2: [Probex](https://github.com/pino/probex) 
 
@@ -83,10 +83,10 @@ Sprint 2:
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 22/09/17      | Implementação das funcionalidades 2.1  |  |  |
-| 29/09/17      | Implementação das funcionalidades 2.2  |  |  |
-| 06/10/17      | Implementação das funcionalidades 2.3  |  |  |  
-| 13/10/17      | Apresentação da Sprint 2  |  |  |
+| 22/09/17      |   | Implementação das funcionalidades 2.1 |  |
+| 29/09/17      |   | Implementação das funcionalidades 2.2 |  |
+| 06/10/17      |   | Implementação das funcionalidades 2.3 |  |  
+| 13/10/17      |   | Apresentação da Sprint 2 |  |
 
 
 Equipe 3: Me Poupe
