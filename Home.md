@@ -41,7 +41,7 @@ Sprint 1:
 | 18/08/17      | 10 | Definição das funcionalidades macro que devem ser acrescentadas/melhoradas  | OK |
 | 25/08/17      | 0 | Apresentação do sistema na versão atual em funcionamento e refinamento das funcionalidades | Não entregue. Nenhum aluno da equipe compareceu. |
 | 01/09/17      | 0 | Implementação das funcionalidades 1.1 e 1.2 | Não entregue. Apenas o Jordan compareceu, mas foi embora sem realizar nenhuma atividade |  
-| 15/09/17 | 0 | Implementação da funcionalidade 1.3 |   |
+| 15/09/17 | 0 | Implementação da funcionalidade 1.3 | Não entregue.   |
 
 Sprint 2: 
 - 2.1 - ? 
@@ -73,7 +73,7 @@ Sprint 1:
 | 18/08/17      | 7,5 | Definição das funcionalidades macro que devem ser acrescentadas/melhoradas  | Número de funcionalidades insuficiente |
 | 25/08/17      | 0 | Apresentação do sistema na versão atual em funcionamento e refinamento das funcionalidades | Não entregue |
 | 01/09/17      | 0 | Implementação das funcionalidades 1.1 e 1.2 | Não entregue. Lucas e Victor compareceram e iniciaram as atividades para a entrega do dia 25/08. |  
-| 15/09/17 | 0 | Implementação da funcionalidade 1.3 |   |
+| 15/09/17 | 0 | Implementação da funcionalidade 1.3 | Não entregue. Lucas e Victor compareceram, porém nenhuma das atividades definidas nas entregas parciais foram realizadas. A configuração do ambiente se encontra no mesmo ponto da aula anterior.  |
 
 
 Sprint 2: 
