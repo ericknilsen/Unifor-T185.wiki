@@ -31,7 +31,7 @@ Equipe 1: [Akicupom](https://github.com/michael-alb/akicupom)
 
 Funcionalidades: listagem de cupons na tela inicial por categoria e prioridade com paginação, CRUD do Admin Caixa, Telas de login, adicionar cupom na carteira, tela de administração do usuário (mostrar carteira de cupons, listagem de cupons por categoria, adicionar lembrete de uso de cupons
 
-Sprint 1: 
+Sprint 1: 1,0
 - 1.1 - CRUD do Admin Caixa
 - 1.2 - Telas de login com validação
 - 1.3 - Tela de administração do usuário mostrando a carteira de cupons
@@ -41,7 +41,7 @@ Sprint 1:
 | 18/08/17      | 10 | Definição das funcionalidades macro que devem ser acrescentadas/melhoradas  | OK |
 | 25/08/17      | 0 | Apresentação do sistema na versão atual em funcionamento e refinamento das funcionalidades | Não entregue. Nenhum aluno da equipe compareceu. |
 | 01/09/17      | 0 | Implementação das funcionalidades 1.1 e 1.2 | Não entregue. Apenas o Jordan compareceu, mas foi embora sem realizar nenhuma atividade |  
-| 15/09/17 | 0 | Implementação da funcionalidade 1.3 | Não entregue.   |
+| 15/09/17 | 0 | Implementação da funcionalidade 1.3 | Não entregue. Apenas Jordan e Adriano compareceram e iniciaram a configuração do ambiente para a execução do sistema.  |
 
 Sprint 2: 
 - 2.1 - ? 
@@ -63,7 +63,7 @@ Equipe 2: [Probex](https://github.com/pino/probex)
 
 Funcionalidades: ranking de empresas com soluções mais bem avaliadas, telas de perfil de usuário, seguir usuários e empresas, usuários não devem precisar logar para ver os postes, melhoria do layout, moderação automática/manual de postes, denúncia de postes.
 
-Sprint 1: 
+Sprint 1: 1,0
 - 1.1 - usuários não devem precisar logar para ver os postes
 - 1.2 - melhoria do layout: definir melhorias específicas 
 - 1.3 - ?
@@ -73,7 +73,7 @@ Sprint 1:
 | 18/08/17      | 7,5 | Definição das funcionalidades macro que devem ser acrescentadas/melhoradas  | Número de funcionalidades insuficiente |
 | 25/08/17      | 0 | Apresentação do sistema na versão atual em funcionamento e refinamento das funcionalidades | Não entregue |
 | 01/09/17      | 0 | Implementação das funcionalidades 1.1 e 1.2 | Não entregue. Lucas e Victor compareceram e iniciaram as atividades para a entrega do dia 25/08. |  
-| 15/09/17 | 0 | Implementação da funcionalidade 1.3 | Não entregue. Lucas e Victor compareceram, porém nenhuma das atividades definidas nas entregas parciais foram realizadas. A configuração do ambiente se encontra no mesmo ponto da aula anterior.  |
+| 15/09/17 | 0 | Implementação da funcionalidade 1.3 | Não entregue. Lucas e Victor compareceram, porém nenhuma das atividades definidas nas entregas parciais foram realizadas. A configuração do ambiente se encontra no mesmo ponto da aula anterior. Nenhuma dúvida foi tirada com o professor nas duas semanas anteriores. |
 
 
 Sprint 2: 
@@ -94,7 +94,7 @@ Equipe 3: Me Poupe
 
 Funcionalidades: movimentações financeiras por categoria, importação do arquivo OFX, identificar automaticamente as categorias de compras, recomendações para atingir o objetivo definido, controle de acesso, inclusão de registro de transação manual, cálculo do tempo estimado para atingir o objetivo, identificação automática de gastos futuros (compras parceladas), gerenciar múltiplas contas bancárias, definição de objetivos, tela principal (objetivos ordenados por prioridade + gráfico de despesas do mês com link p/ detalhamento). 
 
-Sprint 1:
+Sprint 1: 1,0
 - 1.1 - movimentações financeiras por categoria: CRUDs de categoria, movimentação financeira (receita/despesa), gráfico pizza de receitas/despesas por categoria  
 - 1.2 - definição de objetivos: CRUD de objetivos
 
@@ -103,7 +103,7 @@ Sprint 1:
 | 18/08/17      | 10 | Definição das funcionalidades macro que devem ser desenvolvidas  | OK |
 | 25/08/17      | 0 | Apresentação da arquitetura SPA do sistema proposto e refinamento das funcionalidades | Não entregue |
 | 01/09/17      | 0 | Implementação da funcionalidade 1.1 | Não entregue. Kevin iniciou as atividades para a entrega do dia 25/08. |  
-| 15/09/17 | 0 | Implementação da funcionalidade 1.2 |   |
+| 15/09/17 | 0 | Implementação da funcionalidade 1.2 | Não entregue. Não compareceu.  |
 
 
 Sprint 2: 
@@ -122,13 +122,18 @@ Sprint 2:
 Equipe: PointStore
 - Raquel
 
+Sprint 1: 0 
+- 2.1 - ? 
+- 2.2 - ? 
+- 2.3 - ?
+
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
 | 18/08/17      | 0 | Definição das funcionalidades macro que devem ser desenvolvidas  | Não entregue |
 | 25/08/17      | 0 | Apresentação da arquitetura SPA do sistema proposto e refinamento das funcionalidades | Não entregue. Não compareceu. |
 | 01/09/17      | 0 | Implementação da funcionalidade 1.1 | Não entregue. Não compareceu.  |  
-| 15/09/17 | 0 | Implementação da funcionalidade 1.2 |   |
+| 15/09/17 | 0 | Implementação da funcionalidade 1.2 | Não entregue. Não compareceu.  |
 
 
 Sprint 2: 
