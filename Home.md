@@ -63,7 +63,7 @@ Equipe 2: [Probex](https://github.com/pino/probex)
 
 Funcionalidades: ranking de empresas com soluções mais bem avaliadas, telas de perfil de usuário, seguir usuários e empresas, usuários não devem precisar logar para ver os postes, melhoria do layout, moderação automática/manual de postes, denúncia de postes.
 
-Sprint 1: 1,0
+Sprint 1: 0,7
 - 1.1 - usuários não devem precisar logar para ver os postes
 - 1.2 - melhoria do layout: definir melhorias específicas 
 - 1.3 - telas de perfil de usuário
