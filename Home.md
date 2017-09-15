@@ -44,16 +44,16 @@ Sprint 1: 1,0
 | 15/09/17 | 0 | Implementação da funcionalidade 1.3 | Não entregue. Apenas Jordan e Adriano compareceram e iniciaram a configuração do ambiente para a execução do sistema.  |
 
 Sprint 2: 
-- 2.1 - ? 
-- 2.2 - ? 
-- 2.3 - ?
+- 2.1 - listagem de cupons na tela inicial por categoria 
+- 2.2 - paginação da listagem de cupons na tela inicial 
+- 2.3 - adicionar cupom na carteira
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 22/09/17      |  |  |  |
-| 29/09/17      |  |  |  |
-| 06/10/17      |  |  |  |  
-| 13/10/17      |  |  |  |
+| 22/09/17      | Implementação das funcionalidades 2.1  |  |  |
+| 29/09/17      | Implementação das funcionalidades 2.2  |  |  |
+| 06/10/17      | Implementação das funcionalidades 2.3  |  |  |  
+| 13/10/17      | Apresentação da Sprint 2  |  |  |
 
 Equipe 2: [Probex](https://github.com/pino/probex) 
 
