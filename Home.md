@@ -95,7 +95,7 @@ Equipe 3: Me Poupe
 Funcionalidades: movimentações financeiras por categoria, importação do arquivo OFX, identificar automaticamente as categorias de compras, recomendações para atingir o objetivo definido, controle de acesso, inclusão de registro de transação manual, cálculo do tempo estimado para atingir o objetivo, identificação automática de gastos futuros (compras parceladas), gerenciar múltiplas contas bancárias, definição de objetivos, tela principal (objetivos ordenados por prioridade + gráfico de despesas do mês com link p/ detalhamento). 
 
 Sprint 1: 1,0
-- 1.1 - movimentações financeiras por categoria: CRUDs de categoria, movimentação financeira (receita/despesa), gráfico pizza de receitas/despesas por categoria  
+- 1.1 - movimentações financeiras por categoria: CRUDs de categoria, movimentação financeira (receita/despesa), controle de acesso   
 - 1.2 - definição de objetivos: CRUD de objetivos
 
 | Entregas parciais        | Nota           | Descrição | Observação |
@@ -107,16 +107,16 @@ Sprint 1: 1,0
 
 
 Sprint 2: 
-- 2.1 - ? 
-- 2.2 - ? 
-- 2.3 - ?
+- 2.1 - gráfico pizza de receitas/despesas por categoria 
+- 2.2 - layout da tela principal 
+- 2.3 - importação do arquivo OFX
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 22/09/17      |  |  |  |
-| 29/09/17      |  |  |  |
-| 06/10/17      |  |  |  |  
-| 13/10/17      |  |  |  |
+| 22/09/17      |  | Implementação das funcionalidades 2.1 | Entregou a Sprint 1 com atraso. Definiu as atividades da Sprint 2 |
+| 29/09/17      |  | Implementação das funcionalidades 2.2 |  |
+| 06/10/17      |  | Implementação das funcionalidades 2.3 |  |  
+| 13/10/17      |  | Apresentação da Sprint 2 |  |
 
  
 Equipe: PointStore
