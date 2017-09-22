@@ -94,16 +94,16 @@ Equipe 3: Me Poupe
 
 Funcionalidades: movimentações financeiras por categoria, importação do arquivo OFX, identificar automaticamente as categorias de compras, recomendações para atingir o objetivo definido, controle de acesso, inclusão de registro de transação manual, cálculo do tempo estimado para atingir o objetivo, identificação automática de gastos futuros (compras parceladas), gerenciar múltiplas contas bancárias, definição de objetivos, tela principal (objetivos ordenados por prioridade + gráfico de despesas do mês com link p/ detalhamento). 
 
-Sprint 1: 1,0
+Sprint 1: 8,5
 - 1.1 - movimentações financeiras por categoria: CRUDs de categoria, movimentação financeira (receita/despesa), controle de acesso   
 - 1.2 - definição de objetivos: CRUD de objetivos
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
 | 18/08/17      | 10 | Definição das funcionalidades macro que devem ser desenvolvidas  | OK |
-| 25/08/17      | 0 | Apresentação da arquitetura SPA do sistema proposto e refinamento das funcionalidades | Não entregue |
-| 01/09/17      | 0 | Implementação da funcionalidade 1.1 | Não entregue. Kevin iniciou as atividades para a entrega do dia 25/08. |  
-| 15/09/17 | 0 | Implementação da funcionalidade 1.2 | Não entregue. Não compareceu.  |
+| 25/08/17      | 8,0 | Apresentação da arquitetura SPA do sistema proposto e refinamento das funcionalidades | Não entregue |
+| 01/09/17      | 8,0 | Implementação da funcionalidade 1.1 | Não entregue. Kevin iniciou as atividades para a entrega do dia 25/08. |  
+| 15/09/17 | 8,0 | Implementação da funcionalidade 1.2 | Não entregue. Não compareceu.  |
 
 
 Sprint 2: 
