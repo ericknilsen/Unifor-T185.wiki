@@ -50,7 +50,7 @@ Sprint 2:
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 22/09/17      |   | Implementação das funcionalidades 2.1 |  |
+| 22/09/17      |   | Implementação das funcionalidades 2.1 | A equipe configurou o ambiente de desenvolvimento e redefiniu o modelo entidade-relacionamento. Porém, a atividade 2.1 não foi entregue |
 | 29/09/17      |   | Implementação das funcionalidades 2.2 |  |
 | 06/10/17      |   | Implementação das funcionalidades 2.3 |  |  
 | 13/10/17      |   | Apresentação da Sprint 2 |  |
@@ -83,7 +83,7 @@ Sprint 2:
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 22/09/17      |   | Implementação das funcionalidades 2.1 |  |
+| 22/09/17      |   | Implementação das funcionalidades 2.1 | Apenas o George compareceu, mas nenhuma atividade foi realizada ou entregue. |
 | 29/09/17      |   | Implementação das funcionalidades 2.2 |  |
 | 06/10/17      |   | Implementação das funcionalidades 2.3 |  |  
 | 13/10/17      |   | Apresentação da Sprint 2 |  |
@@ -143,7 +143,7 @@ Sprint 2:
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 22/09/17      |  |  |  |
+| 22/09/17      |  |  | Não compareceu. |
 | 29/09/17      |  |  |  |
 | 06/10/17      |  |  |  |  
 | 13/10/17      |  |  |  |
