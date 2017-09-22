@@ -113,7 +113,7 @@ Sprint 2:
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 22/09/17      |  | Implementação das funcionalidades 2.1 | Entregou a Sprint 1 com atraso. Definiu as atividades da Sprint 2 |
+| 22/09/17      |  | Implementação das funcionalidades 2.1 | Entregou a Sprint 1 com atraso. Definiu as atividades da Sprint 2. |
 | 29/09/17      |  | Implementação das funcionalidades 2.2 |  |
 | 06/10/17      |  | Implementação das funcionalidades 2.3 |  |  
 | 13/10/17      |  | Apresentação da Sprint 2 |  |
