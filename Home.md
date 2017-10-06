@@ -52,7 +52,7 @@ Sprint 2:
 | ------------- |:-------------|:-------------:|:-------------:|
 | 22/09/17      |   | Implementação das funcionalidades 2.1 | A equipe configurou o ambiente de desenvolvimento e redefiniu o modelo entidade-relacionamento. Porém, a atividade 2.1 não foi entregue |
 | 29/09/17      |   | Implementação das funcionalidades 2.2 | Não foi entregue. Apenas Adriano e Maikon compareceram. A aplicação estava com erro devido a um mapeamento objeto-relacional incorreto. Porém, nenhuma dúvida foi tirada com o professor ao longo da semana.  |
-| 06/10/17      |   | Implementação das funcionalidades 2.3 |  |  
+| 06/10/17      |   | Implementação das funcionalidades 2.3 | Todos os alunos faltaram |  
 | 13/10/17      |   | Apresentação da Sprint 2 |  |
 
 Equipe 2: [Probex](https://github.com/pino/probex) 
@@ -85,7 +85,7 @@ Sprint 2:
 | ------------- |:-------------|:-------------:|:-------------:|
 | 22/09/17      |   | Implementação das funcionalidades 2.1 | Apenas o George compareceu, mas nenhuma atividade foi realizada ou entregue. |
 | 29/09/17      |   | Implementação das funcionalidades 2.2 | Não entregue. Apenas Lucas e George compareceram e decidiram implementar outro projeto. Sugeriram a utilização do JSF, mas a proposta não foi aceita por não ser uma tecnologia SPA. Ficaram de trazer uma nova proposta de solução para a próxima aula. |
-| 06/10/17      |   | Implementação das funcionalidades 2.3 |  |  
+| 06/10/17      |   | Implementação das funcionalidades 2.3 | Todos os alunos faltaram |  
 | 13/10/17      |   | Apresentação da Sprint 2 |  |
 
 
@@ -115,7 +115,7 @@ Sprint 2:
 | ------------- |:-------------|:-------------:|:-------------:|
 | 22/09/17      | 0 | Implementação das funcionalidades 2.1 | Entregou a Sprint 1 com atraso. Definiu as atividades da Sprint 2. |
 | 29/09/17      | 0 | Implementação das funcionalidades 2.2 | Fez o gráfico de pizza, porém os dados ainda estão fixos (precisa buscar os dados persistidos de receita e despesa). Fez o item 2.2 |
-| 06/10/17      |  | Implementação das funcionalidades 2.3 |  |  
+| 06/10/17      |  | Implementação das funcionalidades 2.3 | Todos os alunos faltaram |  
 | 13/10/17      |  | Apresentação da Sprint 2 |  |
 
  
