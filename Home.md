@@ -76,17 +76,17 @@ Sprint 1: 0,7
 | 15/09/17 | 0 | Implementação da funcionalidade 1.3 | Não entregue. Lucas e Victor compareceram, porém nenhuma das atividades definidas nas entregas parciais foram realizadas. A configuração do ambiente se encontra no mesmo ponto da aula anterior. Nenhuma dúvida foi tirada com o professor nas duas semanas anteriores. |
 
 
-Sprint 2: 
+Sprint 2: 0
 - 2.1 - manter perfil de usuário
 - 2.2 - seguir usuários 
 - 2.3 - seguir empresas
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 22/09/17      |   | Implementação das funcionalidades 2.1 | Apenas o George compareceu, mas nenhuma atividade foi realizada ou entregue. |
-| 29/09/17      |   | Implementação das funcionalidades 2.2 | Não entregue. Apenas Lucas e George compareceram e decidiram implementar outro projeto. Sugeriram a utilização do JSF, mas a proposta não foi aceita por não ser uma tecnologia SPA. Ficaram de trazer uma nova proposta de solução para a próxima aula. |
-| 06/10/17      |   | Implementação das funcionalidades 2.3 | Todos os alunos faltaram |  
-| 20/10/17      |   | Apresentação da Sprint 2 |  |
+| 22/09/17      | 0 | Implementação das funcionalidades 2.1 | Apenas o George compareceu, mas nenhuma atividade foi realizada ou entregue. |
+| 29/09/17      | 0 | Implementação das funcionalidades 2.2 | Não entregue. Apenas Lucas e George compareceram e decidiram implementar outro projeto. Sugeriram a utilização do JSF, mas a proposta não foi aceita por não ser uma tecnologia SPA. Ficaram de trazer uma nova proposta de solução para a próxima aula. |
+| 06/10/17      | 0 | Implementação das funcionalidades 2.3 | Todos os alunos faltaram |  
+| 20/10/17      | 0 | Apresentação da Sprint 2 |  |
 
 
 Equipe 3: Me Poupe
