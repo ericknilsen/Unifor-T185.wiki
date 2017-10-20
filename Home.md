@@ -43,17 +43,17 @@ Sprint 1: 1,0
 | 01/09/17      | 0 | Implementação das funcionalidades 1.1 e 1.2 | Não entregue. Apenas o Jordan compareceu, mas foi embora sem realizar nenhuma atividade |  
 | 15/09/17 | 0 | Implementação da funcionalidade 1.3 | Não entregue. Apenas Jordan e Adriano compareceram e iniciaram a configuração do ambiente para a execução do sistema.  |
 
-Sprint 2: 
+Sprint 2: 0
 - 2.1 - listagem de cupons na tela inicial por categoria 
 - 2.2 - paginação da listagem de cupons na tela inicial 
 - 2.3 - adicionar cupom na carteira
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 22/09/17      |   | Implementação das funcionalidades 2.1 | A equipe configurou o ambiente de desenvolvimento e redefiniu o modelo entidade-relacionamento. Porém, a atividade 2.1 não foi entregue |
-| 29/09/17      |   | Implementação das funcionalidades 2.2 | Não foi entregue. Apenas Adriano e Maikon compareceram. A aplicação estava com erro devido a um mapeamento objeto-relacional incorreto. Porém, nenhuma dúvida foi tirada com o professor ao longo da semana.  |
-| 06/10/17      |   | Implementação das funcionalidades 2.3 | Todos os alunos faltaram |  
-| 20/10/17      |   | Apresentação da Sprint 2 |  |
+| 22/09/17      | 0 | Implementação das funcionalidades 2.1 | A equipe informou que configurou o ambiente de desenvolvimento, mas não mostrou e redefiniu o modelo entidade-relacionamento. Porém, a atividade 2.1 não foi entregue |
+| 29/09/17      | 0 | Implementação das funcionalidades 2.2 | Não foi entregue. Apenas Adriano e Maikon compareceram. A aplicação estava com erro devido a um mapeamento objeto-relacional incorreto. Porém, nenhuma dúvida foi tirada com o professor ao longo da semana.  |
+| 06/10/17      | 0 | Implementação das funcionalidades 2.3 | Todos os alunos faltaram |  
+| 20/10/17      | 0 | Apresentação da Sprint 2 | Nenhum componente da equipe compareceu  |
 
 Equipe 2: [Probex](https://github.com/pino/probex) 
 
@@ -106,7 +106,7 @@ Sprint 1: 8,5
 | 15/09/17 | 8,0 | Implementação da funcionalidade 1.2 | Não entregue. Não compareceu.  |
 
 
-Sprint 2: 
+Sprint 2: 0
 - 2.1 - gráfico pizza de receitas/despesas por categoria 
 - 2.2 - layout da tela principal 
 - 2.3 - importação do arquivo OFX
@@ -115,35 +115,7 @@ Sprint 2:
 | ------------- |:-------------|:-------------:|:-------------:|
 | 22/09/17      | 0 | Implementação das funcionalidades 2.1 | Entregou a Sprint 1 com atraso. Definiu as atividades da Sprint 2. |
 | 29/09/17      | 0 | Implementação das funcionalidades 2.2 | Fez o gráfico de pizza, porém os dados ainda estão fixos (precisa buscar os dados persistidos de receita e despesa). Fez o item 2.2 |
-| 06/10/17      |  | Implementação das funcionalidades 2.3 | Todos os alunos faltaram |  
-| 20/10/17      |  | Apresentação da Sprint 2 |  |
+| 06/10/17      | 0 | Implementação das funcionalidades 2.3 | Todos os alunos faltaram |  
+| 20/10/17      | 0 | Apresentação da Sprint 2 | Não entregue. |
 
  
-Equipe: PointStore
-- Raquel
-
-Sprint 1: 0 
-- 2.1 - ? 
-- 2.2 - ? 
-- 2.3 - ?
-
-
-| Entregas parciais        | Nota           | Descrição | Observação |
-| ------------- |:-------------|:-------------:|:-------------:|
-| 18/08/17      | 0 | Definição das funcionalidades macro que devem ser desenvolvidas  | Não entregue |
-| 25/08/17      | 0 | Apresentação da arquitetura SPA do sistema proposto e refinamento das funcionalidades | Não entregue. Não compareceu. |
-| 01/09/17      | 0 | Implementação da funcionalidade 1.1 | Não entregue. Não compareceu.  |  
-| 15/09/17 | 0 | Implementação da funcionalidade 1.2 | Não entregue. Não compareceu.  |
-
-
-Sprint 2: 
-- 2.1 - ? 
-- 2.2 - ? 
-- 2.3 - ?
-
-| Entregas parciais        | Nota           | Descrição | Observação |
-| ------------- |:-------------|:-------------:|:-------------:|
-| 22/09/17      |  |  | Não compareceu. |
-| 29/09/17      |  |  |  |
-| 06/10/17      |  |  |  |  
-| 20/10/17      |  |  |  |
