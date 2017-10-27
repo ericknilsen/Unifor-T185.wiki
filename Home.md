@@ -145,9 +145,9 @@ Sprint 2: 0
 | 20/10/17      | 0 | Apresentação da Sprint 2 | Não entregue. |
 
  Sprint 3: 
-- 3.1 - ? 
-- 3.2 - ?
-- 3.3 - ?
+- 3.1 - gerenciar múltiplas contas bancárias (associar múltiplas contas bancárias ao mesmo usuário)
+- 3.2 - identificação automática de gastos futuros (compras parceladas)
+- 3.3 - tela principal (objetivos ordenados por prioridade + gráfico de despesas do mês com link p/ detalhamento)
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
