@@ -7,7 +7,7 @@
 ### Datas importantes
 - 15/09/2017 - Entregas da Sprint 1
 - 20/10/2017 - Entregas da Sprint 2
-- 10/11/2017 - Entregas da Sprint 3
+- 24/11/2017 - Entregas da Sprint 3
 - 08/12/2017 - Entregas da Sprint 4
 
 
@@ -55,6 +55,19 @@ Sprint 2: 0
 | 06/10/17      | 0 | Implementação das funcionalidades 2.3 | Todos os alunos faltaram |  
 | 20/10/17      | 0 | Apresentação da Sprint 2 | Nenhum componente da equipe compareceu  |
 
+
+Sprint 3: 
+- 3.1 - ? 
+- 3.2 - ?
+- 3.3 - ?
+
+| Entregas parciais        | Nota           | Descrição | Observação |
+| ------------- |:-------------|:-------------:|:-------------:|
+| 27/10/17      | 0 | Implementação das funcionalidades 3.1 |  |
+| 10/11/17      | 0 | Implementação das funcionalidades 3.2 |  |
+| 17/11/17      | 0 | Implementação das funcionalidades 3.3 |  |  
+| 24/11/17      | 0 | Apresentação da Sprint 3 |  |
+
 Equipe 2: [Probex](https://github.com/pino/probex) 
 
 - Lucas Viana
@@ -85,8 +98,21 @@ Sprint 2: 0
 | ------------- |:-------------|:-------------:|:-------------:|
 | 22/09/17      | 0 | Implementação das funcionalidades 2.1 | Apenas o George compareceu, mas nenhuma atividade foi realizada ou entregue. |
 | 29/09/17      | 0 | Implementação das funcionalidades 2.2 | Não entregue. Apenas Lucas e George compareceram e decidiram implementar outro projeto. Sugeriram a utilização do JSF, mas a proposta não foi aceita por não ser uma tecnologia SPA. Ficaram de trazer uma nova proposta de solução para a próxima aula. |
-| 06/10/17      | 0 | Implementação das funcionalidades 2.3 | Todos os alunos faltaram |  
-| 20/10/17      | 0 | Apresentação da Sprint 2 |  |
+| 06/10/17      | 0 | Implementação das funcionalidades 2.3 | Todos os alunos faltaram. |  
+| 20/10/17      | 0 | Apresentação da Sprint 2 | Não entregue. |
+
+
+Sprint 3: 
+- 3.1 - ? 
+- 3.2 - ?
+- 3.3 - ?
+
+| Entregas parciais        | Nota           | Descrição | Observação |
+| ------------- |:-------------|:-------------:|:-------------:|
+| 27/10/17      | 0 | Implementação das funcionalidades 3.1 |  |
+| 10/11/17      | 0 | Implementação das funcionalidades 3.2 |  |
+| 17/11/17      | 0 | Implementação das funcionalidades 3.3 |  |  
+| 24/11/17      | 0 | Apresentação da Sprint 3 |  |
 
 
 Equipe 3: Me Poupe
@@ -118,4 +144,14 @@ Sprint 2: 0
 | 06/10/17      | 0 | Implementação das funcionalidades 2.3 | Todos os alunos faltaram |  
 | 20/10/17      | 0 | Apresentação da Sprint 2 | Não entregue. |
 
- 
+ Sprint 3: 
+- 3.1 - ? 
+- 3.2 - ?
+- 3.3 - ?
+
+| Entregas parciais        | Nota           | Descrição | Observação |
+| ------------- |:-------------|:-------------:|:-------------:|
+| 27/10/17      | 0 | Implementação das funcionalidades 3.1 |  |
+| 10/11/17      | 0 | Implementação das funcionalidades 3.2 |  |
+| 17/11/17      | 0 | Implementação das funcionalidades 3.3 |  |  
+| 24/11/17      | 0 | Apresentação da Sprint 3 |  |
