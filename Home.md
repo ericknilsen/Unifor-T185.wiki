@@ -39,8 +39,8 @@ Sprint 1: 1,0
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
 | 18/08/17      | 10 | Definição das funcionalidades macro que devem ser acrescentadas/melhoradas  | OK |
-| 25/08/17      | 0 | Apresentação do sistema na versão atual em funcionamento e refinamento das funcionalidades | Não entregue. Nenhum aluno da equipe compareceu. Entregue dia 27/10|
-| 01/09/17      | 0 | Implementação das funcionalidades 1.1 e 1.2 | Não entregue. Apenas o Jordan compareceu, mas foi embora sem realizar nenhuma atividade. Entregue dia 27/10, mas sem validação de login incorreto. O CRUD da promoção está apresentando alguns erros no momento da inclusão (duas inclusões de uma vez) |  
+| 25/08/17      | 7,0 | Apresentação do sistema na versão atual em funcionamento e refinamento das funcionalidades | Não entregue. Nenhum aluno da equipe compareceu. Entregue dia 27/10|
+| 01/09/17      | 5,0 | Implementação das funcionalidades 1.1 e 1.2 | Não entregue. Apenas o Jordan compareceu, mas foi embora sem realizar nenhuma atividade. Entregue dia 27/10, mas sem validação de login incorreto. O CRUD da promoção está apresentando alguns erros no momento da inclusão (duas inclusões de uma vez) |  
 | 15/09/17 | 0 | Implementação da funcionalidade 1.3 | Não entregue. Apenas Jordan e Adriano compareceram e iniciaram a configuração do ambiente para a execução do sistema.  |
 
 Sprint 2: 0
@@ -50,7 +50,7 @@ Sprint 2: 0
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 22/09/17      | 0 | Implementação das funcionalidades 2.1 | A equipe informou que configurou o ambiente de desenvolvimento, mas não mostrou e redefiniu o modelo entidade-relacionamento. Porém, a atividade 2.1 não foi entregue. Entregue incompleto dia 27/10, mas é feita a listagem de todas as promoções, não por categoria. |
+| 22/09/17      | 5,0 | Implementação das funcionalidades 2.1 | A equipe informou que configurou o ambiente de desenvolvimento, mas não mostrou e redefiniu o modelo entidade-relacionamento. Porém, a atividade 2.1 não foi entregue. Entregue incompleto dia 27/10, mas é feita a listagem de todas as promoções, não por categoria. |
 | 29/09/17      | 0 | Implementação das funcionalidades 2.2 | Não foi entregue. Apenas Adriano e Maikon compareceram. A aplicação estava com erro devido a um mapeamento objeto-relacional incorreto. Porém, nenhuma dúvida foi tirada com o professor ao longo da semana.  |
 | 06/10/17      | 0 | Implementação das funcionalidades 2.3 | Todos os alunos faltaram |  
 | 20/10/17      | 0 | Apresentação da Sprint 2 | Nenhum componente da equipe compareceu  |
