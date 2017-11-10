@@ -139,10 +139,10 @@ Sprint 2: 0
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 22/09/17      | 5,0 | Implementação das funcionalidades 2.1 | Entregou a Sprint 1 com atraso. Definiu as atividades da Sprint 2. Não entregou a atividade 2.1. Entregou parcialmente dia 29/09 |
-| 29/09/17      | 5,0 | Implementação das funcionalidades 2.2 | Fez o gráfico de pizza, porém os dados ainda estão fixos (precisa buscar os dados persistidos de receita e despesa). Fez o item 2.2 parcialmente |
-| 06/10/17      | 0 | Implementação das funcionalidades 2.3 | Todos os alunos faltaram |  
-| 20/10/17      | 0 | Apresentação da Sprint 2 | Não entregue. |
+| 22/09/17      | 8,0 | Implementação das funcionalidades 2.1 | Entregou a Sprint 1 com atraso. Definiu as atividades da Sprint 2. Não entregou a atividade 2.1. Entregou parcialmente dia 29/09. Entregue dia 10/11. |
+| 29/09/17      | 6,0 | Implementação das funcionalidades 2.2 | Fez o gráfico de pizza, porém os dados ainda estão fixos (precisa buscar os dados persistidos de receita e despesa). Fez o item 2.2 parcialmente |
+| 06/10/17      | 8,0 | Implementação das funcionalidades 2.3 | Todos os alunos faltaram. Entregue dia 10/11 |  
+| 20/10/17      | 7,0 | Apresentação da Sprint 2 | Não entregue. Entregue dia 10/11 |
 
  Sprint 3: 
 - 3.1 - gerenciar múltiplas contas bancárias (associar múltiplas contas bancárias ao mesmo usuário)
@@ -151,7 +151,7 @@ Sprint 2: 0
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 27/10/17      | 0 | Implementação das funcionalidades 3.1 | Não entregue. |
-| 10/11/17      | 0 | Implementação das funcionalidades 3.2 |  |
+| 27/10/17      | 8,0 | Implementação das funcionalidades 3.1 | Não entregue. Foi entregue apenas o cadastro do label do banco. Ficou acordado tratar a importação o arquivo OFX com base no banco cadastrado. |
+| 10/11/17      | 10 | Implementação das funcionalidades 3.2 | Entregue. |
 | 17/11/17      | 0 | Implementação das funcionalidades 3.3 |  |  
 | 24/11/17      | 0 | Apresentação da Sprint 3 |  |
