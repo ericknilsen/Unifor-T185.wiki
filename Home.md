@@ -127,9 +127,9 @@ Sprint 1: 8,5
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
 | 18/08/17      | 10 | Definição das funcionalidades macro que devem ser desenvolvidas  | OK |
-| 25/08/17      | 8,0 | Apresentação da arquitetura SPA do sistema proposto e refinamento das funcionalidades | Não entregue |
-| 01/09/17      | 8,0 | Implementação da funcionalidade 1.1 | Não entregue. Kevin iniciou as atividades para a entrega do dia 25/08. |  
-| 15/09/17 | 8,0 | Implementação da funcionalidade 1.2 | Não entregue. Não compareceu.  |
+| 25/08/17      | 8,0 | Apresentação da arquitetura SPA do sistema proposto e refinamento das funcionalidades | Não entregue. Entregue dia 22/09. |
+| 01/09/17      | 8,0 | Implementação da funcionalidade 1.1 | Não entregue. Kevin iniciou as atividades para a entrega do dia 25/08. Entregue dia 22/09. |  
+| 15/09/17 | 8,0 | Implementação da funcionalidade 1.2 | Não entregue. Não compareceu. Entregue dia 22/09. |
 
 
 Sprint 2: 0
@@ -139,8 +139,8 @@ Sprint 2: 0
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 22/09/17      | 0 | Implementação das funcionalidades 2.1 | Entregou a Sprint 1 com atraso. Definiu as atividades da Sprint 2. |
-| 29/09/17      | 0 | Implementação das funcionalidades 2.2 | Fez o gráfico de pizza, porém os dados ainda estão fixos (precisa buscar os dados persistidos de receita e despesa). Fez o item 2.2 |
+| 22/09/17      | 5,0 | Implementação das funcionalidades 2.1 | Entregou a Sprint 1 com atraso. Definiu as atividades da Sprint 2. Não entregou a atividade 2.1. Entregou parcialmente dia 29/09 |
+| 29/09/17      | 5,0 | Implementação das funcionalidades 2.2 | Fez o gráfico de pizza, porém os dados ainda estão fixos (precisa buscar os dados persistidos de receita e despesa). Fez o item 2.2 parcialmente |
 | 06/10/17      | 0 | Implementação das funcionalidades 2.3 | Todos os alunos faltaram |  
 | 20/10/17      | 0 | Apresentação da Sprint 2 | Não entregue. |
 
