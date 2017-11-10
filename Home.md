@@ -63,7 +63,7 @@ Sprint 3:
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 27/10/17      | 0 | Implementação das funcionalidades 3.1 |  |
+| 27/10/17      | 0 | Implementação das funcionalidades 3.1 | Não entregue. |
 | 10/11/17      | 0 | Implementação das funcionalidades 3.2 |  |
 | 17/11/17      | 0 | Implementação das funcionalidades 3.3 |  |  
 | 24/11/17      | 0 | Apresentação da Sprint 3 |  |
@@ -109,7 +109,7 @@ Sprint 3:
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 27/10/17      | 0 | Implementação das funcionalidades 3.1 |  |
+| 27/10/17      | 0 | Implementação das funcionalidades 3.1 | Não entregue. |
 | 10/11/17      | 0 | Implementação das funcionalidades 3.2 |  |
 | 17/11/17      | 0 | Implementação das funcionalidades 3.3 |  |  
 | 24/11/17      | 0 | Apresentação da Sprint 3 |  |
@@ -151,7 +151,7 @@ Sprint 2: 0
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 27/10/17      | 0 | Implementação das funcionalidades 3.1 |  |
+| 27/10/17      | 0 | Implementação das funcionalidades 3.1 | Não entregue. |
 | 10/11/17      | 0 | Implementação das funcionalidades 3.2 |  |
 | 17/11/17      | 0 | Implementação das funcionalidades 3.3 |  |  
 | 24/11/17      | 0 | Apresentação da Sprint 3 |  |
