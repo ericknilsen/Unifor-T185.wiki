@@ -132,7 +132,7 @@ Sprint 1: 8,5
 | 15/09/17 | 8,0 | Implementação da funcionalidade 1.2 | Não entregue. Não compareceu. Entregue dia 22/09. |
 
 
-Sprint 2: 0
+Sprint 2: 7,2
 - 2.1 - gráfico pizza de receitas/despesas por categoria 
 - 2.2 - layout da tela principal 
 - 2.3 - importação do arquivo OFX
