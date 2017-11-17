@@ -64,7 +64,7 @@ Sprint 3:
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
 | 27/10/17      | 0 | Implementação das funcionalidades 3.1 | Não entregue. |
-| 10/11/17      | 0 | Implementação das funcionalidades 3.2 |  |
+| 10/11/17      | 0 | Implementação das funcionalidades 3.2 | Apenas Jordan e Adriano compareceram, mas não apresentaram nada. Não entregue. |
 | 17/11/17      | 0 | Implementação das funcionalidades 3.3 |  |  
 | 24/11/17      | 0 | Apresentação da Sprint 3 |  |
 
@@ -110,7 +110,7 @@ Sprint 3:
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
 | 27/10/17      | 0 | Implementação das funcionalidades 3.1 | Não entregue. |
-| 10/11/17      | 0 | Implementação das funcionalidades 3.2 |  |
+| 10/11/17      | 0 | Implementação das funcionalidades 3.2 | Nenhum integrante da equipe compareceu. Não entregue. |
 | 17/11/17      | 0 | Implementação das funcionalidades 3.3 |  |  
 | 24/11/17      | 0 | Apresentação da Sprint 3 |  |
 
