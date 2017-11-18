@@ -40,32 +40,32 @@ Sprint 1: 1,0
 | ------------- |:-------------|:-------------:|:-------------:|
 | 18/08/17      | 10 | Definição das funcionalidades macro que devem ser acrescentadas/melhoradas  | OK |
 | 25/08/17      | 7,0 | Apresentação do sistema na versão atual em funcionamento e refinamento das funcionalidades | Não entregue. Nenhum aluno da equipe compareceu. Entregue dia 27/10|
-| 01/09/17      | 5,0 | Implementação das funcionalidades 1.1 e 1.2 | Não entregue. Apenas o Jordan compareceu, mas foi embora sem realizar nenhuma atividade. Entregue dia 27/10, mas sem validação de login. O CRUD da promoção está apresentando alguns erros no momento da inclusão (duas inclusões de uma vez) |  
+| 01/09/17      | 5,0 | Implementação das funcionalidades 1.1 e 1.2 | Não entregue. Apenas o Jordan compareceu, mas foi embora sem realizar nenhuma atividade. Entregue dia 27/10, mas sem validação de login. O CRUD da promoção está apresentando alguns erros no momento da inclusão (duas inclusões de uma vez). Entregue em 17/11 |  
 | 15/09/17 | 0 | Implementação da funcionalidade 1.3 | Não entregue. Apenas Jordan e Adriano compareceram e iniciaram a configuração do ambiente para a execução do sistema.  |
 
 Sprint 2: 0
-- 2.1 - listagem de promoções na tela inicial por categoria 
+- 2.1 - listagem de promoções na tela inicial por categoria (modificado p/ listagem por cadastros mais recentes) 
 - 2.2 - paginação da listagem de cupons na tela inicial 
 - 2.3 - adicionar cupom na carteira
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 22/09/17      | 5,0 | Implementação das funcionalidades 2.1 | A equipe informou que configurou o ambiente de desenvolvimento, mas não mostrou, nem redefiniu o modelo entidade-relacionamento. A atividade 2.1 não foi entregue. Entregue incompleto dia 27/10, mas é feita a listagem de todas as promoções, sem filtro por categoria. |
+| 22/09/17      | 5,0 | Implementação das funcionalidades 2.1 | A equipe informou que configurou o ambiente de desenvolvimento, mas não mostrou, nem redefiniu o modelo entidade-relacionamento. A atividade 2.1 não foi entregue. Entregue incompleto dia 27/10, mas é feita a listagem de todas as promoções, sem filtro por categoria. Entregue em 17/11. |
 | 29/09/17      | 0 | Implementação das funcionalidades 2.2 | Não foi entregue. Apenas Adriano e Maikon compareceram. A aplicação estava com erro devido a um mapeamento objeto-relacional incorreto. Porém, nenhuma dúvida foi tirada com o professor ao longo da semana. |
 | 06/10/17      | 0 | Implementação das funcionalidades 2.3 | Todos os alunos faltaram |  
 | 20/10/17      | 0 | Apresentação da Sprint 2 | Nenhum componente da equipe compareceu  |
 
 
 Sprint 3: 
-- 3.1 - ? 
-- 3.2 - ?
-- 3.3 - ?
+- 3.1 - Gerar o cupom e filtro da pesquisa 
+- 3.2 - Baixa do cupom pela empresa
+- 3.3 - Login com rede social
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
 | 27/10/17      | 0 | Implementação das funcionalidades 3.1 | Não entregue. |
 | 10/11/17      | 0 | Implementação das funcionalidades 3.2 | Apenas Jordan e Adriano compareceram, mas não apresentaram nada. Não entregue. |
-| 17/11/17      | 0 | Implementação das funcionalidades 3.3 |  |  
+| 17/11/17      | 0 | Implementação das funcionalidades 3.3 | Apenas Maikon e Adriano compareceram. Entregaram funcionalidades de sprints anteriores. |  
 | 24/11/17      | 0 | Apresentação da Sprint 3 |  |
 
 Equipe 2: [Probex](https://github.com/pino/probex) 
@@ -111,7 +111,7 @@ Sprint 3:
 | ------------- |:-------------|:-------------:|:-------------:|
 | 27/10/17      | 0 | Implementação das funcionalidades 3.1 | Não entregue. |
 | 10/11/17      | 0 | Implementação das funcionalidades 3.2 | Nenhum integrante da equipe compareceu. Não entregue. |
-| 17/11/17      | 0 | Implementação das funcionalidades 3.3 |  |  
+| 17/11/17      | 0 | Implementação das funcionalidades 3.3 | Entregaram as funcionalidades de manter receita e despesa. Ajustaram as estórias de usuário. |  
 | 24/11/17      | 0 | Apresentação da Sprint 3 |  |
 
 
