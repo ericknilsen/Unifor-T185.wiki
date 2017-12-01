@@ -112,8 +112,8 @@ Sprint 2: 0
 
 Sprint 3: 
 - 3.1 - Exibir comparativo de investimentos em tempo real 
-- 3.2 - ?
-- 3.3 - ?
+- 3.2 - Realizar aplicação/desaplicação financeira
+- 3.3 - Calcular montante mensal com base nos investimentos financeiros
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
@@ -123,7 +123,7 @@ Sprint 3:
 | 24/11/17      | 0 | Apresentação da Sprint 3 |  |
 
 Sprint 4: 
-- 4.1 - ?
+- 4.1 - Incluir gráfico de rendimento financeiro
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
