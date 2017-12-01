@@ -66,7 +66,7 @@ Sprint 3:
 | 27/10/17      | 0 | Implementação das funcionalidades 3.1 | Não entregue. |
 | 10/11/17      | 0 | Implementação das funcionalidades 3.2 | Apenas Jordan e Adriano compareceram, mas não apresentaram nada. Não entregue. |
 | 17/11/17      | 0 | Implementação das funcionalidades 3.3 | Apenas Maikon e Adriano compareceram. Entregaram funcionalidades de sprints anteriores. |  
-| 24/11/17      | 0 | Apresentação da Sprint 3 |  |
+| 24/11/17      | 0 | Apresentação da Sprint 3 | Não entregue |
 
 Sprint 4: 
 - 4.1 - ?
@@ -74,8 +74,9 @@ Sprint 4:
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
 | 01/12/17      |  | Implementação das funcionalidades 4.1 |  |
+| 08/12/17      |  | Apresentação final do projeto |  |
 
-Equipe 2: [Probex](https://github.com/pino/probex) 
+Equipe 2: [Wallet](https://github.com/GeorgemCabral/PA2) 
 
 - Lucas Viana
 - Victor Conde
@@ -127,7 +128,7 @@ Sprint 4:
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
 | 01/12/17      |  | Implementação das funcionalidades 4.1 |  |
-
+| 08/12/17      |  | Apresentação final do projeto |  |
 
 Equipe 3: Me Poupe
 - Kevin
@@ -158,7 +159,7 @@ Sprint 2: 7,2
 | 06/10/17      | 8,0 | Implementação das funcionalidades 2.3 | Todos os alunos faltaram. Entregue dia 10/11 |  
 | 20/10/17      | 7,0 | Apresentação da Sprint 2 | Não entregue. Entregue dia 10/11 |
 
- Sprint 3: 
+ Sprint 3: 0
 - 3.1 - gerenciar múltiplas contas bancárias (associar múltiplas contas bancárias ao mesmo usuário)
 - 3.2 - identificação automática de gastos futuros (compras parceladas)
 - 3.3 - tela principal (objetivos ordenados por prioridade + gráfico de despesas do mês com link p/ detalhamento) - movido para a sprint 4. criação de orçamento (campos de movimentação + despesa/receita indeterminada, parcelada, pontual)
@@ -168,11 +169,12 @@ Sprint 2: 7,2
 | 27/10/17      | 8,0 | Implementação das funcionalidades 3.1 | Não entregue. Foi entregue apenas o cadastro do label do banco. Ficou acordado tratar a importação o arquivo OFX com base no banco cadastrado. |
 | 10/11/17      | 10 | Implementação das funcionalidades 3.2 | Entregue. |
 | 17/11/17      | 0 | Implementação das funcionalidades 3.3 | Não entregue. |  
-| 24/11/17      | 0 | Apresentação da Sprint 3 |  |
+| 24/11/17      | 0 | Apresentação da Sprint 3 | Não entregue |
 
 Sprint 4: 
 - 4.1 - tela principal (objetivos ordenados por prioridade + gráfico de despesas do mês com link p/ detalhamento)
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 01/12/17      |  | Implementação das funcionalidades 4.1 |  |
+| 01/12/17      |  | Implementação das funcionalidades 4.1 | Não compareceu |
+| 08/12/17      |  | Apresentação final do projeto |  |
