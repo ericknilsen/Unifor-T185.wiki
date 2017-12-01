@@ -82,12 +82,12 @@ Equipe 2: [Wallet](https://github.com/GeorgemCabral/PA2)
 - Victor Conde
 - George Magalhães
 
-Funcionalidades: ranking de empresas com soluções mais bem avaliadas, telas de perfil de usuário, seguir usuários e empresas, usuários não devem precisar logar para ver os postes, melhoria do layout, moderação automática/manual de postes, denúncia de postes.
+Funcionalidades: redefinidas.
 
 Sprint 1: 0,7
-- 1.1 - usuários não devem precisar logar para ver os postes
-- 1.2 - melhoria do layout: definir melhorias específicas 
-- 1.3 - telas de perfil de usuário
+- 1.1 - Manter receitas
+- 1.2 - Manter despesas
+- 1.3 - Criação de menu
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
@@ -98,9 +98,9 @@ Sprint 1: 0,7
 
 
 Sprint 2: 0
-- 2.1 - manter perfil de usuário
-- 2.2 - seguir usuários 
-- 2.3 - seguir empresas
+- 2.1 - Criação da dashboard
+- 2.2 - Notificações para acompanhamento financeiro 
+- 2.3 - Manter metas de gastos
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
@@ -111,7 +111,7 @@ Sprint 2: 0
 
 
 Sprint 3: 
-- 3.1 - ? 
+- 3.1 - Exibir comparativo de investimentos em tempo real 
 - 3.2 - ?
 - 3.3 - ?
 
