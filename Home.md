@@ -69,7 +69,7 @@ Sprint 3:
 | 24/11/17      | 0 | Apresentação da Sprint 3 | Não entregue |
 
 Sprint 4: 
-- 4.1 - ?
+- 4.1 - Enviar cupom por email
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
