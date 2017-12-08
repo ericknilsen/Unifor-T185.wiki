@@ -25,6 +25,12 @@
 
 Equipe 1: [Akicupom](https://github.com/michael-alb/akicupom-react-firebase)
 
+Link dos Repositorios Comitados
+ 
+ https://github.com/michael-alb/akicupom-backend
+ https://github.com/michael-alb/akicupom-frontend
+ https://github.com/michael-alb/akicupom-react-firebase
+
 - Jordan
 - Adriano Moda
 - Maicon Albuquerque
