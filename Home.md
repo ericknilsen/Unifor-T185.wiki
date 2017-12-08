@@ -23,7 +23,7 @@
  
 ### Equipes
 
-Equipe 1: [Akicupom](https://github.com/michael-alb/akicupom)
+Equipe 1: [Akicupom](https://github.com/michael-alb/akicupom-react-firebase)
 
 - Jordan
 - Adriano Moda
