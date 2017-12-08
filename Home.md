@@ -165,22 +165,22 @@ Sprint 2: 7,2
 | 06/10/17      | 8,0 | Implementação das funcionalidades 2.3 | Todos os alunos faltaram. Entregue dia 10/11 |  
 | 20/10/17      | 7,0 | Apresentação da Sprint 2 | Não entregue. Entregue dia 10/11 |
 
- Sprint 3: 0
+ Sprint 3: 7,0
 - 3.1 - gerenciar múltiplas contas bancárias (associar múltiplas contas bancárias ao mesmo usuário)
 - 3.2 - identificação automática de gastos futuros (compras parceladas)
 - 3.3 - tela principal (objetivos ordenados por prioridade + gráfico de despesas do mês com link p/ detalhamento) - movido para a sprint 4. criação de orçamento (campos de movimentação + despesa/receita indeterminada, parcelada, pontual)
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 27/10/17      | 8,0 | Implementação das funcionalidades 3.1 | Não entregue. Foi entregue apenas o cadastro do label do banco. Ficou acordado tratar a importação o arquivo OFX com base no banco cadastrado. |
+| 27/10/17      | 8,0 | Implementação das funcionalidades 3.1 | Não entregue. Foi entregue apenas o cadastro do label do banco. Ficou acordado tratar a importação o arquivo OFX com base no banco cadastrado. Entregue com atraso. |
 | 10/11/17      | 10 | Implementação das funcionalidades 3.2 | Entregue. |
-| 17/11/17      | 0 | Implementação das funcionalidades 3.3 | Não entregue. |  
-| 24/11/17      | 0 | Apresentação da Sprint 3 | Não entregue |
+| 17/11/17      | 10 | Implementação das funcionalidades 3.3 | Entregue. |  
+| 24/11/17      | 0 | Apresentação da Sprint 3 | Não compareceu |
 
-Sprint 4: 
+Sprint 4: 9,0
 - 4.1 - tela principal (objetivos ordenados por prioridade + gráfico de despesas do mês com link p/ detalhamento)
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 01/12/17      |  | Implementação das funcionalidades 4.1 | Não compareceu |
-| 08/12/17      |  | Apresentação final do projeto |  |
+| 01/12/17      | 8,0 | Implementação das funcionalidades 4.1 | Não compareceu. Entregue no dia 08/12.  |
+| 08/12/17      | 10 | Apresentação final do projeto |  |
