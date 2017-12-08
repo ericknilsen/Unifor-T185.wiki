@@ -98,9 +98,9 @@ Sprint 1: 0,7
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
 | 18/08/17      | 7,5 | Definição das funcionalidades macro que devem ser acrescentadas/melhoradas  | Número de funcionalidades insuficiente |
-| 25/08/17      | 0 | Apresentação do sistema na versão atual em funcionamento e refinamento das funcionalidades | Não entregue |
-| 01/09/17      | 0 | Implementação das funcionalidades 1.1 e 1.2 | Não entregue. Lucas e Victor compareceram e iniciaram as atividades para a entrega do dia 25/08. |  
-| 15/09/17 | 0 | Implementação da funcionalidade 1.3 | Não entregue. Lucas e Victor compareceram, porém nenhuma das atividades definidas nas entregas parciais foram realizadas. A configuração do ambiente se encontra no mesmo ponto da aula anterior. Nenhuma dúvida foi tirada com o professor nas duas semanas anteriores. |
+| 25/08/17      | 0 | Apresentação do sistema na versão atual em funcionamento e refinamento das funcionalidades | Não entregue. Entregue dia 08/12. |
+| 01/09/17      | 0 | Implementação das funcionalidades 1.1 e 1.2 | Não entregue. Lucas e Victor compareceram e iniciaram as atividades para a entrega do dia 25/08. Entregue dia 08/12. |  
+| 15/09/17 | 0 | Implementação da funcionalidade 1.3 | Não entregue. Lucas e Victor compareceram, porém nenhuma das atividades definidas nas entregas parciais foram realizadas. A configuração do ambiente se encontra no mesmo ponto da aula anterior. Nenhuma dúvida foi tirada com o professor nas duas semanas anteriores. Entregue dia 08/12. |
 
 
 Sprint 2: 0
@@ -110,9 +110,9 @@ Sprint 2: 0
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 22/09/17      | 0 | Implementação das funcionalidades 2.1 | Apenas o George compareceu, mas nenhuma atividade foi realizada ou entregue. |
-| 29/09/17      | 0 | Implementação das funcionalidades 2.2 | Não entregue. Apenas Lucas e George compareceram e decidiram implementar outro projeto. Sugeriram a utilização do JSF, mas a proposta não foi aceita por não ser uma tecnologia SPA. Ficaram de trazer uma nova proposta de solução para a próxima aula. |
-| 06/10/17      | 0 | Implementação das funcionalidades 2.3 | Todos os alunos faltaram. |  
+| 22/09/17      | 0 | Implementação das funcionalidades 2.1 | Apenas o George compareceu, mas nenhuma atividade foi realizada ou entregue. Entregue incompleto dia 08/12 |
+| 29/09/17      | 0 | Implementação das funcionalidades 2.2 | Não entregue. Apenas Lucas e George compareceram e decidiram implementar outro projeto. Sugeriram a utilização do JSF, mas a proposta não foi aceita por não ser uma tecnologia SPA. Ficaram de trazer uma nova proposta de solução para a próxima aula. Não entregue. |
+| 06/10/17      | 0 | Implementação das funcionalidades 2.3 | Todos os alunos faltaram. Não entregue. |  
 | 20/10/17      | 0 | Apresentação da Sprint 2 | Não entregue. |
 
 
@@ -123,9 +123,9 @@ Sprint 3:
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 27/10/17      | 0 | Implementação das funcionalidades 3.1 | Não entregue. |
+| 27/10/17      | 0 | Implementação das funcionalidades 3.1 | Não entregue. Entregue dia 08/12 |
 | 10/11/17      | 0 | Implementação das funcionalidades 3.2 | Nenhum integrante da equipe compareceu. Não entregue. |
-| 17/11/17      | 0 | Implementação das funcionalidades 3.3 | Entregaram as funcionalidades de manter receita e despesa. Ajustaram as estórias de usuário. |  
+| 17/11/17      | 0 | Implementação das funcionalidades 3.3 | Entregaram as funcionalidades de manter receita e despesa. Ajustaram as estórias de usuário. Não entregue. |  
 | 24/11/17      | 0 | Apresentação da Sprint 3 |  |
 
 Sprint 4: 
@@ -133,7 +133,7 @@ Sprint 4:
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 01/12/17      |  | Implementação das funcionalidades 4.1 |  |
+| 01/12/17      |  | Implementação das funcionalidades 4.1 | Não entregue. |
 | 08/12/17      |  | Apresentação final do projeto |  |
 
 Equipe 3: Me Poupe
