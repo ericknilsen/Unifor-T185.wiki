@@ -47,7 +47,7 @@ Sprint 1: 1,0
 | 18/08/17      | 10 | Definição das funcionalidades macro que devem ser acrescentadas/melhoradas  | OK |
 | 25/08/17      | 7,0 | Apresentação do sistema na versão atual em funcionamento e refinamento das funcionalidades | Não entregue. Nenhum aluno da equipe compareceu. Entregue dia 27/10|
 | 01/09/17      | 5,0 | Implementação das funcionalidades 1.1 e 1.2 | Não entregue. Apenas o Jordan compareceu, mas foi embora sem realizar nenhuma atividade. Entregue dia 27/10, mas sem validação de login. O CRUD da promoção está apresentando alguns erros no momento da inclusão (duas inclusões de uma vez). Entregue em 17/11 |  
-| 15/09/17 | 0 | Implementação da funcionalidade 1.3 | Não entregue. Apenas Jordan e Adriano compareceram e iniciaram a configuração do ambiente para a execução do sistema.  |
+| 15/09/17 | 0 | Implementação da funcionalidade 1.3 | Não entregue. Apenas Jordan e Adriano compareceram e iniciaram a configuração do ambiente para a execução do sistema. |
 
 Sprint 2: 0
 - 2.1 - listagem de promoções na tela inicial por categoria (modificado p/ listagem por cadastros mais recentes) 
@@ -69,9 +69,9 @@ Sprint 3:
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 27/10/17      | 0 | Implementação das funcionalidades 3.1 | Não entregue. |
+| 27/10/17      | 0 | Implementação das funcionalidades 3.1 | Não entregue. Entregue apenas o gerar cupom dia 08/12. |
 | 10/11/17      | 0 | Implementação das funcionalidades 3.2 | Apenas Jordan e Adriano compareceram, mas não apresentaram nada. Não entregue. |
-| 17/11/17      | 0 | Implementação das funcionalidades 3.3 | Apenas Maikon e Adriano compareceram. Entregaram funcionalidades de sprints anteriores. |  
+| 17/11/17      | 0 | Implementação das funcionalidades 3.3 | Apenas Maikon e Adriano compareceram. Entregaram funcionalidades de sprints anteriores. Entregue dia 08/12 |  
 | 24/11/17      | 0 | Apresentação da Sprint 3 | Não entregue |
 
 Sprint 4: 
@@ -79,7 +79,7 @@ Sprint 4:
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 01/12/17      |  | Implementação das funcionalidades 4.1 |  |
+| 01/12/17      |  | Implementação das funcionalidades 4.1 | Não entregue. |
 | 08/12/17      |  | Apresentação final do projeto |  |
 
 Equipe 2: [Wallet](https://github.com/GeorgemCabral/PA2) 
