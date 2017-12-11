@@ -62,25 +62,25 @@ Sprint 2: 0
 | 20/10/17      | 0 | Apresentação da Sprint 2 | Nenhum componente da equipe compareceu  |
 
 
-Sprint 3: 
+Sprint 3: 2,5
 - 3.1 - Gerar o cupom e filtro da pesquisa 
 - 3.2 - Baixa do cupom pela empresa
 - 3.3 - Login com rede social
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 27/10/17      | 0 | Implementação das funcionalidades 3.1 | Não entregue. Entregue apenas o gerar cupom dia 08/12. |
+| 27/10/17      | 3,0 | Implementação das funcionalidades 3.1 | Não entregue. Entregue apenas o gerar cupom dia 08/12. |
 | 10/11/17      | 0 | Implementação das funcionalidades 3.2 | Apenas Jordan e Adriano compareceram, mas não apresentaram nada. Não entregue. |
-| 17/11/17      | 0 | Implementação das funcionalidades 3.3 | Apenas Maikon e Adriano compareceram. Entregaram funcionalidades de sprints anteriores. Entregue dia 08/12 |  
+| 17/11/17      | 7,0 | Implementação das funcionalidades 3.3 | Apenas Maikon e Adriano compareceram. Entregaram funcionalidades de sprints anteriores. Entregue dia 08/12 |  
 | 24/11/17      | 0 | Apresentação da Sprint 3 | Não entregue |
 
-Sprint 4: 
+Sprint 4: 0
 - 4.1 - Enviar cupom por email
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 01/12/17      |  | Implementação das funcionalidades 4.1 | Não entregue. |
-| 08/12/17      |  | Apresentação final do projeto |  |
+| 01/12/17      | 0 | Implementação das funcionalidades 4.1 | Não entregue. |
+| 08/12/17      | 0 | Apresentação final do projeto |  |
 
 Equipe 2: [Wallet](https://github.com/GeorgemCabral/PA2) 
 
@@ -90,7 +90,7 @@ Equipe 2: [Wallet](https://github.com/GeorgemCabral/PA2)
 
 Funcionalidades: redefinidas.
 
-Sprint 1: 0,7
+Sprint 1: 5,7
 - 1.1 - Manter receitas
 - 1.2 - Manter despesas
 - 1.3 - Criação de menu
@@ -98,43 +98,43 @@ Sprint 1: 0,7
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
 | 18/08/17      | 7,5 | Definição das funcionalidades macro que devem ser acrescentadas/melhoradas  | Número de funcionalidades insuficiente |
-| 25/08/17      | 0 | Apresentação do sistema na versão atual em funcionamento e refinamento das funcionalidades | Não entregue. Entregue dia 08/12. |
-| 01/09/17      | 0 | Implementação das funcionalidades 1.1 e 1.2 | Não entregue. Lucas e Victor compareceram e iniciaram as atividades para a entrega do dia 25/08. Entregue dia 08/12. |  
-| 15/09/17 | 0 | Implementação da funcionalidade 1.3 | Não entregue. Lucas e Victor compareceram, porém nenhuma das atividades definidas nas entregas parciais foram realizadas. A configuração do ambiente se encontra no mesmo ponto da aula anterior. Nenhuma dúvida foi tirada com o professor nas duas semanas anteriores. Entregue dia 08/12. |
+| 25/08/17      | 5,0 | Apresentação do sistema na versão atual em funcionamento e refinamento das funcionalidades | Não entregue. Entregue dia 08/12. |
+| 01/09/17      | 5,0 | Implementação das funcionalidades 1.1 e 1.2 | Não entregue. Lucas e Victor compareceram e iniciaram as atividades para a entrega do dia 25/08. Entregue dia 08/12. |  
+| 15/09/17 | 5,0 | Implementação da funcionalidade 1.3 | Não entregue. Lucas e Victor compareceram, porém nenhuma das atividades definidas nas entregas parciais foram realizadas. A configuração do ambiente se encontra no mesmo ponto da aula anterior. Nenhuma dúvida foi tirada com o professor nas duas semanas anteriores. Entregue dia 08/12. |
 
 
-Sprint 2: 0
+Sprint 2: 0,8
 - 2.1 - Criação da dashboard
 - 2.2 - Notificações para acompanhamento financeiro 
 - 2.3 - Manter metas de gastos
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 22/09/17      | 0 | Implementação das funcionalidades 2.1 | Apenas o George compareceu, mas nenhuma atividade foi realizada ou entregue. Entregue incompleto dia 08/12 |
+| 22/09/17      | 3,0 | Implementação das funcionalidades 2.1 | Apenas o George compareceu, mas nenhuma atividade foi realizada ou entregue. Entregue incompleto dia 08/12 |
 | 29/09/17      | 0 | Implementação das funcionalidades 2.2 | Não entregue. Apenas Lucas e George compareceram e decidiram implementar outro projeto. Sugeriram a utilização do JSF, mas a proposta não foi aceita por não ser uma tecnologia SPA. Ficaram de trazer uma nova proposta de solução para a próxima aula. Não entregue. |
 | 06/10/17      | 0 | Implementação das funcionalidades 2.3 | Todos os alunos faltaram. Não entregue. |  
 | 20/10/17      | 0 | Apresentação da Sprint 2 | Não entregue. |
 
 
-Sprint 3: 
+Sprint 3: 1,3
 - 3.1 - Exibir comparativo de investimentos em tempo real 
 - 3.2 - Realizar aplicação/desaplicação financeira
 - 3.3 - Calcular montante mensal com base nos investimentos financeiros
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 27/10/17      | 0 | Implementação das funcionalidades 3.1 | Não entregue. Entregue dia 08/12 |
+| 27/10/17      | 5,0 | Implementação das funcionalidades 3.1 | Não entregue. Entregue dia 08/12 |
 | 10/11/17      | 0 | Implementação das funcionalidades 3.2 | Nenhum integrante da equipe compareceu. Não entregue. |
 | 17/11/17      | 0 | Implementação das funcionalidades 3.3 | Entregaram as funcionalidades de manter receita e despesa. Ajustaram as estórias de usuário. Não entregue. |  
 | 24/11/17      | 0 | Apresentação da Sprint 3 |  |
 
-Sprint 4: 
+Sprint 4: 0
 - 4.1 - Incluir gráfico de rendimento financeiro
 
 | Entregas parciais        | Nota           | Descrição | Observação |
 | ------------- |:-------------|:-------------:|:-------------:|
-| 01/12/17      |  | Implementação das funcionalidades 4.1 | Não entregue. |
-| 08/12/17      |  | Apresentação final do projeto |  |
+| 01/12/17      | 0 | Implementação das funcionalidades 4.1 | Não entregue. |
+| 08/12/17      | 0 | Apresentação final do projeto |  |
 
 Equipe 3: Me Poupe
 - Kevin
