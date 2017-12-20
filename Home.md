@@ -37,7 +37,7 @@ Link dos Repositorios Comitados
 
 Funcionalidades: listagem de cupons na tela inicial por categoria e prioridade com paginação, CRUD do Admin Caixa, Telas de login, adicionar cupom na carteira, tela de administração do usuário (mostrar carteira de cupons, listagem de cupons por categoria, adicionar lembrete de uso de cupons
 
-Sprint 1: 1,0
+Sprint 1: 5,5
 - 1.1 - CRUD do Admin Caixa
 - 1.2 - Telas de login com validação
 - 1.3 - Tela de administração do usuário mostrando a carteira de cupons
@@ -49,7 +49,7 @@ Sprint 1: 1,0
 | 01/09/17      | 5,0 | Implementação das funcionalidades 1.1 e 1.2 | Não entregue. Apenas o Jordan compareceu, mas foi embora sem realizar nenhuma atividade. Entregue dia 27/10, mas sem validação de login. O CRUD da promoção está apresentando alguns erros no momento da inclusão (duas inclusões de uma vez). Entregue em 17/11 |  
 | 15/09/17 | 0 | Implementação da funcionalidade 1.3 | Não entregue. Apenas Jordan e Adriano compareceram e iniciaram a configuração do ambiente para a execução do sistema. |
 
-Sprint 2: 0
+Sprint 2: 1,3
 - 2.1 - listagem de promoções na tela inicial por categoria (modificado p/ listagem por cadastros mais recentes) 
 - 2.2 - paginação da listagem de cupons na tela inicial 
 - 2.3 - adicionar cupom na carteira
