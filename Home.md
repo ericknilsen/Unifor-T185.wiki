@@ -2,7 +2,7 @@
 
 ### Plano de ensino
 
-### Notas
+### [Notas](https://docs.google.com/spreadsheets/d/1Ru0ngq4QwauOV-EEMWN0vgjLh5x181I-yNokzz855cU/edit?usp=sharing)
 
 ### Datas importantes
 - 15/09/2017 - Entregas da Sprint 1
